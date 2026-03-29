@@ -633,6 +633,15 @@
                 <entryLink import="true" name="Shooting Skills" hidden="false" id="1213-65c3-9506-5615" type="selectionEntryGroup" targetId="0073-d2d6-15c0-45b1" sortIndex="2"/>
                 <entryLink import="true" name="Speed Skills" hidden="false" id="c763-5b03-e4a8-f92f" type="selectionEntryGroup" targetId="e134-0fdf-67a2-4684" sortIndex="5"/>
                 <entryLink import="true" name="Academic Skills" hidden="false" id="3c3a-61c4-4b34-9395" type="selectionEntryGroup" targetId="df9d-8724-d362-9d7c" sortIndex="3"/>
+                <entryLink import="true" name="Strength Skills" hidden="true" id="2010-9ce7-6aba-1143" type="selectionEntryGroup" targetId="e5ac-cd5b-9057-e096">
+                  <modifiers>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="model" childId="12d1-71b1-1836-e8b4" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -1015,6 +1024,15 @@
                 <entryLink import="true" name="Combat Skills" hidden="false" id="596d-5795-e5c7-c693" type="selectionEntryGroup" targetId="ee2c-89e3-489b-d0cb" sortIndex="1"/>
                 <entryLink import="true" name="Shooting Skills" hidden="false" id="291c-98c5-6369-3034" type="selectionEntryGroup" targetId="0073-d2d6-15c0-45b1" sortIndex="2"/>
                 <entryLink import="true" name="Speed Skills" hidden="false" id="222f-475c-0f38-ed02" type="selectionEntryGroup" targetId="e134-0fdf-67a2-4684" sortIndex="3"/>
+                <entryLink import="true" name="Strength Skills" hidden="true" id="4a95-3470-7cc8-6275" type="selectionEntryGroup" targetId="e5ac-cd5b-9057-e096">
+                  <modifiers>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="model" childId="12d1-71b1-1836-e8b4" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
@@ -1448,7 +1466,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="9330-b1e5-cefa-aa41" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="404a-df1f-cc19-33cc" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="404a-df1f-cc19-33cc" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="bd19-f58f-fbba-1fae" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="b893-63bc-03cd-3137" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="b402-4641-8a56-8131" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
@@ -2455,6 +2473,17 @@
                   </modifiers>
                 </selectionEntry>
               </selectionEntries>
+              <entryLinks>
+                <entryLink import="true" name="Strength Skills" hidden="true" id="8800-b2eb-44d8-abb5" type="selectionEntryGroup" targetId="e5ac-cd5b-9057-e096">
+                  <modifiers>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="model" childId="12d1-71b1-1836-e8b4" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+              </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
           <constraints>
@@ -3527,6 +3556,17 @@
                   </modifiers>
                 </selectionEntry>
               </selectionEntries>
+              <entryLinks>
+                <entryLink import="true" name="Strength Skills" hidden="true" id="d24d-d220-6c1e-9e37" type="selectionEntryGroup" targetId="e5ac-cd5b-9057-e096">
+                  <modifiers>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="model" childId="12d1-71b1-1836-e8b4" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+              </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
           <constraints>
@@ -3666,7 +3706,7 @@
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="350a-a68c-3cbe-b34a" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="cbe8-4427-8b10-c623" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="cbe8-4427-8b10-c623" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="c834-2aac-8559-5474" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>

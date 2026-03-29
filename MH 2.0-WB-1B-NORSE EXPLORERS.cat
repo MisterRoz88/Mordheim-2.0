@@ -12,7 +12,7 @@
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="3c99-3165-7ae2-c860" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="828a-c1af-7138-8e36" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="828a-c1af-7138-8e36" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="b12d-ced1-3d8a-2407" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>
@@ -4368,7 +4368,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="063a-bd6f-bb28-6f82" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="d837-9146-7c69-a46c" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="d837-9146-7c69-a46c" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="8439-3d1a-4646-e3ed" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="ecca-e0c1-e7cb-2e44" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="c688-1ff6-b881-9ece" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>

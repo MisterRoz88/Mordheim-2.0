@@ -2884,7 +2884,7 @@ Mercenaries and Witch Hunters may hire a Dwarf Troll Slayer. Warbands that inclu
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Elf Ranger" hidden="false" id="7d38-7200-b39e-2db8">
+    <selectionEntry type="model" import="true" name="Elf Ranger (1a)" hidden="false" id="7d38-7200-b39e-2db8">
       <costs>
         <cost name="pts" typeId="points" value="40"/>
         <cost name="Warband Rating" typeId="wb-rating" value="12"/>

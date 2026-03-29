@@ -1064,7 +1064,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="a460-3b18-8a01-dd3b" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="a8dd-b426-03da-dab9" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="a8dd-b426-03da-dab9" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="9ef2-cd50-033a-b1f0" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="106f-f723-9e2f-4fd5" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="33a7-282d-39d5-16e7" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
@@ -4820,7 +4820,7 @@
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="2643-f06d-101c-e8a8" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="dcbe-c700-2a8e-b558" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="dcbe-c700-2a8e-b558" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Gromril Heavy Armour" hidden="false" id="5bc3-dedc-6411-96a9" type="selectionEntry" targetId="4c6d-eb92-53a7-a6d3">
               <constraints>

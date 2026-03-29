@@ -2574,6 +2574,33 @@
         </rule>
       </rules>
     </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Stash" hidden="false" id="0bc4-7498-f302-413d" collective="false">
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e647-b23a-5d79-baa3" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a39c-795f-68dd-3b24" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink name="Stash" hidden="false" id="f463-23f5-0bd3-10e9" targetId="a31acb39-8ce9-d6d7-bcc9-f3144d63db48" primary="true"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink import="true" name="Gold" hidden="false" id="7ab3-5f4e-5226-1a06" collective="false" targetId="deca-5737-6234-23a1" type="selectionEntry"/>
+        <entryLink import="true" name="Wyrdstone" hidden="false" id="4cc3-029c-d1b3-dc66" collective="false" targetId="60f8-e6e7-c2ea-0dad" type="selectionEntry"/>
+      </entryLinks>
+      <costs>
+        <cost name="pts" id="45db-7ab9-7cba-c35d" hidden="false" typeId="points" value="0"/>
+        <cost name="Warband Rating" id="1820-e12e-662a-08ec" hidden="false" typeId="wb-rating" value="0"/>
+      </costs>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Equipment" id="c49b-9032-3d17-e7da" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="b55e-1657-dee4-8f23" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" collapsible="true" sortIndex="4"/>
+            <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="88da-6422-5214-98ba" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" collapsible="true" sortIndex="2"/>
+            <entryLink import="true" name="Armour" hidden="false" id="8ca0-00fd-57cc-6e55" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" collapsible="true" sortIndex="1"/>
+            <entryLink import="true" name="Missile Weapons" hidden="false" id="849c-6c39-d8fc-c431" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" collapsible="true" sortIndex="3"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Extra Equipment" id="38cb-5fdf-4432-7e12" hidden="false" collapsible="true">
@@ -2583,7 +2610,7 @@
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="8de4-44a2-47ed-85c7" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="8046-1e14-22b6-62ba" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="8046-1e14-22b6-62ba" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="bd67-402f-0782-4682" type="selectionEntry" targetId="98cf-5b49-a433-c337"/>
             <entryLink import="true" name="Toughened Leathers" hidden="false" id="e706-00a0-06c3-0b29" type="selectionEntry" targetId="439f-1b4d-1579-14b"/>

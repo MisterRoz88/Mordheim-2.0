@@ -3029,7 +3029,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="215a-b9e7-d2ea-84f2" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="f8bd-c5b6-6b80-b425" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="f8bd-c5b6-6b80-b425" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="20f6-7fa4-ecdc-5170" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="b4ce-6774-c3a7-2dcd" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="9a44-65e1-5a4e-8138" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
@@ -5261,7 +5261,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="4fc1-4326-ccbc-b40d" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="e292-243d-1bcb-26d4" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="e292-243d-1bcb-26d4" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="d287-ac3a-5f53-ab17" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>

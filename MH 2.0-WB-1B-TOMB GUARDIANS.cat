@@ -1294,57 +1294,6 @@ A hit from a fire-based attack will cause double the normal number of wounds o
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Tomb Scorpions" hidden="false" id="cf65-9767-b69e-86d9" sortIndex="7">
-      <costs>
-        <cost name="pts" typeId="points" value="15"/>
-        <cost name="Warband Rating" typeId="wb-rating" value="5"/>
-      </costs>
-      <constraints>
-        <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="f71f-54c5-b3e4-7be0" includeChildSelections="true"/>
-      </constraints>
-      <profiles>
-        <profile name="Tomb Scorpions" hidden="false" id="aee5-4bd7-efa4-77ee" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model">
-          <characteristics>
-            <characteristic name="M" id="f845-5f1-897c-5fb2" hidden="false" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92">5</characteristic>
-            <characteristic name="WS" id="83fc-9cec-a634-80c3" hidden="false" typeId="d5aca8ba-0204-b324-b976-c2b536e09924">2</characteristic>
-            <characteristic name="BS" id="866e-4b3d-2bab-f3c5" hidden="false" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8">0</characteristic>
-            <characteristic name="S" id="412a-4ffe-eda3-19f" hidden="false" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9">2</characteristic>
-            <characteristic name="T" id="a006-df51-50ff-6b7d" hidden="false" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a">2</characteristic>
-            <characteristic name="W" id="5005-a5dc-ea72-acc1" hidden="false" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442">1</characteristic>
-            <characteristic name="I" id="2bed-59d0-22e8-c908" hidden="false" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e">4</characteristic>
-            <characteristic name="A" id="ee19-82c5-ee3c-d9f7" hidden="false" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe">1</characteristic>
-            <characteristic name="LD" id="8165-2c97-6a69-e3ed" hidden="false" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89">4</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <rules>
-        <rule name="Living" id="588e-b189-606a-3cf5" hidden="false">
-          <description>Scorpions are living beings and are affected by Psychology as normal.
-
-However as they are small desert creatures they do not need water.</description>
-        </rule>
-        <rule name="Scorpions Sting" id="a4a6-e63b-bdf6-cc47" hidden="false">
-          <description>Scorpions attack using the poisonous sting in their tails.
-
-
-This attack is worked out exactly as if the scorpion was attacking with Black Lotus as explained on page 52 of the Mordheim Rulebook.</description>
-        </rule>
-      </rules>
-      <infoLinks>
-        <infoLink name="Animals" id="d6f8-41da-6f8d-b33" hidden="false" type="rule" targetId="daaa-38f1-8c4c-3140"/>
-      </infoLinks>
-      <entryLinks>
-        <entryLink import="true" name="Black Lotus" hidden="false" id="3e34-e6d4-c1a7-eaeb" type="selectionEntry" targetId="ff43-0978-74ff-4e99">
-          <constraints>
-            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9717-aa9d-b3eb-7737-min" includeChildSelections="false"/>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9717-aa9d-b3eb-7737-max" includeChildSelections="false"/>
-          </constraints>
-        </entryLink>
-      </entryLinks>
-      <categoryLinks>
-        <categoryLink targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8" id="5d35-1456-1a7e-7edf" primary="true" name="Henchmen"/>
-      </categoryLinks>
-    </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Stash" hidden="false" id="822-9f09-465-e645" collective="false">
       <constraints>
         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a0a9-1f44-d523-c6ab" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2817,6 +2766,74 @@ This attack is worked out exactly as if the scorpion was attacking with Black 
           </repeats>
         </modifier>
       </modifiers>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Tomb Scorpions" hidden="false" id="353c-1542-10ac-d6f1" page="0" collective="false" sortIndex="7">
+      <categoryLinks>
+        <categoryLink name="Henchmen" hidden="false" id="f4b8-1d28-5acf-72e2" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8" primary="true"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="15"/>
+        <cost name="Warband Rating" typeId="wb-rating" value="5"/>
+      </costs>
+      <modifiers>
+        <modifier type="multiply" value="1" field="points" affects="self.entries.forces.recursive">
+          <repeats>
+            <repeat value="1" repeats="1" field="selections" scope="353c-1542-10ac-d6f1" childId="f5e1-6a0f-6c18-a0f3" shared="true" roundUp="false"/>
+          </repeats>
+        </modifier>
+        <modifier type="multiply" value="1" field="wb-rating" affects="self.entries.forces.recursive">
+          <repeats>
+            <repeat value="1" repeats="1" field="selections" scope="353c-1542-10ac-d6f1" childId="f5e1-6a0f-6c18-a0f3" shared="true" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Tomb Scorpion" hidden="false" id="f5e1-6a0f-6c18-a0f3">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="5287-4bda-1a5b-b1a6"/>
+            <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="34d8-81e5-ceec-9e83" includeChildSelections="true"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+      <infoLinks>
+        <infoLink name="Animals" id="040d-3da1-4954-7a18" hidden="false" type="rule" targetId="daaa-38f1-8c4c-3140"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Tomb Scorpions" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model" hidden="false" id="840d-6da4-213e-0d1f">
+          <characteristics>
+            <characteristic name="M" id="0f26-8470-831c-39ef" hidden="false" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92">5</characteristic>
+            <characteristic name="WS" id="4d04-0e98-7d86-b4a3" hidden="false" typeId="d5aca8ba-0204-b324-b976-c2b536e09924">2</characteristic>
+            <characteristic name="BS" id="8a21-f7fc-01db-1c44" hidden="false" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8">0</characteristic>
+            <characteristic name="S" id="9666-aa6e-d737-fd01" hidden="false" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9">2</characteristic>
+            <characteristic name="T" id="271e-a229-b8e7-3c0e" hidden="false" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a">2</characteristic>
+            <characteristic name="W" id="de91-d9be-93ef-8d22" hidden="false" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442">1</characteristic>
+            <characteristic name="I" id="0fbd-913f-b048-c327" hidden="false" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e">4</characteristic>
+            <characteristic name="A" id="b32f-50cf-10a5-879c" hidden="false" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe">1</characteristic>
+            <characteristic name="LD" id="8eda-7de1-8746-418a" hidden="false" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89">4</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Black Lotus" hidden="false" id="7eaa-a6fc-1dab-9a75" type="selectionEntry" targetId="ff43-0978-74ff-4e99">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8919-94fd-4eee-5c24" includeChildSelections="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="64ab-c1ea-a858-4579" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <rules>
+        <rule name="Living" id="28c9-811a-6412-993d" hidden="false">
+          <description>Scorpions are living beings and are affected by Psychology as normal.
+
+However as they are small desert creatures they do not need water.</description>
+        </rule>
+        <rule name="Scorpions Sting" id="6902-d2f4-4b4b-cb62" hidden="false">
+          <description>Scorpions attack using the poisonous sting in their tails.
+
+
+This attack is worked out exactly as if the scorpion was attacking with Black Lotus as explained on page 52 of the Mordheim Rulebook.</description>
+        </rule>
+      </rules>
     </selectionEntry>
   </selectionEntries>
   <rules>

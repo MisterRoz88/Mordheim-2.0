@@ -40,7 +40,7 @@ Dark Elves Hate any High Elf warriors including High Elf Hired Swords.</descript
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="1d73-edd6-d37c-9792" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="903a-6402-2189-4eb9" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="903a-6402-2189-4eb9" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="a734-5254-a72a-4766" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="3857-eb4f-b8da-364f" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="bd0a-d998-d23c-9678" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
@@ -4139,7 +4139,7 @@ Dark Elves Hate any High Elf warriors including High Elf Hired Swords.</descript
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="7103-604c-d5e1-48f3" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="7d02-9fea-47e1-0178" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="7d02-9fea-47e1-0178" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="7e9b-43fa-60a4-18a2" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>

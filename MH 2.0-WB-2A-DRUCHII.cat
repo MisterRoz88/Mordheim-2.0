@@ -29,7 +29,7 @@
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="fbf6-5d3b-1200-b382" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="6966-658d-7d9d-3906" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="6966-658d-7d9d-3906" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="8cbf-73c8-caa6-6d1e" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>
@@ -370,12 +370,12 @@
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
           </costs>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Marksman of Naggaroth" hidden="false" id="47e6-b888-d64b-1edc" page="0" collective="false" sortIndex="5">
+        <selectionEntry type="upgrade" import="true" name="Wraithen Master" hidden="false" id="47e6-b888-d64b-1edc" page="0" collective="false" sortIndex="5">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="da5c-7f0a-1c94-f348" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <rules>
-            <rule name="Marksman of Naggaroth" id="ef4f-84a0-0096-5581" hidden="false" page="0">
+            <rule name="Wraithen Master" id="ef4f-84a0-0096-5581" hidden="false" page="0">
               <description>Eyes of this hero are so keen and hands so steady that he can completely omit the penalty for long range if using a crossbow type weapon. Further, if he did not move this turn, he can shoot from repeater crossbow twice per turn without penalty or three times per turn with -1 penalty to hit.</description>
             </rule>
           </rules>
@@ -398,12 +398,12 @@
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
           </costs>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Poisoner" hidden="false" id="4087-b79e-e25f-f0ec" page="0" collective="false" sortIndex="4">
+        <selectionEntry type="upgrade" import="true" name="Master of Poison" hidden="false" id="4087-b79e-e25f-f0ec" page="0" collective="false" sortIndex="4">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5b41-0995-165d-1370" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <rules>
-            <rule name="Poisoner" id="ed0e-06ee-30fd-1246" hidden="false" page="0">
+            <rule name="Master of Poison" id="ed0e-06ee-30fd-1246" hidden="false" page="0">
               <description>The Dark Elf is proficient in concocting different poisons. If the Hero doesn&apos;t search for rare items, he may make D2 doses of Dark Venom instead. The poison must be used in the next battle and cannot be sold or traded to other warbands as the Dark Elves guard their secrets very carefully.</description>
             </rule>
           </rules>
@@ -412,12 +412,12 @@
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
           </costs>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Frenzied Charg" hidden="false" id="52fb-caf7-c1b9-75ec" page="0" collective="false" sortIndex="1">
+        <selectionEntry type="upgrade" import="true" name="Fury of Khaine" hidden="false" id="52fb-caf7-c1b9-75ec" page="0" collective="false" sortIndex="1">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="2d83-e7a0-94ab-5dde" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <rules>
-            <rule name="Frenzied Charg" id="32e2-b2d0-b190-e75a" hidden="false" page="0">
+            <rule name="Fury of Khaine" id="32e2-b2d0-b190-e75a" hidden="false" page="0">
               <description>The Dark Elf is infused with an intense raging thirst for blood and is a whirlwind in hand-to-hand combat, moving from opponent to opponent. The Druchii may make a 4&quot; follow up move if they take all of their opponents out of action. If the elf comes into contact with another enemy, this starts a new combat. This new combat takes place in the following turn and the model counts as charging.</description>
             </rule>
           </rules>
@@ -426,12 +426,12 @@
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
           </costs>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Will to Survive" hidden="false" id="c864-19e1-8774-02d2" page="0" collective="false" sortIndex="6">
+        <selectionEntry type="upgrade" import="true" name="Survival of the Fittest" hidden="false" id="c864-19e1-8774-02d2" page="0" collective="false" sortIndex="6">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="6a3f-34a9-9a17-8818" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <rules>
-            <rule name="Will to Survive" id="6372-f9e5-a42c-3aa6" hidden="false" page="0">
+            <rule name="Survival of the Fittest" id="6372-f9e5-a42c-3aa6" hidden="false" page="0">
               <description>Naggaroth is a harsh land with harsh inhabitants and weaklings are shown no mercy. This elf is able to survive by pure strength of will. If the model gets out of action and result of the Serious Injuries roll is death, make a Leadership test against unmodified Ld of the model (no holy relics etc.). If you succeed, the model will survive but will miss D3 battles instead.</description>
             </rule>
           </rules>
@@ -440,12 +440,12 @@
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
           </costs>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Keen Sight" hidden="false" id="6694-2949-3873-e298" page="0" collective="false" sortIndex="7">
+        <selectionEntry type="upgrade" import="true" name="Excellent Sight" hidden="false" id="6694-2949-3873-e298" page="0" collective="false" sortIndex="7">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="c1e7-5029-6350-df67" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <rules>
-            <rule name="Keen Sight" id="25fc-c23d-3310-95d9" hidden="false" page="0">
+            <rule name="Excellent Sight" id="25fc-c23d-3310-95d9" hidden="false" page="0">
               <description>There are numerous legends detailing the excellent eyesight of the Elves, both Druchii and Asur kin. This elf can spot Hidden enemies from twice as far away than normal warriors (i.e. twice his Initiative value in inches).</description>
             </rule>
           </rules>
@@ -2633,7 +2633,7 @@
           <modifiers>
             <modifier type="decrement" value="1" field="9b36-37b1-b808-15be">
               <repeats>
-                <repeat value="1" repeats="1" field="selections" scope="roster" childId="cc51-afd3-d466-0f86" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
+                <repeat value="1" repeats="1" field="selections" scope="roster" childId="d470-b170-4924-0d1d" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
               </repeats>
             </modifier>
           </modifiers>
@@ -2708,7 +2708,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="309f-c68d-c544-d109" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="31b1-78ba-aedc-9d6f" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="31b1-78ba-aedc-9d6f" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="99ca-91ae-0fb6-a9d8" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="37ae-3b7e-26f7-2f5f" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="d55e-d276-3c73-fc6c" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
@@ -6178,7 +6178,7 @@
       <modifiers>
         <modifier type="decrement" value="1" field="75a7-8bc0-213e-e793">
           <repeats>
-            <repeat value="1" repeats="1" field="selections" scope="roster" childId="d470-b170-4924-0d1d" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
+            <repeat value="1" repeats="1" field="selections" scope="roster" childId="cc51-afd3-d466-0f86" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
           </repeats>
         </modifier>
       </modifiers>

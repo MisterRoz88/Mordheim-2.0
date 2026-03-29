@@ -392,7 +392,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="efee-5226-605c-86c4" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="9084-92af-f771-8cf1" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="9084-92af-f771-8cf1" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="6306-88dd-c9c4-3222" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="21a6-254b-2b91-98d4" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="278c-f1b2-b344-ca21" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
@@ -2562,7 +2562,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry id="18cd-0b1a-e5d9-c58e" name="Verminkin" page="0" hidden="false" collective="false" import="true" type="model" sortIndex="6">
+    <selectionEntry id="18cd-0b1a-e5d9-c58e" name="Verminkin" page="0" hidden="false" collective="false" import="true" type="unit" sortIndex="6">
       <categoryLinks>
         <categoryLink targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8" id="c2f0-7282-d2a3-110a" primary="true" name="Henchmen"/>
       </categoryLinks>
@@ -2756,7 +2756,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Verminkin" hidden="false" id="2216-061b-a11f-36ae">
+        <selectionEntry type="model" import="true" name="Verminkin" hidden="false" id="2216-061b-a11f-36ae">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="a643-21d9-9a28-e065"/>
             <constraint type="max" value="5" field="selections" scope="parent" shared="false" id="4a86-49f4-cc9d-12ab"/>
@@ -3148,7 +3148,7 @@
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="4279-36bb-cef3-bbc7" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="6966-658d-7d9d-3906" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="6966-658d-7d9d-3906" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="8cbf-73c8-caa6-6d1e" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>

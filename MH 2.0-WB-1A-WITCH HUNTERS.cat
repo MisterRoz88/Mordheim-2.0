@@ -1503,7 +1503,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="3cd0-c688-3714-4264" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="3c5b-ff4b-1d09-eca6" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="3c5b-ff4b-1d09-eca6" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="2d6f-8bc8-e14a-1104" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="fd3a-ebd6-42dd-edd7" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="0aac-f396-2498-454d" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
@@ -3712,9 +3712,9 @@
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="9055-36ff-d3b3-d802" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="1b1d-7a73-b135-fff8" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="1b1d-7a73-b135-fff8" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
-            <entryLink import="true" name="Barding" hidden="false" id="333b-44b4-6f06-ce0c" type="selectionEntry" targetId="98cf-5b49-a433-c337">
+            <entryLink import="true" name="Gromril Heavy Armour" hidden="false" id="333b-44b4-6f06-ce0c" type="selectionEntry" targetId="4c6d-eb92-53a7-a6d3">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="155c-6686-9be1-6bc0"/>
               </constraints>

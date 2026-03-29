@@ -7248,7 +7248,7 @@ must retire from the warband.</description>
         <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="851e-4289-371c-f05c" type="min"/>
       </constraints>
       <entryLinks>
-        <entryLink id="5ba4-c93b-a512-6afa" name="Armour" hidden="false" collective="false" import="true" targetId="975d-a3e5-9029-58d5" type="selectionEntryGroup"/>
+        <entryLink id="5ba4-c93b-a512-6afa" name="Armour" hidden="false" collective="false" import="true" targetId="b0f2-8089-428a-2b34" type="selectionEntryGroup"/>
         <entryLink id="7364-e39a-1a0b-a869" name="Hand to Hand Weapons" hidden="false" collective="false" import="true" targetId="073c-d5ce-dcc0-b820" type="selectionEntryGroup">
           <entryLinks>
             <entryLink import="true" name="Free Dagger" hidden="false" id="cc70-1092-15be-97c8" type="selectionEntry" targetId="0d0b-ed37-d8b0-4cbf"/>
@@ -7624,6 +7624,30 @@ The arrows cause one S3 hit each.</characteristic>
           </constraints>
         </selectionEntry>
       </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Armour" id="b0f2-8089-428a-2b34" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="4ee8-a046-79a8-def9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <entryLinks>
+        <entryLink import="true" name="Barding" hidden="false" id="89ad-f93e-f88c-2f29" type="selectionEntry" targetId="98cf-5b49-a433-c337"/>
+        <entryLink import="true" name="Bretonnian Barding" hidden="false" id="cf58-f131-de47-e765" type="selectionEntry" targetId="f3a8-9514-9ada-2d82"/>
+        <entryLink import="true" name="Buckler" hidden="false" id="a639-33c6-91e8-3f90" type="selectionEntry" targetId="0871-44c2-f0f0-c27a"/>
+        <entryLink import="true" name="Chaos Armour" hidden="false" id="496f-e851-98fc-ba65" type="selectionEntry" targetId="bad4-14a2-866f-9745"/>
+        <entryLink import="true" name="Cooking Pot Helmet" hidden="false" id="2731-5100-b254-4c49" type="selectionEntry" targetId="a7e5-9587-d920-4bf1"/>
+        <entryLink import="true" name="Gromril Heavy Armour" hidden="false" id="9521-5719-2938-aa9d" type="selectionEntry" targetId="4c6d-eb92-53a7-a6d3"/>
+        <entryLink import="true" name="Heavy Armour" hidden="false" id="f500-d9f9-41f3-2d39" type="selectionEntry" targetId="4e34-bbc5-c7ef-6bd6"/>
+        <entryLink import="true" name="Helmet" hidden="false" id="4158-7e26-f189-3105" type="selectionEntry" targetId="d0e5-ca89-5f0d-f5d2"/>
+        <entryLink import="true" name="Ithilmar Heavy Armour" hidden="false" id="24f7-10e3-a0a4-e0bc" type="selectionEntry" targetId="b0bd-108f-d18d-a2c7"/>
+        <entryLink import="true" name="Kite Shield" hidden="false" id="abcd-28d2-a575-9f98" type="selectionEntry" targetId="57b7-e45a-2384-4548"/>
+        <entryLink import="true" name="Lamellar Heavy Armour" hidden="false" id="f50c-79a5-c506-aa82" type="selectionEntry" targetId="f806-595a-f9eb-a892"/>
+        <entryLink import="true" name="Light Armour" hidden="false" id="2b6d-1867-f875-7f77" type="selectionEntry" targetId="3d2a-426a-c350-2a03"/>
+        <entryLink import="true" name="Mechanical Suit" hidden="false" id="de77-9523-d388-6f25" type="selectionEntry" targetId="6f20-251b-9983-d6c4"/>
+        <entryLink import="true" name="Pavise" hidden="false" id="b957-a4be-bdf8-2694" type="selectionEntry" targetId="1a9b-4900-86cd-bb21"/>
+        <entryLink import="true" name="Shield" hidden="false" id="b277-214a-5e33-ad70" type="selectionEntry" targetId="74fb-cc90-1361-df26"/>
+        <entryLink import="true" name="Toughened Leathers" hidden="false" id="90b6-0229-e227-4ed3" type="selectionEntry" targetId="439f-1b4d-1579-14b"/>
+      </entryLinks>
+      <comment>Stash</comment>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedRules>

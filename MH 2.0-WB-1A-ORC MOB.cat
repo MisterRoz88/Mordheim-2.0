@@ -2654,7 +2654,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="c417-4e9b-aaab-833b" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="79ac-30a2-871c-8549" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="79ac-30a2-871c-8549" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="9424-4eb5-dc74-8a6a" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="56e8-f38a-5cbc-84c8" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="7d7b-c99c-5b10-5406" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
@@ -2701,7 +2701,7 @@ If the extra move takes the Orc or Goblin warrior within charge reach of an enem
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="a0a1-d6d5-d2e8-8054" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="b897-aff1-4432-2776" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="b897-aff1-4432-2776" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="3feb-a4da-6dc5-2059" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>

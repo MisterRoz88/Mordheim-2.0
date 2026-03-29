@@ -3578,7 +3578,7 @@ An Ogre warband may never hire any Hired Swords, except for Halflings (Scout, Th
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="9a9a-c55d-4254-4077" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="70a4-cb18-7d6e-58e5" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="70a4-cb18-7d6e-58e5" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="d4a0-d952-7f8f-8100" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>

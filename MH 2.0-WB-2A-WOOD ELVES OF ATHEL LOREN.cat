@@ -15,7 +15,7 @@
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="4f70-39f6-846b-cb8a" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="d16e-605b-42c3-911e" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="d16e-605b-42c3-911e" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="235d-1a83-ad72-e003" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>
@@ -1154,7 +1154,7 @@ The target must be within 18&quot; and is -1M until the caster&apos;s next magic
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="625e-d396-2238-8002" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="17cd-bdc2-0905-e849" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="17cd-bdc2-0905-e849" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="0e8a-cc47-c679-ef32" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="0f5d-1d8e-8240-a466" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="71d7-6a2d-8949-0e0f" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>

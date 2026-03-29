@@ -32,7 +32,7 @@ Night Goblins affected by Mad Cap overuse may ignore the resulting stupidity, bu
         <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="2c2a-305c-725c-d4c2" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="448e-d603-8905-d3dd" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="448e-d603-8905-d3dd" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Barding" hidden="false" id="857a-813c-ee82-2057" type="selectionEntry" targetId="98cf-5b49-a433-c337">
               <constraints>
@@ -846,7 +846,7 @@ Because of the special attention (kicks, prods) the herder gives the Trained Squ
       <selectionEntryGroups>
         <selectionEntryGroup name="Equipment" id="6558-b7a8-02a2-a2a3" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Armour" hidden="false" id="988e-aed8-4965-c750" type="selectionEntryGroup" targetId="975d-a3e5-9029-58d5" sortIndex="1" collapsible="true"/>
+            <entryLink import="true" name="Armour" hidden="false" id="988e-aed8-4965-c750" type="selectionEntryGroup" targetId="b0f2-8089-428a-2b34" sortIndex="1" collapsible="true"/>
             <entryLink import="true" name="Hand to Hand Weapons" hidden="false" id="7d8f-ed47-54bc-9747" type="selectionEntryGroup" targetId="073c-d5ce-dcc0-b820" sortIndex="2" collapsible="true"/>
             <entryLink import="true" name="Missile Weapons" hidden="false" id="c4b2-3d21-3641-1d43" type="selectionEntryGroup" targetId="1937-df4f-3c68-e0be" sortIndex="3" collapsible="true"/>
             <entryLink import="true" name="Miscellaneous Equipment" hidden="false" id="c6a1-0713-cfca-22d9" type="selectionEntryGroup" targetId="a2cf-6f28-f7c2-275d" sortIndex="4" collapsible="true"/>
@@ -1903,7 +1903,7 @@ Because of the special attention (kicks, prods) the herder gives the Trained Squ
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Magic" hidden="false" id="4079-ca49-b6a1-f401" sortIndex="4">
           <entryLinks>
-            <entryLink import="true" name="Magic of the Horned Rat" hidden="false" id="f776-5af9-64ff-f1de" type="selectionEntryGroup" targetId="6db7-efe0-08ec-6254" collapsible="true"/>
+            <entryLink import="true" name="Goblin Magic" hidden="false" id="f776-5af9-64ff-f1de" type="selectionEntryGroup" targetId="6db7-efe0-08ec-6254" collapsible="true"/>
           </entryLinks>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="80cd-6ffd-2979-24b9"/>
