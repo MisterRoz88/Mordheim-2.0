@@ -166,31 +166,195 @@
                 <constraint type="max" value="1" field="selections" scope="0091-8db5-ba30-90d1" shared="true" id="f1df-b790-e346-bd19"/>
               </constraints>
             </entryLink>
-            <entryLink import="true" name="Halberd" hidden="false" id="72f6-b141-1c65-a8aa" type="selectionEntry" targetId="3c52-9e92-25ec-1939" sortIndex="5"/>
-            <entryLink import="true" name="Dagger" hidden="false" id="480b-3306-2c7c-617d" type="selectionEntry" targetId="64e0-0bb6-542b-4beb" sortIndex="2"/>
-            <entryLink import="true" name="Axe" hidden="false" id="f45e-98f7-fad0-7d96" type="selectionEntry" targetId="5d01-06b9-3a86-73c9" sortIndex="3">
-              <modifiers>
-                <modifier type="set" value="Club" field="name"/>
-              </modifiers>
+            <entryLink import="true" name="Halberd" hidden="false" id="72f6-b141-1c65-a8aa" type="selectionEntry" targetId="3c52-9e92-25ec-1939" sortIndex="5">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="b421-fe28-b44f-6c0c" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="53c2-94a2-9353-f86e">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0fed-76ee-e4ed-e004"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="8846-6a9c-d030-a92e" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="f384-6da9-ba9a-d227" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
             </entryLink>
-            <entryLink import="true" name="Sword" hidden="false" id="cd2b-ba06-e84f-d3db" type="selectionEntry" targetId="34fd-d6a3-50ee-ee06" sortIndex="4"/>
-            <entryLink import="true" name="Spear" hidden="false" id="3e03-2b36-a83f-02bf" type="selectionEntry" targetId="005e-e397-8108-f198" sortIndex="6"/>
+            <entryLink import="true" name="Dagger" hidden="false" id="480b-3306-2c7c-617d" type="selectionEntry" targetId="64e0-0bb6-542b-4beb" sortIndex="2">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="4b7e-8875-3be0-aa6a" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="3719-55db-e4e8-db5d">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="583e-ecb8-e8fa-07ce"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="f5f9-1a1d-8c21-88d8" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="10fd-19f4-3b99-6353" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
+            <entryLink import="true" name="Axe" hidden="false" id="f45e-98f7-fad0-7d96" type="selectionEntry" targetId="5d01-06b9-3a86-73c9" sortIndex="3">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="b0df-9dd1-47af-d9ad" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="ce30-444d-84fb-caf8">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="dbbb-ab04-a5c4-28b4"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="80d3-ab7d-d199-6cdf" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="f18c-b8cb-2dc9-1ade" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
+            <entryLink import="true" name="Sword" hidden="false" id="cd2b-ba06-e84f-d3db" type="selectionEntry" targetId="34fd-d6a3-50ee-ee06" sortIndex="4">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="6b2b-761f-0e04-bfa3" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="7a98-6f41-f919-4de3">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c7cb-6065-fb47-0cc6"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="e349-d1e8-ae75-01c7" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="33ba-8103-a77d-7753" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
+            <entryLink import="true" name="Spear" hidden="false" id="3e03-2b36-a83f-02bf" type="selectionEntry" targetId="005e-e397-8108-f198" sortIndex="6">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="fadf-b4da-5607-25f8" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="6a10-368b-d550-b56a">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="461c-57a7-6af5-d8c7"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="1436-892d-307c-e07e" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="22e5-5a3e-8647-4388" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
           </entryLinks>
           <constraints>
             <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="18a2-c109-c3fb-3c1b"/>
           </constraints>
-          <modifiers>
-            <modifier type="set" value="2" field="18a2-c109-c3fb-3c1b">
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="d8f6-ac4e-f94d-de7a" childId="72f6-b141-1c65-a8aa" shared="true"/>
-              </conditions>
-            </modifier>
-            <modifier type="set" value="2" field="18a2-c109-c3fb-3c1b">
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="d8f6-ac4e-f94d-de7a" childId="3e03-2b36-a83f-02bf" shared="true"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </selectionEntryGroup>
         <selectionEntryGroup name="Missile Weapons" id="b966-c869-c045-7383" hidden="false">
           <entryLinks>
@@ -315,23 +479,6 @@
           <constraints>
             <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="9273-d8a0-fda7-c855"/>
           </constraints>
-          <modifiers>
-            <modifier type="set" value="2" field="9273-d8a0-fda7-c855">
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="ed53-7523-a5ed-f060" childId="b0b4-9dcc-0700-12a2" shared="true"/>
-              </conditions>
-            </modifier>
-            <modifier type="set" value="2" field="9273-d8a0-fda7-c855">
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="ed53-7523-a5ed-f060" childId="7a8a-c92d-1b7f-9983" shared="true"/>
-              </conditions>
-            </modifier>
-            <modifier type="set" value="2" field="9273-d8a0-fda7-c855">
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="ed53-7523-a5ed-f060" childId="df34-e50c-8cc8-d528" shared="true"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </selectionEntryGroup>
         <selectionEntryGroup name="Missile Weapons" id="e176-99ef-701f-aa6a" hidden="false" sortIndex="3">
           <entryLinks>
@@ -466,13 +613,117 @@
                 <constraint type="max" value="1" field="selections" scope="ff9c-26cf-309d-3bab" shared="true" id="ef4f-6f61-f5d1-0dfb"/>
               </constraints>
             </entryLink>
-            <entryLink import="true" name="Dagger" hidden="false" id="0ea3-9621-64f3-3cb6" type="selectionEntry" targetId="64e0-0bb6-542b-4beb" sortIndex="2"/>
-            <entryLink import="true" name="Axe" hidden="false" id="9547-a604-bd16-ad4b" type="selectionEntry" targetId="5d01-06b9-3a86-73c9" sortIndex="3">
-              <modifiers>
-                <modifier type="set" value="Club" field="name"/>
-              </modifiers>
+            <entryLink import="true" name="Dagger" hidden="false" id="0ea3-9621-64f3-3cb6" type="selectionEntry" targetId="64e0-0bb6-542b-4beb" sortIndex="2">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="81a0-4069-1b7f-36d2" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="cf30-84d4-cb4f-929d">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2f45-de95-310c-abcc"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="37b6-519c-0b97-964e" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="f2ad-5b2c-0292-6315" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
             </entryLink>
-            <entryLink import="true" name="Sword" hidden="false" id="ae8f-73f2-bd6d-0534" type="selectionEntry" targetId="34fd-d6a3-50ee-ee06" sortIndex="4"/>
+            <entryLink import="true" name="Axe" hidden="false" id="9547-a604-bd16-ad4b" type="selectionEntry" targetId="5d01-06b9-3a86-73c9" sortIndex="3">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="f364-f84f-dd66-4d97" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="1ec6-2272-3719-21a0">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="07b0-1e0a-de40-8215"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="506f-5382-7a17-ad04" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="a0c3-7ec4-51f0-e9c3" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
+            <entryLink import="true" name="Sword" hidden="false" id="ae8f-73f2-bd6d-0534" type="selectionEntry" targetId="34fd-d6a3-50ee-ee06" sortIndex="4">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="ad36-f49b-7172-7720" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="ad0b-b62c-bd2f-724f">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0c54-eb1b-f9a1-3a25"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="1d2a-469a-89ff-bb1d" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="3269-97d7-d46d-8d57" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
           </entryLinks>
           <constraints>
             <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="d919-820b-69ce-b4c5"/>
@@ -525,27 +776,195 @@
                 <constraint type="max" value="1" field="selections" scope="c80b-63c6-0e54-e0f3" shared="true" id="4c79-7903-2332-94d8"/>
               </constraints>
             </entryLink>
-            <entryLink import="true" name="Dagger" hidden="false" id="053a-2475-c232-2753" type="selectionEntry" targetId="64e0-0bb6-542b-4beb" sortIndex="2"/>
-            <entryLink import="true" name="Sword" hidden="false" id="8b0b-4c0a-deaf-e601" type="selectionEntry" targetId="34fd-d6a3-50ee-ee06" sortIndex="4"/>
-            <entryLink import="true" name="Axe" hidden="false" id="32d6-bb79-623f-444f" type="selectionEntry" targetId="5d01-06b9-3a86-73c9" sortIndex="3"/>
-            <entryLink import="true" name="Halberd" hidden="false" id="a442-9788-68e4-f26b" type="selectionEntry" targetId="3c52-9e92-25ec-1939" sortIndex="6"/>
-            <entryLink import="true" name="Spear" hidden="false" id="da82-0adb-93b2-2110" type="selectionEntry" targetId="005e-e397-8108-f198" sortIndex="7"/>
+            <entryLink import="true" name="Dagger" hidden="false" id="053a-2475-c232-2753" type="selectionEntry" targetId="64e0-0bb6-542b-4beb" sortIndex="2">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="266c-afaa-0df9-3a38" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="c63b-0705-c8c7-9b7e">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7637-f95e-5e8e-6c13"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="907a-92d4-8028-f44d" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="5190-06f6-09e5-bde0" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
+            <entryLink import="true" name="Sword" hidden="false" id="8b0b-4c0a-deaf-e601" type="selectionEntry" targetId="34fd-d6a3-50ee-ee06" sortIndex="4">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="2db7-116d-6cb9-4224" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="eed5-535b-2ee5-6520">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ca44-07e7-e560-ff4a"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="09e4-730b-53cc-4fbe" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="f362-fc99-5f74-6276" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
+            <entryLink import="true" name="Axe" hidden="false" id="32d6-bb79-623f-444f" type="selectionEntry" targetId="5d01-06b9-3a86-73c9" sortIndex="3">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="c5be-8485-0230-3f4d" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="4abf-43fa-11f6-e94a">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c2f8-2c6e-8ee4-73d4"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="a760-d8be-3318-f91d" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="99e0-0be0-0322-822e" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
+            <entryLink import="true" name="Halberd" hidden="false" id="a442-9788-68e4-f26b" type="selectionEntry" targetId="3c52-9e92-25ec-1939" sortIndex="6">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="0c37-4832-3613-03ca" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="6b07-84db-c3dd-7a26">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fb47-4f4a-d92d-1804"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="ef2d-7ef8-308d-2c83" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="ed1a-df27-4e71-8b66" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
+            <entryLink import="true" name="Spear" hidden="false" id="da82-0adb-93b2-2110" type="selectionEntry" targetId="005e-e397-8108-f198" sortIndex="7">
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Darksteel Blade" hidden="true" id="ed64-af34-346a-32cd" page="0" collective="false">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Darksteel Blade" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon" hidden="false" id="40ce-b298-db3b-3652">
+                      <characteristics>
+                        <characteristic name="Str" typeId="f10cfcb7-b71e-4c27-9836-75d341e28f68">As user</characteristic>
+                        <characteristic name="Special" typeId="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e">Darksteel Blade; Rare 9; Druchii only</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <modifiers>
+                    <modifier type="cumulative-multiply" value="3" field="points" scope="parent"/>
+                    <modifier type="set" value="false" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="18e2-5d4a-1eef-0fe6"/>
+                  </constraints>
+                  <rules>
+                    <rule name="Critical Damage" id="d63e-1510-b1b7-c086" hidden="false">
+                      <description>Darksteel weapons inflict serious damage on their opponents. When rolling on the critical hit chart, a Darksteel weapon will add +1 to the result.</description>
+                    </rule>
+                    <rule name="Wicked Edge" id="db23-fae3-c82a-f762" hidden="false">
+                      <description>Darksteel weapons are set with sharp protrusions and serrated edges which inflict serious damage on an opponent. A roll of 2–4 on the injury table is a stunned result.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </entryLink>
           </entryLinks>
           <constraints>
             <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="835d-1ec0-f98f-7dbc"/>
           </constraints>
-          <modifiers>
-            <modifier type="set" value="2" field="835d-1ec0-f98f-7dbc">
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="1b68-3653-8342-2fff" childId="a442-9788-68e4-f26b" shared="true"/>
-              </conditions>
-            </modifier>
-            <modifier type="set" value="2" field="835d-1ec0-f98f-7dbc">
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="1b68-3653-8342-2fff" childId="da82-0adb-93b2-2110" shared="true"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </selectionEntryGroup>
         <selectionEntryGroup name="Miscellaneous Equipment" id="d6e4-abf6-624d-6411" hidden="false" sortIndex="4">
           <entryLinks>
@@ -2013,7 +2432,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Corsairs" hidden="false" id="268d-20de-3174-10f5" page="0" collective="false">
+    <selectionEntry type="unit" import="true" name="Corsairs" hidden="false" id="268d-20de-3174-10f5" page="0" collective="false">
       <categoryLinks>
         <categoryLink name="Henchmen" hidden="false" id="87af-4e00-c269-9930" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8" primary="true"/>
       </categoryLinks>
@@ -2207,14 +2626,14 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Corsairs" hidden="false" id="be04-73ed-3d54-57f1">
+        <selectionEntry type="model" import="true" name="Corsairs" hidden="false" id="be04-73ed-3d54-57f1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="b1af-f9a1-4dba-90d1"/>
           </constraints>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Shades" hidden="false" id="c486-4e83-6270-37f8" page="0" collective="false">
+    <selectionEntry type="unit" import="true" name="Shades" hidden="false" id="c486-4e83-6270-37f8" page="0" collective="false">
       <categoryLinks>
         <categoryLink name="Henchmen" hidden="false" id="030b-e0b3-ab44-9646" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8" primary="true"/>
       </categoryLinks>
@@ -2408,7 +2827,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Shades" hidden="false" id="1f92-7d46-aed6-7a97">
+        <selectionEntry type="model" import="true" name="Shades" hidden="false" id="1f92-7d46-aed6-7a97">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="4b77-f000-ada2-9de1"/>
             <constraint type="max" value="5" field="selections" scope="roster" shared="true" id="2856-63b0-777b-c73d" includeChildSelections="true" includeChildForces="true"/>
@@ -2431,7 +2850,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Witch Elves" hidden="false" id="f760-faf8-d78b-b992" page="0" collective="false">
+    <selectionEntry type="unit" import="true" name="Witch Elves" hidden="false" id="f760-faf8-d78b-b992" page="0" collective="false">
       <categoryLinks>
         <categoryLink name="Henchmen" hidden="false" id="52a8-e912-cfd6-2d1a" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8" primary="true"/>
       </categoryLinks>
@@ -2625,7 +3044,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Witch Elves" hidden="false" id="cc51-afd3-d466-0f86">
+        <selectionEntry type="model" import="true" name="Witch Elves" hidden="false" id="cc51-afd3-d466-0f86">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="617e-6937-b7d4-b859"/>
             <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="9b36-37b1-b808-15be" includeChildSelections="true" includeChildForces="true"/>
@@ -2650,44 +3069,6 @@
       <infoLinks>
         <infoLink name="Frenzy" id="b950-c2f9-fa99-b6fb" hidden="false" type="rule" targetId="ce28-23a1-7b2a-7e6c"/>
       </infoLinks>
-    </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Slavehound" hidden="false" id="0360-863c-0435-a45c">
-      <profiles>
-        <profile name="Slavehound" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model" hidden="false" id="a5db-317d-d85f-6e4c" page="0">
-          <characteristics>
-            <characteristic name="M" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92">7</characteristic>
-            <characteristic name="WS" typeId="d5aca8ba-0204-b324-b976-c2b536e09924">4</characteristic>
-            <characteristic name="BS" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8">0</characteristic>
-            <characteristic name="S" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9">4</characteristic>
-            <characteristic name="T" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a">3</characteristic>
-            <characteristic name="W" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442">1</characteristic>
-            <characteristic name="I" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e">4</characteristic>
-            <characteristic name="A" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe">1</characteristic>
-            <characteristic name="LD" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89">5</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <constraints>
-        <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="124d-546d-6fa3-8bd5"/>
-      </constraints>
-      <costs>
-        <cost name="pts" typeId="points" value="25"/>
-        <cost name="Warband Rating" typeId="wb-rating" value="5"/>
-      </costs>
-      <infoLinks>
-        <infoLink name="Animals" id="f959-76bc-461e-e9bf" hidden="false" type="rule" targetId="daaa-38f1-8c4c-3140"/>
-      </infoLinks>
-      <rules>
-        <rule name="Beastmaster" id="5e44-dbb1-9d2c-b85b" hidden="false">
-          <description>Slavehounds are vicious creatures that are barely kept under control by their Beastmaster. As long as Beastmaster is not knocked down, stunned or out of action, Slavehounds may use his Leadership instead of their own for any Leadership test, provided that the Beastmaster is within 6&quot; of the Slavehound in question. But, since Beastmaster is the only authority they respect, they cannot use Leadership of warband Leader. Consequently, if the Beastmaster is unable to participate in a battle, then neither will the beasts. If the warband does not contain a Beastmaster, there is no one able to control Slavehounds, so they have to stay in warband&apos;s camp (and when feeding time comes, it has to be done from a safe distance).</description>
-        </rule>
-        <rule name="Pack Work" id="5bce-0e46-cfe7-cde3" hidden="false">
-          <description>Slavehounds are trained to detect hiding slaves and show them to their masters. If a Slavehound knows about enemy model (has a line of sight, has unhidden it etc.), the Beastmaster and all other slavehounds of the same warband can declare charge on this model even if they do not see it. No Initiative roll is necessary.</description>
-        </rule>
-      </rules>
-      <categoryLinks>
-        <categoryLink targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8" id="7f2d-0ba9-ef11-3513" primary="true" name="Henchmen"/>
-      </categoryLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Stash" hidden="false" id="c97d-0a62-ad10-946c" collective="false">
       <constraints>
@@ -6185,6 +6566,61 @@
       <constraints>
         <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="75a7-8bc0-213e-e793" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Slavehounds" hidden="false" id="9593-3e8f-b4bf-a709" page="0" collective="false">
+      <categoryLinks>
+        <categoryLink name="Henchmen" hidden="false" id="d2a3-8664-b8d7-0de0" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8" primary="true"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+        <cost name="Warband Rating" typeId="wb-rating" value="5"/>
+      </costs>
+      <modifiers>
+        <modifier type="multiply" value="1" field="points" affects="self.entries.forces.recursive">
+          <repeats>
+            <repeat value="1" repeats="1" field="selections" scope="9593-3e8f-b4bf-a709" childId="f787-07fe-c665-e6cf" shared="true" roundUp="false"/>
+          </repeats>
+        </modifier>
+        <modifier type="multiply" value="1" field="wb-rating" affects="self.entries.forces.recursive">
+          <repeats>
+            <repeat value="1" repeats="1" field="selections" scope="9593-3e8f-b4bf-a709" childId="f787-07fe-c665-e6cf" shared="true" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry type="model" import="true" name="Slavehound" hidden="false" id="f787-07fe-c665-e6cf">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c6a9-dfd4-1955-ef52"/>
+            <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="b565-ba40-bef2-0458" includeChildSelections="true" includeChildForces="true"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+      <infoLinks>
+        <infoLink name="Animals" id="7ab4-e08d-4cb8-5793" hidden="false" type="rule" targetId="daaa-38f1-8c4c-3140"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Slavehound" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model" hidden="false" id="3ff7-c67c-0d17-7013" page="0">
+          <characteristics>
+            <characteristic name="M" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92">7</characteristic>
+            <characteristic name="WS" typeId="d5aca8ba-0204-b324-b976-c2b536e09924">4</characteristic>
+            <characteristic name="BS" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8">0</characteristic>
+            <characteristic name="S" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9">4</characteristic>
+            <characteristic name="T" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a">3</characteristic>
+            <characteristic name="W" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442">1</characteristic>
+            <characteristic name="I" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e">4</characteristic>
+            <characteristic name="A" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe">1</characteristic>
+            <characteristic name="LD" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89">5</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Beastmaster" id="dcef-1f7c-426a-11ec" hidden="false">
+          <description>Slavehounds are vicious creatures that are barely kept under control by their Beastmaster. As long as Beastmaster is not knocked down, stunned or out of action, Slavehounds may use his Leadership instead of their own for any Leadership test, provided that the Beastmaster is within 6&quot; of the Slavehound in question. But, since Beastmaster is the only authority they respect, they cannot use Leadership of warband Leader. Consequently, if the Beastmaster is unable to participate in a battle, then neither will the beasts. If the warband does not contain a Beastmaster, there is no one able to control Slavehounds, so they have to stay in warband&apos;s camp (and when feeding time comes, it has to be done from a safe distance).</description>
+        </rule>
+        <rule name="Pack Work" id="a880-21a7-58af-2d89" hidden="false">
+          <description>Slavehounds are trained to detect hiding slaves and show them to their masters. If a Slavehound knows about enemy model (has a line of sight, has unhidden it etc.), the Beastmaster and all other slavehounds of the same warband can declare charge on this model even if they do not see it. No Initiative roll is necessary.</description>
+        </rule>
+      </rules>
     </selectionEntry>
   </selectionEntries>
 </catalogue>
