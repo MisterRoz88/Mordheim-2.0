@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="01f0-2869-023a-65ed" name="Tomb Guardians (1b) 2.0" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" revision="1" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="01f0-2869-023a-65ed" name="Tomb Guardians (1b)" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" revision="1" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Characters" id="488d-4919-cbab-67d9" targetId="e3e2-edb8-0d1f-91e5" importRootEntries="true"/>
     <catalogueLink type="catalogue" name="common-data" id="2123-a565-6f6e-3286" targetId="3bb6-7cc0-7ec1-8071"/>
@@ -123,7 +123,7 @@
     </selectionEntryGroup>
     <selectionEntryGroup name="Undead Equipment" id="9df5-b161-2d1d-2b82" hidden="false" collapsible="true">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Hand to Hand Weapons" id="9e73-ed94-5342-9653" hidden="false" sortIndex="2">
+        <selectionEntryGroup name="Hand to Hand Weapons" id="9e73-ed94-5342-9653" hidden="false" sortIndex="2" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Free Dagger" hidden="false" id="140f-2a23-4978-9cd1" type="selectionEntry" targetId="0d0b-ed37-d8b0-4cbf" sortIndex="1">
               <constraints>
@@ -145,7 +145,7 @@
             <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="b80f-35de-183f-96b6"/>
           </constraints>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Missile Weapons" id="b8b5-274a-178c-42bc" hidden="false" sortIndex="3">
+        <selectionEntryGroup name="Missile Weapons" id="b8b5-274a-178c-42bc" hidden="false" sortIndex="3" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Bow" hidden="false" id="48c2-5fec-c3bd-9c01" type="selectionEntry" targetId="311a-bf3f-67ff-46e7" sortIndex="1"/>
             <entryLink import="true" name="Nehekharan Javelins" hidden="false" id="78d2-9114-2f8f-819b" type="selectionEntry" targetId="f5fa-4489-e4de-4e8e" sortIndex="3"/>
@@ -154,7 +154,7 @@
             <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="471c-98a6-2ff8-d625"/>
           </constraints>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Armour" id="3ebf-e464-f6be-8a9d" hidden="false" sortIndex="1">
+        <selectionEntryGroup name="Armour" id="3ebf-e464-f6be-8a9d" hidden="false" sortIndex="1" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Light Armour" hidden="false" id="5d96-24ee-b987-f9cf" type="selectionEntry" targetId="3d2a-426a-c350-2a03">
               <constraints>
@@ -168,7 +168,7 @@
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Miscellaneous Equipment" id="44e9-f07c-b69b-9de9" hidden="false" sortIndex="4">
+        <selectionEntryGroup name="Miscellaneous Equipment" id="44e9-f07c-b69b-9de9" hidden="false" sortIndex="4" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Asp Arrows" hidden="false" id="a3c8-edec-cd12-9edc" type="selectionEntry" targetId="1958-9a0c-9b82-72ed" sortIndex="2"/>
           </entryLinks>
@@ -177,7 +177,7 @@
     </selectionEntryGroup>
     <selectionEntryGroup name="Liche Priest Equipment" id="336a-8f54-eb52-4849" hidden="false" collapsible="true">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Hand to Hand Weapons" id="bb43-5e8b-e69d-ca2f" hidden="false">
+        <selectionEntryGroup name="Hand to Hand Weapons" id="bb43-5e8b-e69d-ca2f" hidden="false" collapsible="true">
           <entryLinks>
             <entryLink import="true" name="Free Dagger" hidden="false" id="3b8f-2ed5-7975-0260" type="selectionEntry" targetId="0d0b-ed37-d8b0-4cbf" sortIndex="1">
               <constraints>
