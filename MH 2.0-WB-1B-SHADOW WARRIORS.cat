@@ -1067,7 +1067,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Shadow Warriors" id="c45a-57fe-791a-34fe" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Shadow Warriors" id="c45a-57fe-791a-34fe" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="6932-29f6-54b9-b054" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1088,7 +1088,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Shadow Warrior" id="b9ca-5d77-73f3-0ee5" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Shadow Warrior" id="b9ca-5d77-73f3-0ee5" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="a90a-ab31-71c0-91aa" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="0317-98a2-cec7-6fc7" field="selections" scope="parent" shared="false" type="max" value="5"/>
@@ -1269,7 +1269,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Shadow Novices" id="24ee-12de-3a98-d8f3" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Shadow Novices" id="24ee-12de-3a98-d8f3" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="8359-300b-2005-9e0c" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1290,7 +1290,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Shadow Novice" id="bebd-7710-cb9d-ed1e" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Shadow Novice" id="bebd-7710-cb9d-ed1e" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="8778-92d5-9bbc-0681" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="c943-9230-0248-bf70" field="selections" scope="parent" shared="false" type="max" value="5"/>

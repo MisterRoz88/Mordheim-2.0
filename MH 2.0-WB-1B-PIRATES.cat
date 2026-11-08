@@ -1121,7 +1121,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Crew" id="f0ca-debd-575b-c80b" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Crew" id="f0ca-debd-575b-c80b" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="5d5e-98d4-1ec7-0f78" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1142,7 +1142,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Crew Member" id="fe21-920a-c8c7-5d62" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Crew Member" id="fe21-920a-c8c7-5d62" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="d642-9f0b-4089-9247" field="selections" scope="parent" shared="false" type="max" value="5"/>
             <constraint id="8d68-6cc3-4fc3-d7b8" field="selections" scope="parent" shared="false" type="min" value="1"/>
@@ -1323,7 +1323,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Gunners" id="d33b-34b8-01a6-977d" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Gunners" id="d33b-34b8-01a6-977d" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="c940-dff3-e1e2-5317" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1349,7 +1349,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Gunner" id="eaa5-9e2d-b45b-8066" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Gunner" id="eaa5-9e2d-b45b-8066" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="908f-e960-a382-585d" field="selections" scope="parent" shared="false" type="max" value="5"/>
             <constraint id="eb11-db04-c8ba-bef9" field="selections" scope="parent" shared="false" type="min" value="1"/>
@@ -1538,7 +1538,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Boatswains" id="8498-0753-bc06-af8a" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Boatswains" id="8498-0753-bc06-af8a" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="5a04-fae8-4558-7c5c" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1564,7 +1564,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Boatswain" id="dd79-18f5-2ac4-79b0" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Boatswain" id="dd79-18f5-2ac4-79b0" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="6c7a-63e6-3877-8659" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
             <constraint id="e85c-6e43-81a7-fdc3" field="selections" scope="parent" shared="false" type="min" value="1"/>
@@ -1753,7 +1753,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Swabbies" id="22e3-a161-aea4-c22b" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Swabbies" id="22e3-a161-aea4-c22b" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="e2bd-9306-c693-658d" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1791,7 +1791,7 @@ They must however pay an additional +20 gc in upkeep if they have both Dwarfs 
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Swabbie" id="b12c-552b-5ca9-2311" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Swabbie" id="b12c-552b-5ca9-2311" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="fd98-b05a-f281-f817" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
             <constraint id="1aa1-2a1a-59cd-1cdd" field="selections" scope="parent" shared="false" type="min" value="1"/>

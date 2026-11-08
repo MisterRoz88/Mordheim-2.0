@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Common-data" id="3bb6-7cc0-7ec1-8071" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="true" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Common-data" id="3bb6-7cc0-7ec1-8071" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="true" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <publications>
     <publication name="Mordheimer" id="ff9f-57aa-73d7-1c50" hidden="false" publisherUrl="https://www.mordheimer.net/docs/weapons-armour"/>
   </publications>
@@ -2583,12 +2583,7 @@ Even though Toughened Leathers are purchased as miscellaneous equipment and need
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Advancement (Hero)" id="c26e-414e-293-2621" collective="false" hidden="false" import="true" type="upgrade">
-      <constraints>
-        <constraint id="f983-fe4b-65c8-b54f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="0"/>
-        <constraint id="a79c-4fb2-4100-9f13" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="0"/>
-      </constraints>
-    </selectionEntry>
+    <selectionEntry name="Advancement (Hero)" id="c26e-414e-293-2621" collective="false" hidden="false" import="true" type="upgrade"/>
     <selectionEntry name="Advancement (Henchmen)" id="583e-a0c5-873-acdc" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="c5e-408b-3baf-1f9e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="0"/>
@@ -4481,6 +4476,13 @@ Any and all models in its path are automatically hit by a Strength 3 hit.</descr
       <entryLinks>
         <entryLink name="Gold" id="0cb4-c239-b3f0-2d4d" hidden="false" import="true" targetId="deca-5737-6234-23a1" type="selectionEntry"/>
       </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="8d40-2c65-c36b-8ced" childName="8d40-2c65-c36b-8ced" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <rules>
         <rule name="Bear-claw Necklace" id="4cf3-1196-c61e-9424" hidden="false">
           <description>A warrior wearing a bearclaw necklace receives some of the strength and wild ferocity of the bear it came from. A warrior wearing a bear-claw necklace becomes subject to Frenzy.</description>
@@ -6063,6 +6065,13 @@ Note that as soon as one of the wheels is destroyed (i.e. loses its last wound) 
       <entryLinks>
         <entryLink name="Gold" id="8999-eeb1-2762-92df" hidden="false" import="true" targetId="deca-5737-6234-23a1" type="selectionEntry"/>
       </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="8d40-2c65-c36b-8ced" childName="8d40-2c65-c36b-8ced" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <rules>
         <rule name="Vodka" id="30ff-f14d-487f-5362" hidden="false" page="0">
           <description>Vodka is a one-use item of equipment that a Kislevite Hero may give to the warband before the start of the game. Every warrior in the warband receives +1 Leadership (up to a maximum of 10) for that game. In addition, because of its nullifying alcoholic effects, every warband member must test against their Toughness before the start of the game — a failure resulting in -1 Initiative for the duration of the game.</description>

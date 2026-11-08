@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Reikland Mercenaries (1a)" id="fa32-755e-34a4-389a" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Reikland Mercenaries (1a)" id="fa32-755e-34a4-389a" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Characters" id="66eb-c51e-fb93-b09b" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
     <catalogueLink name="Common-data" id="ebe2-fc94-faad-6270" importRootEntries="true" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
@@ -725,7 +725,7 @@ A strong tradition of martial training is also responsible for the high standard
         <categoryLink name="Heroes" id="dced-e0cd-dc6b-34c8" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="20"/>
+        <cost name="pts" typeId="points" value="25"/>
         <cost name="Warband Rating" typeId="wb-rating" value="5"/>
       </costs>
       <entryLinks>
@@ -2371,7 +2371,7 @@ A strong tradition of martial training is also responsible for the high standard
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Swordsmen" id="2669-d15b-8501-63fc" collective="false" hidden="false" import="true" page="0" sortIndex="9" type="model">
+    <selectionEntry name="Swordsmen" id="2669-d15b-8501-63fc" collective="false" hidden="false" import="true" page="0" sortIndex="9" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="29d1-4f31-dbd7-7902" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -2397,7 +2397,7 @@ A strong tradition of martial training is also responsible for the high standard
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Swordsman" id="a326-ac72-720b-b8ca" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Swordsman" id="a326-ac72-720b-b8ca" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="017c-fa9d-afdc-8d51" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="83d2-bc3f-8d36-bde6" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
@@ -3672,7 +3672,7 @@ A strong tradition of martial training is also responsible for the high standard
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Marksmen" id="8014-c74c-2e12-7dbb" collective="false" hidden="false" import="true" page="0" sortIndex="8" type="model">
+    <selectionEntry name="Marksmen" id="8014-c74c-2e12-7dbb" collective="false" hidden="false" import="true" page="0" sortIndex="8" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="e02b-ab76-d580-e8f4" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -3693,7 +3693,7 @@ A strong tradition of martial training is also responsible for the high standard
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Marksman" id="91b3-7aa2-99b5-a21e" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Marksman" id="91b3-7aa2-99b5-a21e" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="fa69-fffd-26d9-183a" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="bbd1-6c28-b5fa-6b75" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="7"/>

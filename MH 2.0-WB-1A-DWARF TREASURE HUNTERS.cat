@@ -1100,7 +1100,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Dwarf Thunderers" id="a4c7-e149-532d-aaff" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Dwarf Thunderers" id="a4c7-e149-532d-aaff" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="303e-8dbd-1bbf-cc29" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1121,7 +1121,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Dwarf Thunderer" id="7d96-db27-687a-cb75" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Dwarf Thunderer" id="7d96-db27-687a-cb75" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="76cb-5867-1626-9d2f" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="025b-5d2c-4207-cac4" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
@@ -1309,7 +1309,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Dwarf Clansmen" id="99d9-93e4-0198-52df" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Dwarf Clansmen" id="99d9-93e4-0198-52df" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="47ec-40dd-2b81-e6e3" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1330,7 +1330,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Clansman" id="2486-8866-20ff-c73d" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Clansman" id="2486-8866-20ff-c73d" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="8c8f-0013-1c66-6003" field="selections" scope="parent" shared="false" type="max" value="5"/>
             <constraint id="ffcf-8195-a472-4c49" field="selections" scope="parent" shared="false" type="min" value="1"/>
@@ -1511,7 +1511,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Beardlings" id="b2c3-4415-90be-485e" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Beardlings" id="b2c3-4415-90be-485e" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="e308-7c0a-2f8c-d036" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1532,7 +1532,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Beardling" id="28c1-5567-98a0-4013" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Beardling" id="28c1-5567-98a0-4013" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="dc38-9c4b-f113-2c18" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="0014-6cf6-16f3-d115" field="selections" scope="parent" shared="false" type="max" value="5"/>

@@ -48,7 +48,7 @@ Dark Elves Hate any High Elf warriors including High Elf Hired Swords.</descript
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Corsairs" id="7128-9928-4179-2fda" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Corsairs" id="7128-9928-4179-2fda" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="a6d7-800f-115b-d60d" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -69,7 +69,7 @@ Dark Elves Hate any High Elf warriors including High Elf Hired Swords.</descript
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Corsair" id="f9cc-610c-47ae-f601" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Corsair" id="f9cc-610c-47ae-f601" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="a8f4-9dad-4e4b-0bd3" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="1c7e-1e5a-12be-4173" field="selections" scope="parent" shared="false" type="max" value="5"/>
@@ -1613,7 +1613,7 @@ Dark Elves Hate any High Elf warriors including High Elf Hired Swords.</descript
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Shades" id="3ba4-0b72-2d78-be9f" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Shades" id="3ba4-0b72-2d78-be9f" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="81af-dad2-6ab0-3ab1" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1639,7 +1639,7 @@ Dark Elves Hate any High Elf warriors including High Elf Hired Swords.</descript
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Shade" id="942f-2d82-ff77-2c8f" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Shade" id="942f-2d82-ff77-2c8f" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="e7fd-ee78-9cb8-4219" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="02c1-2595-c0ac-c0cc" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
@@ -1827,7 +1827,7 @@ Dark Elves Hate any High Elf warriors including High Elf Hired Swords.</descript
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Cold One Beasthounds" id="0d70-0501-6ed2-b851" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Cold One Beasthounds" id="0d70-0501-6ed2-b851" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="0eff-7f7c-3036-b620" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1968,7 +1968,7 @@ Dark Elves Hate any High Elf warriors including High Elf Hired Swords.</descript
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Cold One Beasthound" id="29c0-de77-6183-283b" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Cold One Beasthound" id="29c0-de77-6183-283b" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="be14-0eca-e273-fbca" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="56de-c034-840f-1933" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="2"/>

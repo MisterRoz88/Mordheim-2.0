@@ -1084,7 +1084,7 @@ An Ogre warband may never hire any Hired Swords, except for Halflings (Scout, Th
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Bulls" id="35e6-e0be-4470-f605" collective="false" hidden="false" import="true" page="0" sortIndex="5" type="model">
+    <selectionEntry name="Bulls" id="35e6-e0be-4470-f605" collective="false" hidden="false" import="true" page="0" sortIndex="5" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="8df0-8b08-db7f-eb23" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1114,7 +1114,7 @@ An Ogre warband may never hire any Hired Swords, except for Halflings (Scout, Th
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Bull" id="7fb2-4c64-bda1-3b28" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Bull" id="7fb2-4c64-bda1-3b28" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="f255-283f-bbe0-ba88" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="24a3-6e69-5598-9bbb" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="2"/>
@@ -1302,7 +1302,7 @@ An Ogre warband may never hire any Hired Swords, except for Halflings (Scout, Th
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Half-growns" id="422e-9ae5-2a4b-237e" collective="false" hidden="false" import="true" page="0" sortIndex="6" type="model">
+    <selectionEntry name="Half-growns" id="422e-9ae5-2a4b-237e" collective="false" hidden="false" import="true" page="0" sortIndex="6" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="2738-98f9-5cdf-2b67" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1326,7 +1326,7 @@ An Ogre warband may never hire any Hired Swords, except for Halflings (Scout, Th
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Half-grown" id="d0fd-7cbd-0ca7-3be0" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Half-grown" id="d0fd-7cbd-0ca7-3be0" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="d679-a0f1-ba4c-aed0" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="9e05-ae64-5010-4cfe" field="selections" scope="parent" shared="false" type="max" value="2"/>
@@ -1507,7 +1507,7 @@ An Ogre warband may never hire any Hired Swords, except for Halflings (Scout, Th
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Sabretusk" id="63e7-ac89-e17a-d3f7" hidden="false" import="true" sortIndex="7" type="upgrade">
+    <selectionEntry name="Sabretusks" id="63e7-ac89-e17a-d3f7" hidden="false" import="true" sortIndex="7" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="0d74-6e18-b00e-427f" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1527,6 +1527,16 @@ An Ogre warband may never hire any Hired Swords, except for Halflings (Scout, Th
           <conditions>
             <condition childId="910c-6f18-d349-596b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="equalTo" value="1"/>
           </conditions>
+        </modifier>
+        <modifier affects="self.entries.forces.recursive" field="points" type="multiply" value="1">
+          <repeats>
+            <repeat childId="cdde-3efb-8eae-7f51" childName="Sabretusk" field="selections" repeats="1" roundUp="false" scope="63e7-ac89-e17a-d3f7" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier affects="self.entries.forces.recursive" field="wb-rating" type="multiply" value="1">
+          <repeats>
+            <repeat childId="cdde-3efb-8eae-7f51" childName="Sabretusk" field="selections" repeats="1" roundUp="false" scope="63e7-ac89-e17a-d3f7" shared="true" value="1"/>
+          </repeats>
         </modifier>
       </modifiers>
       <profiles>
@@ -1555,6 +1565,14 @@ An Ogre warband may never hire any Hired Swords, except for Halflings (Scout, Th
           <description>Even a Guide has difficulty controlling such feral beasts. At the beginning of the Ogres turn the Sabretusk must pass a Leadership test. If the test is failed, the opponent may move the Sabretusk this turn. An uncontrolled Sabretusk may charge models from his own warband!</description>
         </rule>
       </rules>
+      <selectionEntries>
+        <selectionEntry name="Sabretusk" id="cdde-3efb-8eae-7f51" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="abc8-2457-3950-44e4" field="selections" scope="parent" shared="false" type="min" value="1"/>
+            <constraint id="20e8-609e-63b4-2dca" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="2"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Promoted Bull" id="7d9f-08ac-aa42-8186" collective="false" hidden="false" import="true" page="0" sortIndex="4" type="model">
       <categoryLinks>

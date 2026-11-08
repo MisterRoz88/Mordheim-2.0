@@ -1072,7 +1072,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Flagellants" id="a66b-9264-76ae-023f" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Flagellants" id="a66b-9264-76ae-023f" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="1b39-1530-1476-a6d6" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1101,7 +1101,7 @@
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Flagellant" id="9989-b359-dec4-57f9" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Flagellant" id="9989-b359-dec4-57f9" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="055d-51ca-c683-ce7e" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="326c-86f2-d44c-8fb7" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
@@ -1289,7 +1289,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Zealots" id="c6da-e6fd-e82a-f3ab" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Zealots" id="c6da-e6fd-e82a-f3ab" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="9d8b-5c95-4ca7-33ec" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1310,7 +1310,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Zealot" id="91f5-fb6c-9459-a7d4" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Zealot" id="91f5-fb6c-9459-a7d4" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="81fb-a95e-b383-9ddd" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="a9ea-e404-87de-05a7" field="selections" includeChildForces="false" includeChildSelections="false" scope="parent" shared="false" type="max" value="5"/>
@@ -3680,7 +3680,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="War Hounds" id="1696-bc44-1145-c4c2" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="War Hounds" id="1696-bc44-1145-c4c2" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="4d55-0ef4-50f4-604a" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -3701,7 +3701,7 @@
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="War Hound" id="b188-4b06-e958-078d" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="War Hound" id="b188-4b06-e958-078d" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="cda9-33c0-2825-3f42" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="4ef0-b648-e067-f5cf" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="5"/>

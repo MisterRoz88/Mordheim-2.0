@@ -1472,7 +1472,7 @@ D6 Result
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Night Goblin Warriors" id="66b2-7d68-d6b6-124e" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Night Goblin Warriors" id="66b2-7d68-d6b6-124e" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="80c9-97bd-3d49-ef51" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1496,7 +1496,7 @@ D6 Result
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Night Goblin Warrior" id="802b-9715-a287-6e17" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Night Goblin Warrior" id="802b-9715-a287-6e17" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="dd2a-2bac-f453-1018" field="selections" scope="parent" shared="false" type="min" value="1"/>
           </constraints>
@@ -1676,7 +1676,7 @@ D6 Result
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Night Goblin Fanatics" id="e379-5670-0eb8-893c" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Night Goblin Fanatics" id="e379-5670-0eb8-893c" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="8f1d-f7c8-ad83-cb0c" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1705,7 +1705,7 @@ D6 Result
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Night Goblin Fanatic" id="0118-01c5-5d45-9ea7" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Night Goblin Fanatic" id="0118-01c5-5d45-9ea7" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="2211-d823-d9ca-1f23" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="e556-7aba-d1da-45e6" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="3"/>
@@ -1886,7 +1886,7 @@ D6 Result
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Cave Squigs" id="79f4-21ec-2ee2-0424" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Cave Squigs" id="79f4-21ec-2ee2-0424" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="c980-4ef8-6a69-2ff7" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -2028,7 +2028,7 @@ D6 Result
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Cave Squig" id="37ff-5b26-92dc-6efa" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Cave Squig" id="37ff-5b26-92dc-6efa" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="2a2e-1f4f-3cba-f412" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="da0d-3d89-dbe8-efd0" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
@@ -2082,7 +2082,7 @@ D6 Result
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Snotlings" id="282f-8164-aba0-a8ce" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Snotlings" id="282f-8164-aba0-a8ce" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="c389-ac75-390f-7450" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -2235,7 +2235,7 @@ D6 Result
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Snotling" id="9b74-9a32-f918-b23d" hidden="false" import="true" sortIndex="1" type="upgrade">
+        <selectionEntry name="Snotling" id="9b74-9a32-f918-b23d" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="ff22-0d98-068c-bc8c" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="1643-e902-a436-6155" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>

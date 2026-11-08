@@ -1067,7 +1067,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Deepwood Scouts" id="0b87-80cb-6603-499b" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Deepwood Scouts" id="0b87-80cb-6603-499b" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="ea6a-13e6-9db4-9e3b" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1096,7 +1096,7 @@
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Deepwood Scout" id="2086-03cb-9d1b-fbdf" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Deepwood Scout" id="2086-03cb-9d1b-fbdf" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="4547-ccdb-aa1b-14f5" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="6b37-6658-4086-8d35" field="selections" scope="parent" shared="false" type="max" value="5"/>
@@ -1277,7 +1277,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Glade Guards" id="2203-4cd8-010b-e970" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Glade Guards" id="2203-4cd8-010b-e970" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="d5a7-d400-8192-f66d" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1303,7 +1303,7 @@
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Galde Guard" id="7a4b-e976-e011-9716" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Galde Guard" id="7a4b-e976-e011-9716" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="2d41-2bfb-30b6-007e" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="5af7-f864-2535-e3be" field="selections" scope="parent" shared="false" type="max" value="5"/>

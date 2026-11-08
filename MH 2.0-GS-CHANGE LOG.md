@@ -2,45 +2,49 @@ Folder				Revision nr	Latest revision
 
 Mordheim 2.0			V1		20260312
 
-Beastman Raiders		V1		20260831
+Beastman Raiders		V2		20261026
 
-Dark Elves			V2		20260831
+Dark Elves			V3		20261026
 
 Druchii				V2		20260831
 
-Dwarf Treasure Hunters		V2		20260831
+Dwarf Treasure Hunters		V3		20261026
 
-Maneaters			V2		20260831
+Kislevites			V1		20261026
 
-Marienburg Mercenaries		V1		20260831
+Lizardmen			V1		20261104
 
-Middenheim Mercenaries		V1		20260831
+Maneaters			V3		20261026
 
-Night Goblins			V2		20260831
+Marienburg Mercenaries		V2		20261026
 
-Norse Explorers			V2		20260831
+Middenheim Mercenaries		V2		20261026
 
-Orc Mob				V2		20260831
+Night Goblins			V3		20261026
 
-Pirates				V2		20260831
+Norse Explorers			V3		20261026
 
-Reikland Mercenaries		V1		20260831
+Orc Mob				V3		20261026
 
-Shadow Warriors			V2		20260831
+Pirates				V3		20261026
 
-Skaven				V2		20260831
+Reikland Mercenaries		V2		20261026
 
-Tomb Guardians			V2		20260831
+Shadow Warriors			V3		20261026
 
-Undead				V2		20260831
+Skaven				V3		20261026
 
-Witch Hunters			V2		20260831
+Tomb Guardians			V3		20261026
 
-Wood Elves of Athen Loren	V2		20260831
+Undead				V3		20261026
 
-Characters			V1		20260329
+Witch Hunters			V3		20261026
 
-Common-data			V2		20260831
+Wood Elves of Athen Loren	V3		20261026
+
+Characters			V2		20261104
+
+Common-data			V4		20261104
 
 
 
@@ -48,7 +52,77 @@ Changelog
 
 Date		What
 
-20260831	Release
+20261104	Update
+
+&#x09;	- Common Data
+
+&#x09;		- Set reptile venom to visible for lizardmen
+
+&#x09;	- Characters
+
+&#x09;		- Corrected all the Hired Sword advancement tree from the hero to the henchmen progression ladder
+
+&#x09;	New warband:
+
+&#x09;		- added Lizardmen (V1)
+
+\-------------------------------------------------------------------------------------------
+
+20261026	Update
+
+&#x09;	- Common Data
+
+&#x09;		- Set Bearclaw necklace and vodka visible to kislevites only
+
+&#x09;	- Skaven
+
+&#x09;		- Added perfect killer rule to assassin adept
+
+&#x09;	- Maneaters
+
+&#x09;		- Set Sabretusk to henchmen group
+
+&#x09;	- Henchmen models/upgrade changed to Units/models (this allows for the number of models in the group to be shown easily readable in the app) for:
+
+&#x09;		- Beastmen Raiders
+
+&#x09;		- Dark Elves
+
+&#x09;		- Dwarf Treasure Hunters
+
+&#x09;		- Maneaters
+
+&#x09;		- Marienburg Mercenaries
+
+&#x09;		- Middenheim Mercenaries
+
+&#x09;		- Norse Explorers
+
+&#x09;		- Orc Mob
+
+&#x09;		- Pirates
+
+&#x09;		- Reikland Mercenaries
+
+&#x09;		- Shadow Warriors
+
+&#x09;		- Tomb Guardians
+
+&#x09;		- Undead
+
+&#x09;		- Witch Hunters
+
+&#x09;	- New warband:
+
+&#x09;		- Added Kislevites (V1)
+
+
+
+&#x09;
+
+\-------------------------------------------------------------------------------------------
+
+20260831	Update
 
 &#x09;	- Common-data (V2):
 

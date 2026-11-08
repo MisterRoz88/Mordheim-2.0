@@ -1014,7 +1014,7 @@ If the extra move takes the Orc or Goblin warrior within charge reach of an enem
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Orc Boyz" id="13a8-3294-58cb-4851" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Orc Boyz" id="13a8-3294-58cb-4851" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="8f7d-75f9-2eaa-abeb" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1038,7 +1038,7 @@ If the extra move takes the Orc or Goblin warrior within charge reach of an enem
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Orc Boy" id="8bda-1cfe-302d-7172" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Orc Boy" id="8bda-1cfe-302d-7172" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="c335-e5f6-5476-5694" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="11b9-0dc3-34d6-981d" field="selections" scope="parent" shared="false" type="max" value="5"/>
@@ -1219,7 +1219,7 @@ If the extra move takes the Orc or Goblin warrior within charge reach of an enem
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Goblin Warriors" id="f62b-24f8-6e04-918c" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Goblin Warriors" id="f62b-24f8-6e04-918c" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="cf50-a00c-b953-3c0e" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1251,7 +1251,7 @@ If the extra move takes the Orc or Goblin warrior within charge reach of an enem
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Goblin Warrior" id="e2b3-592f-ad22-9f6f" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Goblin Warrior" id="e2b3-592f-ad22-9f6f" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="11c2-9159-4632-429d" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="2e42-21dd-b480-b427" field="selections" scope="parent" shared="false" type="max" value="5"/>
@@ -1432,7 +1432,7 @@ If the extra move takes the Orc or Goblin warrior within charge reach of an enem
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Cave Squigs" id="42d4-b25d-cd12-38fe" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Cave Squigs" id="42d4-b25d-cd12-38fe" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="a614-b6a9-1086-530b" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -1574,7 +1574,7 @@ If the extra move takes the Orc or Goblin warrior within charge reach of an enem
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Cave Squig" id="1bf5-93e2-71c7-8f75" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Cave Squig" id="1bf5-93e2-71c7-8f75" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="4ebd-bcec-f691-8a4b" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="eaa8-d63f-8e1a-6d5e" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>

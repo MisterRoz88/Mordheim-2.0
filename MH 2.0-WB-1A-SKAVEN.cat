@@ -274,6 +274,11 @@
           </modifiers>
         </profile>
       </profiles>
+      <rules>
+        <rule name="Perfect Killer" id="2bf2-96cd-9f56-bc6e" hidden="false">
+          <description>An Assassin Adept always has an extra -1 modifier to any armour save the enemy has to take against wounds they inflicted (both with shooting and close combat weapons).</description>
+        </rule>
+      </rules>
       <selectionEntries>
         <selectionEntry name="Skills" id="b988-54a3-89eb-3db5" hidden="false" import="true" sortIndex="5" type="upgrade">
           <constraints>
@@ -2768,7 +2773,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Giant Rats" id="7173-bfa8-14de-fd2a" collective="false" hidden="false" import="true" page="0" type="upgrade">
+    <selectionEntry name="Giant Rats" id="7173-bfa8-14de-fd2a" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="6273-85fd-53f7-0371" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Marienburg Mercenaries (1a)" id="d915-a177-c611-1429" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Marienburg Mercenaries (1a)" id="d915-a177-c611-1429" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Characters" id="be4c-da40-bd92-4246" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
     <catalogueLink name="Common-data" id="62aa-3206-f7c8-5f9e" importRootEntries="true" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
@@ -1075,7 +1075,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         <categoryLink name="Heroes" id="c0ad-faa8-ed25-073e" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="20"/>
+        <cost name="pts" typeId="points" value="25"/>
         <cost name="Warband Rating" typeId="wb-rating" value="5"/>
       </costs>
       <entryLinks>
@@ -4513,7 +4513,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Marksmen" id="dabb-4329-1490-fc9e" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Marksmen" id="dabb-4329-1490-fc9e" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="5048-03b8-45f9-2f26" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -4534,7 +4534,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Marksman" id="cff2-f541-00e5-dcf5" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Marksman" id="cff2-f541-00e5-dcf5" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="4a2c-c75f-94d8-8f28" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="7973-8bc9-ccaa-8d7e" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="7"/>
@@ -4722,7 +4722,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Swordsmen" id="16bf-f46f-5179-79b2" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Swordsmen" id="16bf-f46f-5179-79b2" collective="false" hidden="false" import="true" page="0" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="186b-780b-7098-c755" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -4748,7 +4748,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Swordsman" id="6100-22b0-ffc5-1e11" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Swordsman" id="6100-22b0-ffc5-1e11" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="20c3-5ff0-15ef-81c6" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="cd19-233f-c012-7479" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
