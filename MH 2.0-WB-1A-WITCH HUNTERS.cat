@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Witch Hunters (1a)" id="9c22-fb06-fa2e-619c" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Witch Hunters (1a)" id="9c22-fb06-fa2e-619c" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="4" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Characters" id="eff9-8e6a-243a-b165" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
     <catalogueLink name="common-data" id="d19e-164f-1365-1d9c" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
@@ -3775,9 +3775,6 @@
     <selectionEntryGroup name="Prayers of Sigmar" id="85cc-43c1-4efe-6994" collective="false" hidden="false" import="true">
       <selectionEntries>
         <selectionEntry name="Hearts of Steel" id="f68a-1898-6c27-2d04" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
-          <constraints>
-            <constraint id="2267-47c7-d952-0ca6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3791,13 +3788,22 @@
 
 Any allied warriors within 8&quot; of the warrior become immune to fear and all alone tests. IN addition, the whole warband gains +1 to any Rout tests they have to make. The effects of this spell last until the caster is knocked down, stunned or put out of action. If cast again the effects are not cumulative, ie, the maximum bonus to Rout tests remains +1</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="f68a-1898-6c27-2d04" childName="Hearts of Steel" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="f68a-1898-6c27-2d04" childName="Hearts of Steel" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="The Hammer of Sigmar" id="2888-d739-828d-e519" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
-          <constraints>
-            <constraint id="b7a5-aebd-b331-37ae" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3811,13 +3817,22 @@ Any allied warriors within 8&quot; of the warrior become immune to fear and all 
 
 The wielder gains +2 Strength in hand-to-hand combat and all hits he inflicts cause double damage (eg, 2 wounds instead of 1). The Priest must test each shooting phase he wants to use the Hammer.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="2888-d739-828d-e519" childName="The Hammer of Sigmar" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="2888-d739-828d-e519" childName="The Hammer of Sigmar" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Soulfire" id="5dd7-50da-2754-bcb2" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
-          <constraints>
-            <constraint id="ef01-d60e-3c4a-e900" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3831,13 +3846,22 @@ The wielder gains +2 Strength in hand-to-hand combat and all hits he inflicts ca
 
 All enemy models within 4&quot; of the servant of Sigmar suffer a Strength 3 hit. No armour saves are allowed. The servants of darkness and Chaos are especially susceptible to Sigmar’s holy power. Undead and Possessed models in range suffer a Strength 5 hit instead.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="5dd7-50da-2754-bcb2" childName="Soulfire" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="5dd7-50da-2754-bcb2" childName="Soulfire" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Healing Hand" id="dc34-0c15-1591-5dbc" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
-          <constraints>
-            <constraint id="5bc9-0ce8-b033-ef8e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3851,13 +3875,22 @@ All enemy models within 4&quot; of the servant of Sigmar suffer a Strength 3 hit
 
 Any one model within 2&quot; of the Priest (including himself) may be healed. The warrior is restored to his full quota of Wounds. In addition, if any friendly models within 2&quot; are stunned or knocked down, they immediately come to their senses, stand up, and continue fighting as normal.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="dc34-0c15-1591-5dbc" childName="Healing Hand" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="dc34-0c15-1591-5dbc" childName="Healing Hand" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Armour of Righteousness" id="dbd3-de5e-586e-3c45" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
-          <constraints>
-            <constraint id="97d5-4395-56f8-0159" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3874,13 +3907,22 @@ The Priest has an armour save of 2+ which replaces his normal armour save. In ad
 
 The power of the Armour of Righteousness lasts until the beginning of the Priest’s next Shooting phase.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="dbd3-de5e-586e-3c45" childName="Armour of Righteousness" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="dbd3-de5e-586e-3c45" childName="Armour of Righteousness" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Shield of Faith" id="0bac-920e-a65e-ddee" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
-          <constraints>
-            <constraint id="c5b8-fcec-7e8d-899f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3894,6 +3936,18 @@ The power of the Armour of Righteousness lasts until the beginning of the Priest
 
 The Priest is immune to all spells. Roll at the beginning of each turn in the recovery phase. On a roll of 1 or 2 the shield disappears.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="0bac-920e-a65e-ddee" childName="Shield of Faith" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="0bac-920e-a65e-ddee" childName="Shield of Faith" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>

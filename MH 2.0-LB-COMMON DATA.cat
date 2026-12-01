@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Common-data" id="3bb6-7cc0-7ec1-8071" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="true" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Common-data" id="3bb6-7cc0-7ec1-8071" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="true" revision="5" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <publications>
     <publication name="Mordheimer" id="ff9f-57aa-73d7-1c50" hidden="false" publisherUrl="https://www.mordheimer.net/docs/weapons-armour"/>
   </publications>
@@ -449,7 +449,7 @@ result as knocked down instead. This save is not modified by the opponent’s St
 Henchmen and Hired Swords get new advances at 2, 5, 9 and 14 experience.</description>
     </rule>
     <rule name="Fear" id="cdc8-da3b-a2ed-d841" hidden="false" page="0">
-      <description>A model must take a Fear test (ie, test against his Leadership) in the following situations. 
+      <description>This warrior causes fear. A model must take a Fear test (ie, test against his Leadership) in the following situations.
 Note that creatures that cause fear can ignore these tests.
 a) If the model is charged by a warrior or a creature which causes fear. If a warrior is charged by an enemy that he fears then he must take a test to overcome that fear. Test when the charge is declared and is determined to be within range. If the test is passed the model may fight as normal. If it is failed, the model must roll 6s to score hits in that round of combat.
 b) If the model wishes to charge a fearcausing enemy. If a warrior wishes to charge an enemy that it fears then it must take a test to overcome this. If it fails the model may not charge and must remain stationary for the turn. Treat this as a failed charge.</description>
@@ -863,7 +863,7 @@ a -2 save modifier, regardless of the firer’s Strength.</description>
         <infoLink name="Durability" id="b04e-4193-50d2-b2fc" hidden="false" targetId="467e-ae65-a946-a1a9" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Barding" id="675f-2126-9108-d6e0" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Barding" id="675f-2126-9108-d6e0" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">+1</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Movement Penalty; Durability; Rare 8; Warhorse only</characteristic>
@@ -885,7 +885,7 @@ a -2 save modifier, regardless of the firer’s Strength.</description>
         <infoLink name="Parry" id="362e-9b2e-c04d-89e3" hidden="false" targetId="17dc-9c49-08e1-af45" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Buckler" id="8b6c-9980-e7ef-799a" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Buckler" id="8b6c-9980-e7ef-799a" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b"/>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Parry</characteristic>
@@ -902,7 +902,7 @@ a -2 save modifier, regardless of the firer’s Strength.</description>
         <infoLink name="No Movement Penalty" id="4e9a-43bf-8078-1f4a" hidden="false" targetId="8cd7-6445-1a13-2f54" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Gromril Armour" id="dda4-b2d8-d680-6abe" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Gromril Armour" id="dda4-b2d8-d680-6abe" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">4+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">No Movement Penalty; Rare 11</characteristic>
@@ -919,7 +919,7 @@ a -2 save modifier, regardless of the firer’s Strength.</description>
         <infoLink name="Movement Penalty" id="c559-d063-ca33-1550" hidden="false" targetId="338f-5285-d9a5-bb31" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Heavy Armor" id="ec5d-8870-ca16-a030" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Heavy Armor" id="ec5d-8870-ca16-a030" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">5+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Movement Penalty</characteristic>
@@ -936,7 +936,7 @@ a -2 save modifier, regardless of the firer’s Strength.</description>
         <infoLink name="Avoid Stun" id="7717-307b-23a1-70cf" hidden="false" targetId="8747-e16d-0f7e-5561" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Helmet" id="23e6-4bf8-79b0-7c88" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Helmet" id="23e6-4bf8-79b0-7c88" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b"/>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Avoid Stun</characteristic>
@@ -953,7 +953,7 @@ a -2 save modifier, regardless of the firer’s Strength.</description>
         <infoLink name="No Movement Penalty" id="efb8-32c3-845a-b644" hidden="false" targetId="8cd7-6445-1a13-2f54" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Ithilmar Armour" id="e528-41b5-0030-f74d" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Ithilmar Armour" id="e528-41b5-0030-f74d" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">5+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">No Movement Penalty; Rare 11</characteristic>
@@ -970,7 +970,7 @@ a -2 save modifier, regardless of the firer’s Strength.</description>
         <infoLink name="No Movement Penalty" id="bdb9-ff8e-89f6-c5ba" hidden="false" targetId="8cd7-6445-1a13-2f54" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Light Armor" id="a2ac-a89e-b243-b760" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Light Armor" id="a2ac-a89e-b243-b760" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">No Movement Penalty</characteristic>
@@ -987,7 +987,7 @@ a -2 save modifier, regardless of the firer’s Strength.</description>
         <infoLink name="Combined Save" id="264d-7cf2-0723-91f0" hidden="false" targetId="7d6d-ef0f-cc92-861e" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Shield" id="5609-d9de-b234-dbe7" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Shield" id="5609-d9de-b234-dbe7" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">+1</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Combined Save</characteristic>
@@ -1162,7 +1162,8 @@ Ignores the special rules for Animosity.</description>
     </selectionEntry>
     <selectionEntry name="Free Dagger" id="0d0b-ed37-d8b0-4cbf" collective="false" hidden="false" import="true" page="0" type="upgrade">
       <constraints>
-        <constraint id="9b92-2102-66d6-ea09" field="selections" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="9b92-2102-66d6-ea09-min" field="selections" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="9b92-2102-66d6-ea09-max" field="selections" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -1787,7 +1788,7 @@ Side effects: After the battle, roll 2D6. On a roll of 2-3, the model becomes ad
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Holy Tome" id="42a9-c5a8-7147-0e7a" collective="false" hidden="false" import="true" page="0" type="upgrade">
+    <selectionEntry name="Holy Tome" id="42a9-c5a8-7147-0e7a" collective="false" hidden="true" import="true" page="0" type="upgrade">
       <costs>
         <cost name="pts" typeId="points" value="0"/>
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -1795,6 +1796,18 @@ Side effects: After the battle, roll 2D6. On a roll of 2-3, the model becomes ad
       <entryLinks>
         <entryLink name="Gold" id="b495-43ca-029a-4ea6" hidden="false" import="true" targetId="deca-5737-6234-23a1" type="selectionEntry"/>
       </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="2d02-6fbd-abfe-fad9" childName="Sisters of Sigmar" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="9c22-fb06-fa2e-619c" childName="Witch Hunters (1a)" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <rules>
         <rule name="Holy Tome" id="7939-3589-c813-0ad8" hidden="false" page="0">
           <description>Warrior Priest or Sister of Sigmar with a holy tome can add +1 to the score when determining whether he (or she) can recite a spell successfully or not.</description>
@@ -2260,6 +2273,13 @@ Any models that have a Regeneration special rule (like Trolls) will not be able 
       <infoLinks>
         <infoLink name="Concussion" id="d274-6e56-4bde-daeb" hidden="false" targetId="f08e-fc7a-fca1-6a49" type="rule"/>
       </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="2d02-6fbd-abfe-fad9" childName="Sisters of Sigmar" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <profiles>
         <profile name="Sigmarite Warhammer" id="fdf9-610c-e8fc-eaf8" hidden="false" page="0" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon">
           <characteristics>
@@ -2567,7 +2587,7 @@ Gnoblar Fighters never gain experience, and if they are put out of action they h
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
       </costs>
       <profiles>
-        <profile name="Toughened Leathers" id="d961-5c8b-37be-340f" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Toughened Leathers" id="d961-5c8b-37be-340f" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Toughened Leathers</characteristic>
@@ -2583,7 +2603,12 @@ Even though Toughened Leathers are purchased as miscellaneous equipment and need
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Advancement (Hero)" id="c26e-414e-293-2621" collective="false" hidden="false" import="true" type="upgrade"/>
+    <selectionEntry name="Advancement (Hero)" id="c26e-414e-293-2621" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="f983-fe4b-65c8-b54f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="0"/>
+        <constraint id="a79c-4fb2-4100-9f13" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="0"/>
+      </constraints>
+    </selectionEntry>
     <selectionEntry name="Advancement (Henchmen)" id="583e-a0c5-873-acdc" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="c5e-408b-3baf-1f9e" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="0"/>
@@ -3033,6 +3058,13 @@ Even though Toughened Leathers are purchased as miscellaneous equipment and need
         <infoLink name="Cannot Be Parried" id="a2f9-3aee-0cfd-2607" hidden="false" targetId="4c5d-8eb3-cef3-23ef" type="rule"/>
         <infoLink name="Whipcrack" id="b0b7-0aff-59f7-321e" hidden="false" targetId="0235-2508-7101-38d9" type="rule"/>
       </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="2d02-6fbd-abfe-fad9" childName="Sisters of Sigmar" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <profiles>
         <profile name="Steel Whip" id="f082-a070-8034-896b" hidden="false" page="0" typeId="9db87680-6ee5-b46c-48ca-dcd1c5de1bad" typeName="HtH Weapon">
           <characteristics>
@@ -4366,6 +4398,13 @@ Any and all models in its path are automatically hit by a Strength 3 hit.</descr
       <infoLinks>
         <infoLink name="Double-barrelled" id="b5bc-e8df-5cd9-94e3" hidden="false" targetId="54a8-cbd7-7ba5-6778" type="rule"/>
       </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="25c2-f76e-40a4-8a74" childName="Ostlander Mercenaries (1a)" field="selections" includeChildForces="true" includeChildSelections="true" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <profiles>
         <profile name="Ostlander Double-barrelled Hunting Rifle" id="8af5-1638-8396-75d0" hidden="false" page="0" typeId="c4b0233c-e5d1-2b41-3446-45a745fbbbec" typeName="Ranged Weapon">
           <characteristics>
@@ -4384,6 +4423,13 @@ Any and all models in its path are automatically hit by a Strength 3 hit.</descr
       <infoLinks>
         <infoLink name="Double-barrelled" id="6aa2-8813-0c6f-f3fd" hidden="false" targetId="54a8-cbd7-7ba5-6778" type="rule"/>
       </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="25c2-f76e-40a4-8a74" childName="Ostlander Mercenaries (1a)" field="selections" includeChildForces="true" includeChildSelections="true" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <profiles>
         <profile name="Ostlander Double-barrelled Pistol" id="6706-1922-9a59-11b5" hidden="false" page="0" typeId="c4b0233c-e5d1-2b41-3446-45a745fbbbec" typeName="Ranged Weapon">
           <characteristics>
@@ -6530,7 +6576,7 @@ Note that as soon as one of the wheels is destroyed (i.e. loses its last wound) 
         <infoLink name="Durability" id="94a3-a7de-05a2-b4e3" hidden="false" targetId="467e-ae65-a946-a1a9" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Barding" id="ca69-1224-2735-4114" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Barding" id="ca69-1224-2735-4114" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">+1</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Movement Penalty; Durability; Rare 11; Bretonnian Warhorse only</characteristic>
@@ -6557,7 +6603,7 @@ Note that as soon as one of the wheels is destroyed (i.e. loses its last wound) 
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Chaos Armour" id="71ad-79f5-d33a-f72e" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Chaos Armour" id="71ad-79f5-d33a-f72e" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">4+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Cost; Gift of Chaos; Spellcasters Armour; No Movement Penalty; Rare 13; Marauders of Chaos, Norse, Beastmen, Chaos Dwarfs, Possessed and Carnival of Chaos only</characteristic>
@@ -6574,7 +6620,7 @@ Note that as soon as one of the wheels is destroyed (i.e. loses its last wound) 
         <infoLink name="Avoid Stun" id="c7a1-c22d-5f2d-ca7d" hidden="false" targetId="8747-e16d-0f7e-5561" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Cooking Pot Helmet" id="0940-6d5f-7aab-31c9" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Cooking Pot Helmet" id="0940-6d5f-7aab-31c9" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b"/>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Avoid Stun; Mootlanders only</characteristic>
@@ -6588,7 +6634,7 @@ Note that as soon as one of the wheels is destroyed (i.e. loses its last wound) 
         <cost name="Warband Rating" typeId="wb-rating" value="0"/>
       </costs>
       <profiles>
-        <profile name="Kite Shield" id="a60f-0467-31b0-24a5" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Kite Shield" id="a60f-0467-31b0-24a5" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">5+ on foot, 6+ mounted</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Save; Bretonnian Chapel Guard Knights only</characteristic>
@@ -6610,7 +6656,7 @@ Note that as soon as one of the wheels is destroyed (i.e. loses its last wound) 
         <infoLink name="Movement Penalty" id="9e00-df58-e4a7-9cc0" hidden="false" targetId="338f-5285-d9a5-bb31" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Lamellar Armour" id="e655-dc55-6844-fccd" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Lamellar Armour" id="e655-dc55-6844-fccd" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">4+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Movement Penalty; Rare 9</characteristic>
@@ -6628,7 +6674,7 @@ Note that as soon as one of the wheels is destroyed (i.e. loses its last wound) 
         <infoLink name="No Movement Penalty" id="7065-810e-caaf-757f" hidden="false" targetId="8cd7-6445-1a13-2f54" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Mechanical Suit" id="6c46-853e-cc36-e48a" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Mechanical Suit" id="6c46-853e-cc36-e48a" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">4+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Cost; Gift of Chaos; Spellcasters Armour; No Movement Penalty; Suited and Booted; Rare 14; Chaos Dwarfs only</characteristic>
@@ -6656,7 +6702,7 @@ Note that as soon as one of the wheels is destroyed (i.e. loses its last wound) 
         <infoLink name="Combined Save" id="2033-1597-adee-e8ad" hidden="false" targetId="7d6d-ef0f-cc92-861e" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Pavise" id="6811-1cb1-8afc-b6ce" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Pavise" id="6811-1cb1-8afc-b6ce" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Cover; Pavise; Combined Save; Rare 8</characteristic>
@@ -7412,7 +7458,7 @@ Strength is used for close combat weapons, the bonus applies to all such weapons
         </selectionEntry>
         <selectionEntry name="Strongman" id="19cd-d2c3-587c-5cf4" collective="false" hidden="false" import="true" page="0" type="upgrade">
           <constraints>
-            <constraint id="04e5-339d-cab2-fa1e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+            <constraint id="eef8-ee58-de4f-c7a7" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
@@ -8310,10 +8356,7 @@ D6 Result
     </selectionEntryGroup>
     <selectionEntryGroup name="Lesser Magic" id="a3f3-c818-b3b5-e29a" hidden="false">
       <selectionEntries>
-        <selectionEntry name="1 Fires of U’Zhul" id="81bc-c848-2c46-ed6f" collective="false" hidden="false" import="true" page="0" type="model">
-          <constraints>
-            <constraint id="df4f-81d4-0143-95e8" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
+        <selectionEntry name="Fires of U’Zhul" id="81bc-c848-2c46-ed6f" collective="false" hidden="false" import="true" page="0" sortIndex="1" type="model">
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -8324,13 +8367,22 @@ D6 Result
                 <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
                 <characteristic name="Effect" typeId="0592-3510-8508-7263">The fireball has a range of 18&quot; and causes one Strength 4 hit. It strikes the first model in its path. Armour saves are taken as normal (ie, with -1 modifier).</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="81bc-c848-2c46-ed6f" childName="1 Fires of U’Zhul" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="81bc-c848-2c46-ed6f" childName="1 Fires of U’Zhul" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="2 Flight of Zimmeran" id="5b9e-a264-41a4-ad2f" collective="false" hidden="false" import="true" page="0" type="upgrade">
-          <constraints>
-            <constraint id="1d36-3782-37cd-fa45" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
+        <selectionEntry name="Flight of Zimmeran" id="5b9e-a264-41a4-ad2f" collective="false" hidden="false" import="true" page="0" sortIndex="2" type="upgrade">
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -8342,13 +8394,22 @@ D6 Result
                 <characteristic name="Effect" typeId="0592-3510-8508-7263">The wizard may immediately move anywhere within 12&quot;, including into base contact with an enemy, in which case he counts as charging.
 If he engages a fleeing enemy in the close combat phase he will score 1 automatic hit and then his opponent will flee again (if he survives).</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="5b9e-a264-41a4-ad2f" childName="2 Flight of Zimmeran" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="5b9e-a264-41a4-ad2f" childName="2 Flight of Zimmeran" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="3 Dread of Aramar" id="fb6a-aa60-510a-7a88" collective="false" hidden="false" import="true" page="0" type="upgrade">
-          <constraints>
-            <constraint id="e4b0-8b47-b9f8-3cc4" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
+        <selectionEntry name="Dread of Aramar" id="fb6a-aa60-510a-7a88" collective="false" hidden="false" import="true" page="0" sortIndex="3" type="upgrade">
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -8359,13 +8420,22 @@ If he engages a fleeing enemy in the close combat phase he will score 1 automati
                 <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
                 <characteristic name="Effect" typeId="0592-3510-8508-7263">A single model within 12&quot; of the wizard must pass a Leadership test or flee 2D6&quot; directly away from him. If he flees, he must test at the start of each of his own movement phases and will continue to flee until he passes a test. Note that this spell does not affect Undead or any model immune to fear.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="fb6a-aa60-510a-7a88" childName="3 Dread of Aramar" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="fb6a-aa60-510a-7a88" childName="3 Dread of Aramar" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="4 Silver Arrows of Arha" id="7d63-bb89-4f24-afa3" collective="false" hidden="false" import="true" page="0" type="upgrade">
-          <constraints>
-            <constraint id="eef1-c013-63f1-7222" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
+        <selectionEntry name="Silver Arrows of Arha" id="7d63-bb89-4f24-afa3" collective="false" hidden="false" import="true" page="0" sortIndex="4" type="upgrade">
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -8377,13 +8447,22 @@ If he engages a fleeing enemy in the close combat phase he will score 1 automati
                 <characteristic name="Effect" typeId="0592-3510-8508-7263">Unlike other spells, this cannot be cast whilst in hand-to-hand combat. The spell summons D6+2 arrows which the wizard can use to shoot against one enemy model. The arrows have a range of 24&quot;. Use the wizard’s own Ballistic Skill to determine whether he hits or not, but ignore movement, range and cover penalties.
 The arrows cause one S3 hit each.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="7d63-bb89-4f24-afa3" childName="4 Silver Arrows of Arha" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="7d63-bb89-4f24-afa3" childName="4 Silver Arrows of Arha" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="5 Luck of Shemtek" id="7fd5-a3aa-517b-90d9" collective="false" hidden="false" import="true" page="0" type="upgrade">
-          <constraints>
-            <constraint id="61b5-0007-a734-b66e" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
+        <selectionEntry name="Luck of Shemtek" id="7fd5-a3aa-517b-90d9" collective="false" hidden="false" import="true" page="0" sortIndex="5" type="upgrade">
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -8394,13 +8473,22 @@ The arrows cause one S3 hit each.</characteristic>
                 <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">6</characteristic>
                 <characteristic name="Effect" typeId="0592-3510-8508-7263">The wizard may re-roll all his failed dice rolls, though the second results stand. The effect lasts until the beginning of his own next turn.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="7fd5-a3aa-517b-90d9" childName="5 Luck of Shemtek" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="7fd5-a3aa-517b-90d9" childName="5 Luck of Shemtek" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="6 Sword of Rezhebel" id="b1ac-6655-5824-7bdb" collective="false" hidden="false" import="true" page="0" type="upgrade">
-          <constraints>
-            <constraint id="38b0-5517-abfd-0196" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
+        <selectionEntry name="Sword of Rezhebel" id="b1ac-6655-5824-7bdb" collective="false" hidden="false" import="true" page="0" sortIndex="6" type="upgrade">
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -8411,6 +8499,18 @@ The arrows cause one S3 hit each.</characteristic>
                 <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
                 <characteristic name="Effect" typeId="0592-3510-8508-7263">The sword gives the wizard +1 Attack, +2 Strength and +2 Weapon Skill. Take a Leadership test at the beginning of each of the wizard’s own turns. If the test fails, the sword disappears.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="b1ac-6655-5824-7bdb" childName="6 Sword of Rezhebel" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="b1ac-6655-5824-7bdb" childName="6 Sword of Rezhebel" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>

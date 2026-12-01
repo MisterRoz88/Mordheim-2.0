@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Orc Mob (1a)" id="95c4-b246-00ed-b11e" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Orc Mob (1a)" id="95c4-b246-00ed-b11e" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="4" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="common-data" id="1cfc-cfb7-7954-5b60" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
     <catalogueLink name="Characters" id="76ea-8efd-daa6-1230" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
@@ -2741,9 +2741,6 @@ If the extra move takes the Orc or Goblin warrior within charge reach of an enem
     <selectionEntryGroup name="Waaaagh! Magic" id="3f8d-99b7-0de9-31c6" collective="false" hidden="false" import="true">
       <selectionEntries>
         <selectionEntry name="Oi! Gerroff!" id="8856-6613-92fc-cc92" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
-          <constraints>
-            <constraint id="e34f-f0da-f624-ec47" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2757,13 +2754,22 @@ If the extra move takes the Orc or Goblin warrior within charge reach of an enem
 
 Range 8&quot;. Moves any enemy model within range D6&quot; directly away from the Shaman. If the target collides with another model or a building, both suffer 1 S3 hit. Note: Very handy for dropping people from high buildings with. May not be cast on models in hand-to-hand combat.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="8856-6613-92fc-cc92" childName="Oi! Gerroff!" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="8856-6613-92fc-cc92" childName="Oi! Gerroff!" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Led’z go" id="718a-2d42-b75e-c1c3" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
-          <constraints>
-            <constraint id="b680-e19b-c0ea-bf4b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2777,13 +2783,22 @@ Range 8&quot;. Moves any enemy model within range D6&quot; directly away from th
 
 Any Orc or Goblin within 4&quot; of the Shaman will automatically strike first in hand-to-hand combat regardless of other circumstances. The spell only lasts until the caster is knocked down, stunned or taken out of action.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="718a-2d42-b75e-c1c3" childName="Led’z go" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="718a-2d42-b75e-c1c3" childName="Led’z go" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Zzap!" id="0ebf-5fe5-b09f-8308" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
-          <constraints>
-            <constraint id="8aa0-699f-6597-16d2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2797,13 +2812,22 @@ Any Orc or Goblin within 4&quot; of the Shaman will automatically strike first i
 
 Range 12&quot;. Causes D3 S4 hits on the closest enemy target, with no armour saves allowed.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="0ebf-5fe5-b09f-8308" childName="Zzap!" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="0ebf-5fe5-b09f-8308" childName="Zzap!" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Clubba" id="45bb-da90-b680-dee2" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
-          <constraints>
-            <constraint id="cfcb-b461-0deb-87bc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2817,13 +2841,22 @@ Range 12&quot;. Causes D3 S4 hits on the closest enemy target, with no armour sa
 
 The ectoplasmic club counts as a normal club with +2 Strength bonus and gives the Shaman +1 attack as well. This spell lasts until the Shaman suffers a wound.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="45bb-da90-b680-dee2" childName="Clubba" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="45bb-da90-b680-dee2" childName="Clubba" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Fire of Gork" id="0327-8684-0b34-b186" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
-          <constraints>
-            <constraint id="a7b7-7902-daa0-9488" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2837,13 +2870,22 @@ The ectoplasmic club counts as a normal club with +2 Strength bonus and gives th
 
 Range 12&quot;. Each of the two bolts causes D3 S3 hits; the bolts can either be fired both at the closest enemy target or split between the two closest enemy targets.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="0327-8684-0b34-b186" childName="Fire of Gork" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="0327-8684-0b34-b186" childName="Fire of Gork" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Fooled Ya!" id="3fc0-36bf-1c4b-1f66" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
-          <constraints>
-            <constraint id="90fb-8ae9-abbf-d7ee" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2857,6 +2899,18 @@ Range 12&quot;. Each of the two bolts causes D3 S3 hits; the bolts can either be
 
 No enemy may charge the Shaman during their next turn. If the Shaman is engaged in hand-to-hand combat he may immediately move 4&quot; away.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="3fc0-36bf-1c4b-1f66" childName="Fooled Ya!" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="3fc0-36bf-1c4b-1f66" childName="Fooled Ya!" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>

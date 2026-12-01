@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Skaven (1a)" id="8ce1-e1e6-5c2b-a14c" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" publicationId="b830-1063-5e63-5dd8" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Skaven (1a)" id="8ce1-e1e6-5c2b-a14c" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" publicationId="b830-1063-5e63-5dd8" revision="4" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Characters" id="cc6d-d673-91b7-4454" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
     <catalogueLink name="common-data" id="bfdc-84f5-642f-a508" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
@@ -1073,7 +1073,7 @@
             <constraint id="f2a6-64a5-e784-def3-max" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Magic of the Horned Rat" id="56d9-b448-3618-3170" collapsible="true" hidden="false" import="true" targetId="e79d1530-e0da-1681-1b2a-f57bc2c48d13" type="selectionEntryGroup"/>
+            <entryLink name="Magic of the Horned Rat" id="56d9-b448-3618-3170" collapsible="true" hidden="false" import="true" targetId="14c5-c1db-c88b-94e1" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
         <selectionEntry name="Serious Injuries" id="30f2-e8d3-e2d1-06e1" hidden="false" import="true" sortIndex="7" type="upgrade">
@@ -2914,112 +2914,6 @@
     </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Magic of the Horned Rat" id="e79d1530-e0da-1681-1b2a-f57bc2c48d13" collective="false" hidden="false" import="true">
-      <selectionEntries>
-        <selectionEntry name="Children of the Horned Rat" id="acff8691-a0bb-bafb-238e-cc6d8b71239b" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
-          <constraints>
-            <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Children of the Horned Rat" id="9869-7de3-37bb-9848" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">Auto</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">This spell must be used before the game, and may only be used once. When cast, the spell summons D3 Giant Rats, which are placed within 6&quot; of the Sorcerer. The Sorcerer may cast this spell successfully only once per battle, and the rats disappear after the battle. They do not count towards the maximum size of the Skaven warband.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Warpfire" id="92ab0dec-43fe-a9a0-c798-6b79b935c56e" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
-          <constraints>
-            <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Warpfire" id="bda9-0e6d-3fb7-70e2" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The spell has a range of 8&quot;, hitting the first model in its path. The spell causes D3 Strength 4 hits on its target, and one Strength 3 hit on each model within 2&quot; of the target.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Gnawdoom" id="8b126bd4-6ed6-c4c7-8a03-7d3446dd7edc" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
-          <constraints>
-            <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Gnawdoom" id="66b5-61c2-fb8d-be37" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Gnawdoom causes 2D6 Strength 1 hits on a single model within 8&quot; of the caster.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Eye of the Warp" id="6f96adf2-e1c3-6b3e-0b1a-c0d05a44c2e8" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
-          <constraints>
-            <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Eye of the Warp" id="7f64-3c39-1adc-ae49" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">All standing models in base contact with the Sorcerer must take an immediate Leadership test. If they fail, they each suffer a Strength 3 hit and must run 2D6&quot; directly away from the Sorcerer, exactly as if they had lost their nerve when fighting against more than one opponent.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Sorcerer&apos;s Curse" id="78223607-c19f-170b-baac-31fc3b30572a" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
-          <constraints>
-            <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Sorcerer&apos;s Curse" id="73b4-3530-fc83-8a56" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">6</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The spell has a range of 12&quot; and affects a single model within range. The target must re-roll any successful armour saves and to hit rolls during the Skaven hand-to-hand phase and his own next shooting and hand-to-hand combat phases.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Black Fury" id="0258ef21-24e5-08f9-2e4e-c75fa0ff828d" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
-          <constraints>
-            <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Black Fury" id="85f4-8265-02cb-5ba8" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Sorcerer may immediately charge any enemy model within 12&quot; (ignoring any terrain and interposing models) and gains 2 extra Attacks and +1 Strength during this turn’s hand-to-hand combat phase only.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-      </selectionEntries>
-    </selectionEntryGroup>
     <selectionEntryGroup name="Special Skills (Skaven)" id="0d5ab763-c126-029a-3da9-203abeafdb53" collapsible="true" collective="false" hidden="false" import="true">
       <selectionEntries>
         <selectionEntry name="Tail Fighting" id="883b093d-f3b4-b329-4dac-c84c87327028" collective="false" hidden="false" import="true" page="0" sortIndex="2" type="upgrade">
@@ -3236,6 +3130,174 @@
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Magic of the Horned Rat" id="14c5-c1db-c88b-94e1" collective="false" hidden="false" import="true">
+      <selectionEntries>
+        <selectionEntry name="Warpfire" id="bbd9-c003-5e3b-d395" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Warpfire" id="009e-c693-ab07-8013" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">A green flame leaps from the outstretched paw of the Sorcerer and burns its victims with indescribable agony.
+
+The spell has a range of 8&quot;, hitting the first model in its path. The spell causes D3 Strength 4 hits on its target, and one Strength 3 hit on each model within 2&quot; of the target.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="bbd9-c003-5e3b-d395" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="bbd9-c003-5e3b-d395" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Children of the Horned Rat" id="99b4-1458-ad1a-9c2a" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
+          <constraints>
+            <constraint id="208c-2da7-e8b0-29a9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Children of the Horned Rat" id="a07c-f40b-e025-490c" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">Auto</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Sorcerer raises his paws and calls upon the Father of the Skaven to send forth his servants.
+
+
+This spell must be used before the game, and may only be used once. When cast, the spell summons D3 Giant Rats, which are placed within 6&quot; of the Sorcerer. The Sorcerer may cast this spell successfully only once per battle, and the rats disappear after the battle. They do not count towards the maximum size of the Skaven warband.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Gnawdoom" id="ccd9-f05d-c5af-b7be" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Gnawdoom" id="ec1b-e1fc-6c18-5d84" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The target is attacked by rats and soon is covered from head to foot in small, bleeding wounds.
+
+
+The Gnawdoom causes 2D6 Strength 1 hits on a single model within 8&quot; of the caster.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="ccd9-f05d-c5af-b7be" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="ccd9-f05d-c5af-b7be" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Black Fury" id="25a8-1514-7129-f6eb" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Black Fury" id="c281-b04d-d739-6a1f" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">With a chittering incantation the Sorcerer turns into a monstrous rat-like creature, which attacks with an insane fury.
+
+
+The Sorcerer may immediately charge any enemy model within 12&quot; (ignoring any terrain and interposing models) and gains 2 extra Attacks and +1 Strength during this turn’s hand-to-hand combat phase only.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="25a8-1514-7129-f6eb" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="25a8-1514-7129-f6eb" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Eye of the Warp" id="6a4d-da43-5910-c819" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Eye of the Warp" id="bbb3-a50d-3910-8589" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">Gaze into the eye of the warp and despair!
+
+
+All standing models in base contact with the Sorcerer must take an immediate Leadership test. If they fail, they each suffer a Strength 3 hit and must run 2D6&quot; directly away from the Sorcerer, exactly as if they had lost their nerve when fighting against more than one opponent.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="6a4d-da43-5910-c819" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="6a4d-da43-5910-c819" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Sorcerer’s Curse" id="e1e6-5727-5531-349c" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Sorcerer’s Curse" id="030c-7e44-13c1-8836" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">6</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Sorcerer points a claw towards one of his enemies and curses him in the name of the Horned One.
+
+
+The spell has a range of 12&quot; and affects a single model within range. The target must re-roll any successful armour saves and to hit rolls during the Skaven hand-to-hand phase and his own next shooting and hand-to-hand combat phases.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="e1e6-5727-5531-349c" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="e1e6-5727-5531-349c" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>

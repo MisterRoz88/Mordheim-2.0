@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Middenheim Mercenaries (1a)" id="2828-9f92-862d-cf89" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Middenheim Mercenaries (1a)" id="2828-9f92-862d-cf89" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Characters" id="22b5-46fa-ec73-6ce7" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
     <catalogueLink name="Common-data" id="c8d8-569d-f6ef-8589" importRootEntries="true" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
@@ -1067,7 +1067,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Promoted Warrior" id="64e1-e786-5fa3-948b" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Promoted Warrior" id="64e1-e786-5fa3-948b" collective="false" hidden="false" import="true" page="0" sortIndex="6" type="model">
       <categoryLinks>
         <categoryLink name="Heroes" id="47b8-4be4-9b67-3627" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
@@ -2139,12 +2139,12 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Promoted Marksman" id="9ce7-09b0-ac21-1fbf" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Promoted Marksman" id="9ce7-09b0-ac21-1fbf" collective="false" hidden="false" import="true" page="0" sortIndex="4" type="model">
       <categoryLinks>
         <categoryLink name="Heroes" id="b928-5c7c-186f-31fc" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
       <constraints>
-        <constraint id="0de6-b254-ca31-24ec" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
+        <constraint id="0de6-b254-ca31-24ec" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="7"/>
       </constraints>
       <costs>
         <cost name="pts" typeId="points" value="25"/>
@@ -2211,7 +2211,7 @@
       <modifiers>
         <modifier field="0de6-b254-ca31-24ec" type="decrement" value="1">
           <repeats>
-            <repeat childId="4cd1-606e-e620-a2e5" childName="Marksmen" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="9a04-1534-4e61-0649" childName="Marksman" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
       </modifiers>
@@ -3221,7 +3221,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Promoted Swordsman" id="1571-b340-b3ff-c99c" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Promoted Swordsman" id="1571-b340-b3ff-c99c" collective="false" hidden="false" import="true" page="0" sortIndex="5" type="model">
       <categoryLinks>
         <categoryLink name="Heroes" id="113b-20b2-93ef-9a6d" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
@@ -3293,7 +3293,7 @@
       <modifiers>
         <modifier field="d3f9-a49d-1ba9-8260" type="decrement" value="1">
           <repeats>
-            <repeat childId="d9ca-aa10-aeee-b0a7" childName="Swordsmen" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="938c-0f4a-f9af-44cc" childName="Swordsman" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
       </modifiers>
@@ -4308,7 +4308,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Warriors" id="acc3-6cb0-6d51-fde7" collective="false" hidden="false" import="true" page="0" type="unit">
+    <selectionEntry name="Warriors" id="acc3-6cb0-6d51-fde7" collective="false" hidden="false" import="true" page="0" sortIndex="9" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="2b40-1af8-6d51-e9b4" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -4510,7 +4510,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Marksmen" id="4cd1-606e-e620-a2e5" collective="false" hidden="false" import="true" page="0" type="unit">
+    <selectionEntry name="Marksmen" id="4cd1-606e-e620-a2e5" collective="false" hidden="false" import="true" page="0" sortIndex="7" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="0ccb-0fe1-5d00-8298" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -4535,6 +4535,7 @@
           <constraints>
             <constraint id="a2dc-e0e1-0ace-fc87" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="4588-4a68-315d-acf8" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="7"/>
+            <constraint id="b77c-0fc6-caff-133d" field="selections" scope="parent" shared="true" type="max" value="5"/>
           </constraints>
           <modifiers>
             <modifier field="4588-4a68-315d-acf8" type="decrement" value="1">
@@ -4719,7 +4720,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Swordsmen" id="d9ca-aa10-aeee-b0a7" collective="false" hidden="false" import="true" page="0" type="unit">
+    <selectionEntry name="Swordsmen" id="d9ca-aa10-aeee-b0a7" collective="false" hidden="false" import="true" page="0" sortIndex="8" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="b67a-ced5-aa58-b52d" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -4933,7 +4934,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Stash" id="929f-a93d-5060-410d" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Stash" id="929f-a93d-5060-410d" collective="false" hidden="false" import="true" sortIndex="10" type="upgrade">
       <categoryLinks>
         <categoryLink name="Stash" id="1ab2-89f2-5bbe-fcb5" hidden="false" primary="true" targetId="a31acb39-8ce9-d6d7-bcc9-f3144d63db48"/>
       </categoryLinks>

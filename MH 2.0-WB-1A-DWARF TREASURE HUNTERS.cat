@@ -4800,7 +4800,7 @@
         <infoLink name="No Movement Penalty" id="daf5-0a5f-c278-c4ba" hidden="false" targetId="8cd7-6445-1a13-2f54" type="rule"/>
       </infoLinks>
       <profiles>
-        <profile name="Gromril Armour" id="5cf9-ae91-8749-271a" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+        <profile name="Gromril Armour" id="5cf9-ae91-8749-271a" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
           <characteristics>
             <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">4+</characteristic>
             <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">No Movement Penalty; Rare 11</characteristic>

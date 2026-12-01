@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Marienburg Mercenaries (1a)" id="d915-a177-c611-1429" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Marienburg Mercenaries (1a)" id="d915-a177-c611-1429" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Characters" id="be4c-da40-bd92-4246" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
     <catalogueLink name="Common-data" id="62aa-3206-f7c8-5f9e" importRootEntries="true" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
@@ -16,7 +16,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
     </rule>
   </rules>
   <selectionEntries>
-    <selectionEntry name="Mercenary Captain" id="7179-2ce4-4dc5-daaa" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Mercenary Captain" id="7179-2ce4-4dc5-daaa" collective="false" hidden="false" import="true" page="0" sortIndex="1" type="model">
       <categoryLinks>
         <categoryLink name="Heroes" id="e5d8-40d4-e688-f94a" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
@@ -352,7 +352,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Champion" id="0557-264e-4901-18c0" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Champion" id="0557-264e-4901-18c0" collective="false" hidden="false" import="true" page="0" sortIndex="2" type="model">
       <categoryLinks>
         <categoryLink name="Heroes" id="77c9-b9c3-d7d8-afcb" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
@@ -693,7 +693,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Youngblood" id="0f45-dc84-0b4f-e56d" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Youngblood" id="0f45-dc84-0b4f-e56d" collective="false" hidden="false" import="true" page="0" sortIndex="3" type="model">
       <categoryLinks>
         <categoryLink name="Heroes" id="ffe0-844b-2e48-fa8f" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
@@ -1070,7 +1070,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Promoted Warrior" id="4319-1160-c128-b596" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Promoted Warrior" id="4319-1160-c128-b596" collective="false" hidden="false" import="true" page="0" sortIndex="6" type="model">
       <categoryLinks>
         <categoryLink name="Heroes" id="c0ad-faa8-ed25-073e" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
@@ -2142,12 +2142,12 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Promoted Marksman" id="ae40-3be0-f0a7-29ee" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Promoted Marksman" id="ae40-3be0-f0a7-29ee" collective="false" hidden="false" import="true" page="0" sortIndex="4" type="model">
       <categoryLinks>
         <categoryLink name="Heroes" id="54e9-be88-9b32-72db" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
       <constraints>
-        <constraint id="30ce-1614-8dfa-3071" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
+        <constraint id="30ce-1614-8dfa-3071" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="7"/>
       </constraints>
       <costs>
         <cost name="pts" typeId="points" value="25"/>
@@ -2214,7 +2214,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
       <modifiers>
         <modifier field="30ce-1614-8dfa-3071" type="decrement" value="1">
           <repeats>
-            <repeat childId="dabb-4329-1490-fc9e" childName="Marksmen" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="cff2-f541-00e5-dcf5" childName="Marksman" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
       </modifiers>
@@ -3224,7 +3224,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Promoted Swordsman" id="e0ce-8fec-dafd-11fd" collective="false" hidden="false" import="true" page="0" type="model">
+    <selectionEntry name="Promoted Swordsman" id="e0ce-8fec-dafd-11fd" collective="false" hidden="false" import="true" page="0" sortIndex="5" type="model">
       <categoryLinks>
         <categoryLink name="Heroes" id="92f0-92ca-2bd4-9b5f" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
       </categoryLinks>
@@ -3296,7 +3296,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
       <modifiers>
         <modifier field="be4d-4a9c-e152-b853" type="decrement" value="1">
           <repeats>
-            <repeat childId="16bf-f46f-5179-79b2" childName="Swordsmen" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="6100-22b0-ffc5-1e11" childName="Swordsman" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
       </modifiers>
@@ -4311,7 +4311,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Warriors" id="81c3-ba8e-24d6-06f0" collective="false" hidden="false" import="true" page="0" type="unit">
+    <selectionEntry name="Warriors" id="81c3-ba8e-24d6-06f0" collective="false" hidden="false" import="true" page="0" sortIndex="9" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="c17a-f252-eddc-12d9" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -4513,7 +4513,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Marksmen" id="dabb-4329-1490-fc9e" collective="false" hidden="false" import="true" page="0" type="unit">
+    <selectionEntry name="Marksmen" id="dabb-4329-1490-fc9e" collective="false" hidden="false" import="true" page="0" sortIndex="7" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="5048-03b8-45f9-2f26" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -4538,6 +4538,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
           <constraints>
             <constraint id="4a2c-c75f-94d8-8f28" field="selections" scope="parent" shared="false" type="min" value="1"/>
             <constraint id="7973-8bc9-ccaa-8d7e" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="7"/>
+            <constraint id="2c13-8d89-ad5d-670b" field="selections" scope="parent" shared="true" type="max" value="5"/>
           </constraints>
           <modifiers>
             <modifier field="7973-8bc9-ccaa-8d7e" type="decrement" value="1">
@@ -4722,7 +4723,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Swordsmen" id="16bf-f46f-5179-79b2" collective="false" hidden="false" import="true" page="0" type="unit">
+    <selectionEntry name="Swordsmen" id="16bf-f46f-5179-79b2" collective="false" hidden="false" import="true" page="0" sortIndex="8" type="unit">
       <categoryLinks>
         <categoryLink name="Henchmen" id="186b-780b-7098-c755" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
       </categoryLinks>
@@ -4936,7 +4937,7 @@ To reflect their enormous wealth Marienburgers start off with an extra 100 gold 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Stash" id="d158-c01f-85b5-c960" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Stash" id="d158-c01f-85b5-c960" collective="false" hidden="false" import="true" sortIndex="10" type="upgrade">
       <categoryLinks>
         <categoryLink name="Stash" id="9a3a-7959-93a0-6d2b" hidden="false" primary="true" targetId="a31acb39-8ce9-d6d7-bcc9-f3144d63db48"/>
       </categoryLinks>

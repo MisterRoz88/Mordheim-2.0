@@ -63,7 +63,7 @@
         <characteristicType name="Special" id="80dd3fd5-3811-af0b-e182-2ecbc7ad5d8e"/>
       </characteristicTypes>
     </profileType>
-    <profileType name="Armor" id="94239014-ea28-23eb-4142-f492dc4caf17">
+    <profileType name="Armour" id="94239014-ea28-23eb-4142-f492dc4caf17">
       <characteristicTypes>
         <characteristicType name="Armor Save" id="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b"/>
         <characteristicType name="Special" id="ff797ec4-8d7e-cab1-656e-896ae3ed005f"/>

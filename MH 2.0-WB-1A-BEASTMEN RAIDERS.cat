@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Beastmen Raiders (1a)" id="0436-7414-bfee-ec28" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" publicationId="60c6-9c5d-21c9-30fc" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Beastmen Raiders (1a)" id="0436-7414-bfee-ec28" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" publicationId="60c6-9c5d-21c9-30fc" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Characters" id="8dee-e167-32e8-8d71" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
     <catalogueLink name="Common-data" id="24e9-ec2a-4b0b-e55e" importRootEntries="true" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
@@ -31,134 +31,161 @@
             <constraint id="2485-b602-a1b8-af35" field="selections" scope="parent" shared="true" type="min" value="20"/>
           </constraints>
         </entryLink>
-        <entryLink name="Advancement (Hero)" id="bda2-1c85-ed36-60f8" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
+        <entryLink name="Characteristic Increases" id="ae58-4022-a583-cf16" collapsible="true" hidden="false" import="true" sortIndex="6" targetId="7879-46ac-5598-aa00" type="selectionEntryGroup"/>
+        <entryLink name="Advancement (Hero)" id="c2ba-7f1f-87e0-2f4a" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
           <modifiers>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>24xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>28xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>32xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>36xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>41xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>46xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>51xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>57xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>63xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>69xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>76xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>83xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>90xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>24xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>28xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>32xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>36xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>41xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>46xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>51xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>57xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>63xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>69xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>76xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>83xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>90xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
                 <condition childId="any" field="selections" includeChildSelections="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
@@ -166,7 +193,6 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Characteristic Increases" id="ae58-4022-a583-cf16" collapsible="true" hidden="false" import="true" sortIndex="6" targetId="7879-46ac-5598-aa00" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="Leader" id="9423-26f3-9774-3ac3" hidden="false" targetId="8712-d0f2-fe64-07bd" type="rule"/>
@@ -335,164 +361,196 @@
           </constraints>
         </entryLink>
         <entryLink name="Characteristic Increases" id="505c-8ad0-cce2-ae4a" collapsible="true" hidden="false" import="true" sortIndex="6" targetId="7879-46ac-5598-aa00" type="selectionEntryGroup"/>
-        <entryLink name="Advancement (Hero)" id="47bd-26db-66e6-617f" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
+        <entryLink name="Advancement (Hero)" id="f966-e3cf-0c2a-ff9d" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
           <modifiers>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>14xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>17xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="16"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>20xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="19"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>24xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>28xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>32xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>36xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>41xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>46xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>51xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>57xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>63xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>69xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>76xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>83xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>90xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>14xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>17xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="16"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>20xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="19"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>24xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>28xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>32xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>36xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>41xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>46xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>51xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>57xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>63xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>69xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>76xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>83xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>90xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
                 <condition childId="any" field="selections" includeChildSelections="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
@@ -633,7 +691,7 @@
             <constraint id="7a13-9cca-a469-6199" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Chaos Rituals" id="d963-5073-0e29-496c" collapsible="true" hidden="false" import="true" targetId="f1a5-c028-08d3-cad7" type="selectionEntryGroup"/>
+            <entryLink name="Chaos Rituals" id="d963-5073-0e29-496c" collapsible="true" hidden="false" import="true" targetId="bcd9-93c4-efa3-8653" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
         <selectionEntry name="Serious Injuries" id="45f4-c678-c395-f807" hidden="false" import="true" sortIndex="7" type="upgrade">
@@ -680,174 +738,208 @@
           </constraints>
         </entryLink>
         <entryLink name="Characteristic Increases" id="0f69-2d9d-5a23-f252" collapsible="true" hidden="false" import="true" sortIndex="6" targetId="7879-46ac-5598-aa00" type="selectionEntryGroup"/>
-        <entryLink name="Advancement (Hero)" id="7440-88c8-1efc-22be" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
+        <entryLink name="Advancement (Hero)" id="261e-811c-0c24-c7c5" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
           <modifiers>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>11xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="10"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>14xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>17xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="16"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>20xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="19"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>24xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>28xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>32xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>36xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>41xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>46xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>51xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>57xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>63xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>69xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>76xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>83xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>90xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>11xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="10"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>14xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>17xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="16"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>20xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="19"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>24xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>28xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>32xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>36xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>41xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>46xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>51xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>57xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>63xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>69xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>76xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>83xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>90xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
                 <condition childId="any" field="selections" includeChildSelections="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
@@ -1016,179 +1108,214 @@
       </costs>
       <entryLinks>
         <entryLink name="Experience" id="2a97-dbf4-799c-6d89" collective="false" hidden="false" import="true" sortIndex="2" targetId="d769-0d85-e810-df60" type="selectionEntry">
+          <comment>8xp</comment>
           <constraints>
             <constraint id="7773-b43c-6e8f-e1ef" field="selections" scope="parent" shared="true" type="min" value="8"/>
           </constraints>
         </entryLink>
         <entryLink name="Characteristic Increases" id="c6e6-90ea-f2d9-2440" collapsible="true" hidden="false" import="true" sortIndex="6" targetId="7879-46ac-5598-aa00" type="selectionEntryGroup"/>
-        <entryLink name="Advancement (Hero)" id="ccb4-5bb6-b3d7-53d2" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
+        <entryLink name="Advancement (Hero)" id="79af-9d9b-e063-7c94" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
           <modifiers>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>11xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="10"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>14xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>17xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="16"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>20xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="19"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>24xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>28xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>32xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>36xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>41xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>46xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>51xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>57xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>63xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>69xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>76xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>83xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
               </conditions>
             </modifier>
             <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>90xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>11xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="10"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>14xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>17xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="16"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>20xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="19"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>24xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>28xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>32xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>36xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>41xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>46xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>51xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>57xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>63xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>69xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>76xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>83xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
               </conditions>
             </modifier>
             <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>90xp</comment>
               <conditions>
                 <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
                 <condition childId="any" field="selections" includeChildSelections="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
@@ -3120,118 +3247,6 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Chaos Rituals" id="f1a5-c028-08d3-cad7" collective="false" hidden="false" import="true">
-      <selectionEntries>
-        <selectionEntry name="Eye of God" id="1356-97e1-bfb4-ab0c" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
-          <constraints>
-            <constraint id="17dc-ed21-d969-eac0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Eye of God" id="07cb-9f32-d91e-742a" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">You may use the Eye of God successfully only once per battle. Choose any single model within 6&quot;, friend or foe. Roll a D6 to see what happens to the affected model.
-
-
-D6 Result
-1 The wrath of the gods descends upon the target. The model is taken out of action immediately. He does not have to roll on the Serious Injury chart after the battle though.
-2-5 The model gains +1 to any one of his characteristics during this battle (chosen by the player who cast the spell).
-6 The model gains +1 to all of its characteristics for the duration of the battle.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Vision of Torment" id="d178-8020-aa15-a549" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
-          <constraints>
-            <constraint id="af31-b2f9-29c5-8fe4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Vision of Torment" id="367d-51bf-af40-982c" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">10</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">This spell has a range of 6&quot; and must be cast on the closest enemy model. If the Chaos Mage is in hand-to-hand combat, he must choose his target from those in base contact with him. The affected model is immediately stunned. If the model cannot be stunned it is knocked down instead.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Dark Blood" id="878e-d80e-196c-f151" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
-          <constraints>
-            <constraint id="cc35-414d-77a4-f180" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Dark Blood" id="ef09-4dcd-a07c-061a" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">This attack has a range of 8&quot; and causes D3 S5 hits. It hits the first model in its path. After using this spell the Chaos Mage must roll on the Injury table for himself to see how dangerous the wound is, though treat the out of action result as stunned instead.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Wings of Darkness" id="577c-1cdb-cc26-4e14" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
-          <constraints>
-            <constraint id="3762-8e5e-835f-4ba2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Wings of Darkness" id="2cc7-a183-7be3-0117" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Chaos Mage may immediately move anywhere within 12&quot;, including into base contact with an enemy, in which case he counts as charging. If he engages a fleeing enemy, in the close combat phase he will score one automatic hit and then his opponent will flee again (if he survives).</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Word of Pain" id="d431-8fda-a251-0ae3" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
-          <constraints>
-            <constraint id="26d3-ab3f-193e-6628" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Word of Pain" id="4548-9e59-4e5d-d38b" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">All models within 3&quot; of the Chaos Mage, friend or foe, suffer one S3 hit. No armour saves are allowed.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Lure of Chaos" id="d42a-36c1-e34b-9f92" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
-          <constraints>
-            <constraint id="b4cd-6020-9d34-7a86" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Lure of Chaos" id="ef51-21ed-0d98-fe05" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">9</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The spell has a range of 12&quot; and must be cast on the closest enemy model. Roll a D6 and add the Chaos Mage’s Leadership to the score. Then roll a D6 and add the target’s Leadership to the score. If the Chaos Mage beats his opponent’s score he gains control of the model until the model passes a Leadership test in his own recovery phase. The model may not commit suicide, but can attack models on his own side, and will not fight warriors from the Chaos Mage’s warband. If he was engaged in hand-to-hand combat with any warriors of the Chaos Mage’s warband, they will immediately move 1&quot; apart.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-      </selectionEntries>
-    </selectionEntryGroup>
     <selectionEntryGroup name="Ungor Equipment" id="abcb-701b-bcd5-b201" collapsible="true" hidden="false">
       <selectionEntryGroups>
         <selectionEntryGroup name="Hand to Hand Weapons" id="3b70-4175-c35b-bb96" hidden="false">
@@ -3417,6 +3432,190 @@ D6 Result
               <description>Will be affected by the rules of hatred when fighting any Human warbands.</description>
             </rule>
           </rules>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Chaos Rituals" id="bcd9-93c4-efa3-8653" collective="false" hidden="false" import="true">
+      <selectionEntries>
+        <selectionEntry name="Vision of Torment" id="3ac7-f615-56c8-257b" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Vision of Torment" id="41a1-4195-669b-9f1e" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">10</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Chaos Mage summons horrible visions of the realm of Chaos, causing his enemy to recoil in utter horror.
+
+
+This spell has a range of 6&quot; and must be cast on the closest enemy model. If the Chaos Mage is in hand-to-hand combat, he must choose his target from those in base contact with him. The affected model is immediately stunned. If the model cannot be stunned it is knocked down instead.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="3ac7-f615-56c8-257b" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="3ac7-f615-56c8-257b" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Eye of God" id="436e-c6f1-af76-06e5" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Eye of God" id="5076-7b85-15d7-044e" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Chaos Mage implores the Dark gods to grant a boon to their servant.
+
+
+You may use the Eye of God successfully only once per battle. Choose any single model within 6&quot;, friend or foe. Roll a D6 to see what happens to the affected model.
+
+
+  D6 Result
+1 The wrath of the gods descends upon the target. The model is taken out of action immediately. He does not have to roll on the Serious Injury chart after the battle though.
+2-5 The model gains +1 to any one of his characteristics during this battle (chosen by the player who cast the spell).
+6 The model gains +1 to all of its characteristics for the duration of the battle.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="436e-c6f1-af76-06e5" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="436e-c6f1-af76-06e5" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Dark Blood" id="9719-b65b-b70b-80dd" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Dark Blood" id="d021-af8b-24b5-41ed" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Chaos Mage cuts his palm and his blood spurts out, burning flesh and armour.
+
+
+This attack has a range of 8&quot; and causes D3 S5 hits. It hits the first model in its path. After using this spell the Chaos Mage must roll on the Injury table for himself to see how dangerous the wound is, though treat the out of action result as stunned instead.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="9719-b65b-b70b-80dd" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="9719-b65b-b70b-80dd" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Lure of Chaos" id="8238-6353-1118-98c5" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Lure of Chaos" id="692d-6b54-e9e4-4d9c" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">9</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Chaos Mage calls upon the taint of chaos which exists in the inner soul of all living beings.
+
+
+The spell has a range of 12&quot; and must be cast on the closest enemy model. Roll a D6 and add the Chaos Mage’s Leadership to the score. Then roll a D6 and add the target’s Leadership to the score. If the Chaos Mage beats his opponent’s score he gains control of the model until the model passes a Leadership test in his own recovery phase. The model may not commit suicide, but can attack models on his own side, and will not fight warriors from the Chaos Mage’s warband. If he was engaged in hand-to-hand combat with any warriors of the Chaos Mage’s warband, they will immediately move 1&quot; apart.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="8238-6353-1118-98c5" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="8238-6353-1118-98c5" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Wings of Darkness" id="d65c-7152-7b70-7321" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Wings of Darkness" id="7ac9-193d-5272-9709" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Chaos Mage is lifted from the ground by two shadowy Daemons and carried wherever he wants to go.
+
+
+The Chaos Mage may immediately move anywhere within 12&quot;, including into base contact with an enemy, in which case he counts as charging. If he engages a fleeing enemy, in the close combat phase he will score one automatic hit and then his opponent will flee again (if he survives).</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="d65c-7152-7b70-7321" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d65c-7152-7b70-7321" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Word of Pain" id="4554-535c-41ad-f418" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Word of Pain" id="589d-fce1-fca6-f498" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">Speaking the forbidden name of his dark god, the Chaos Mage causes indescribable pain to all who hear it.
+
+
+All models within 3&quot; of the Chaos Mage, friend or foe, suffer one S3 hit. No armour saves are allowed.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="4554-535c-41ad-f418" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="4554-535c-41ad-f418" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>

@@ -2,55 +2,127 @@ Folder				Revision nr	Latest revision
 
 Mordheim 2.0			V1		20260312
 
-Beastman Raiders		V2		20261026
+Averlanders			V1		20261122
 
-Dark Elves			V3		20261026
+Beastman Raiders		V3		20261120
 
-Druchii				V2		20260831
+Carnival of Chaos		V1		20261123
+
+Cult of the Possessed		V1		20261120
+
+Dark Elves			V4		20261120
+
+Druchii				V3		20261120
 
 Dwarf Treasure Hunters		V3		20261026
 
 Kislevites			V1		20261026
 
-Lizardmen			V1		20261104
+Lizardmen			V2		20261120
 
 Maneaters			V3		20261026
 
-Marienburg Mercenaries		V2		20261026
+Marienburg Mercenaries		V3		20261117
 
-Middenheim Mercenaries		V2		20261026
+Middenheim Mercenaries		V3		20261117
 
-Night Goblins			V3		20261026
+Night Goblins			V4		20261120
 
 Norse Explorers			V3		20261026
 
-Orc Mob				V3		20261026
+Orc Mob				V4		20261120
+
+Ostlander Mercenaries		V1		20261123
 
 Pirates				V3		20261026
 
-Reikland Mercenaries		V2		20261026
+Reikland Mercenaries		V3		20261117
 
-Shadow Warriors			V3		20261026
+Shadow Warriors			V4		20261120
 
-Skaven				V3		20261026
+Sisters of Sigmar		V1		20261121
 
-Tomb Guardians			V3		20261026
+Skaven				V4		20261120
 
-Undead				V3		20261026
+Tomb Guardians			V4		20261120
 
-Witch Hunters			V3		20261026
+Undead				V4		20261120
 
-Wood Elves of Athen Loren	V3		20261026
+Witch Hunters			V4		20261120
 
-Characters			V2		20261104
+Wood Elves of Athen Loren	V4		20261120
 
-Common-data			V4		20261104
+Characters			V3		20261117
+
+Common-data			V5		20261119
+
+Template			V1		20261119
 
 
 
 Changelog
 
 Date		What
+
+20261123	Update
+
+&#x09;	- Cult of the Possessed
+
+&#x09;		- Added missing description to Daemon Weapon
+
+&#x09;		- Added missing profle to Brethren Henchmen
+
+&#x09;		- Removed index from "Reward of the Shadowlord" rule
+
+&#x09;	- Common-data
+
+&#x09;		- Added levels to lesser magic
+
+&#x09;	- New warbands:
+
+&#x09;		- Added Averlanders (V1)
+
+&#x09;		- Added Carnival of Chaos (V1)
+
+&#x09;		- Added Ostlander Mercenaries (V1)
+
+\-------------------------------------------------------------------------------------------
+
+20261121	Update
+
+&#x09;	- All warbands
+
+&#x09;		- Magic spells can now be selected multiple times. For each consecutive selection after the first one, the difficulty will be lowered by 1 automatically
+
+&#x09;	- Common-data
+
+&#x09;		-Advancements (Hero) min/max constraints corrupted, repaired
+
+&#x09;	- Created template (V1) To aid in building new warbands from scratch
+
+&#x09;	- Marienburg, Middenheim, and Reikland mercenaries
+
+&#x09;		- Upper limit for promoted marksman and swordsman would only be reduced by 1 per henchmen unit, not per model in the unit, corrected.
+
+&#x09;		- Marksmen limit was set to 7 in roster, which led to be able to make a henchmen group size of 7. Corrected. Roster limit is still seven, henchmen group limit is now 5
+
+&#x09;	- Characters
+
+&#x09;		- Added upkeep entries for hired swords and dramatis personae
+
+&#x09;		- Added 1b dramatis personae
+
+&#x09;		- Added template for hired swords and dramatic personae to aid in building up from scratch
+
+&#x09;		- added all skills to the entry list for easy matching to dramatic personae skills
+
+&#x09;	- New warbands:
+
+&#x09;		- Added Cult of the Possessed (V1)
+
+&#x09;		- Added Sisters of Sigmar (V1)
+
+\-------------------------------------------------------------------------------------------
 
 20261104	Update
 
@@ -207,6 +279,14 @@ Date		What
 &#x09;		- Warbands included in 1st release: Dark Elves; Druchii: Dwarf Treasure Hunters; Maneaters; Night Goblins; Norse Explorers; Orc Mob; Pirates; Shadow Warriors; Skaven; Tomb Guardians; Undead; Witch Hunters; Wood Elves of Athel Loren
 
 \-------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
 
 &#x09;
 

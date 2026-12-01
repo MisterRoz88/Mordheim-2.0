@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Night Goblins (1c)" id="a985-0a2d-fe4b-402a" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Night Goblins (1c)" id="a985-0a2d-fe4b-402a" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="4" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="common-data" id="aa51-11f1-7d42-1535" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
     <catalogueLink name="Characters 2.0" id="dbd3-cf35-764f-7fd8" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
@@ -3388,9 +3388,6 @@ D6 Result
     <selectionEntryGroup name="Goblin Magic" id="6db7-efe0-08ec-6254" collective="false" hidden="false" import="true">
       <selectionEntries>
         <selectionEntry name="Gaze of Mork" id="e458-1fc1-26c8-6a5d" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
-          <constraints>
-            <constraint id="eaae-cdc0-26a1-45db" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3404,13 +3401,22 @@ D6 Result
 
 Range: 12&quot;. D3 Strength 3 hits strike the first model in their path.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="e458-1fc1-26c8-6a5d" childName="Gaze of Mork" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="e458-1fc1-26c8-6a5d" childName="Gaze of Mork" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Wind of Gork" id="3f76-a9eb-613c-6659" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
-          <constraints>
-            <constraint id="0e3a-28fd-621e-fd14" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3424,13 +3430,22 @@ Range: 12&quot;. D3 Strength 3 hits strike the first model in their path.</chara
 
 Range: 12&quot;. The first model in its path must roll under its Toughness or take a Strength 2 hit and be knocked down automatically.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="3f76-a9eb-613c-6659" childName="Wind of Gork" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="3f76-a9eb-613c-6659" childName="Wind of Gork" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="‘Eadbanger" id="5a40-724b-a3ef-976d" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
-          <constraints>
-            <constraint id="4137-9b39-32fd-a2fc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3444,13 +3459,22 @@ Range: 12&quot;. The first model in its path must roll under its Toughness or ta
 
 Range: 6&quot;. Fire bolts equal to the number of the Shaman’s Base Attacks. Resolve with Strength equal to the Shaman’s Toughness at the first model in their path. After the bolts effects are resolved, roll a die. On a 1 the Shaman has drawn upon too much power, they collapse and goes Out of Action.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="5a40-724b-a3ef-976d" childName="‘Eadbanger" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="5a40-724b-a3ef-976d" childName="‘Eadbanger" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Idol of Gork" id="1929-3541-847e-dbe4" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
-          <constraints>
-            <constraint id="8bab-1e1c-2d9d-0ab4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3464,13 +3488,22 @@ Range: 6&quot;. Fire bolts equal to the number of the Shaman’s Base Attacks. R
 
 The Shaman gains +1 WS, +1 S, and +1 A. This enhancement lasts until the Shaman takes a wound.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="1929-3541-847e-dbe4" childName="Idol of Gork" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="1929-3541-847e-dbe4" childName="Idol of Gork" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="‘Ere we go!" id="5f5c-127a-5c37-0b41" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
-          <constraints>
-            <constraint id="c650-31a0-71fa-a3a6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3483,13 +3516,22 @@ The Shaman gains +1 WS, +1 S, and +1 A. This enhancement lasts until the Shaman 
 
 All friendly models within 6&quot; of the Shaman treat stunned results on the Injury Table as knocked down instead. The effects last until the Shaman takes a wound.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="5f5c-127a-5c37-0b41" childName="‘Ere we go!" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="5f5c-127a-5c37-0b41" childName="‘Ere we go!" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Leap of Waaagh!" id="ff13-0d9d-5df0-0483" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
-          <constraints>
-            <constraint id="ddeb-0707-9876-d051" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -3503,6 +3545,18 @@ All friendly models within 6&quot; of the Shaman treat stunned results on the In
 
 The Shaman or any other Goblin within 3&quot; may be moved up to 12&quot;, ignoring terrain. If this move brings them into close combat, they count as charging in the close combat phase.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="ff13-0d9d-5df0-0483" childName="Leap of Waaagh!" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="ff13-0d9d-5df0-0483" childName="Leap of Waaagh!" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>

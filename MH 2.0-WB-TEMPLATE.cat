@@ -1,0 +1,2715 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Template" id="acbd-bda8-2034-36b8" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" hidden="true" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Characters" id="94ee-91e3-2957-4b72" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
+    <catalogueLink name="common-data" id="eb4b-d309-e3cc-21a3" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
+  </catalogueLinks>
+  <publications>
+    <publication name="Mordheimer" id="17fb-d4a1-afea-2e00" hidden="false" publisher="origin, rulebook or pdf" publisherUrl="Link to URL"/>
+  </publications>
+  <rules>
+    <rule name="Warband special rules" id="0d65-6097-fd7f-3adf" hidden="true"/>
+  </rules>
+  <selectionEntries>
+    <selectionEntry name="Stash" id="9ddf-ed7e-0b8c-c94f" collective="false" hidden="false" import="true" sortIndex="7" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Stash" id="a95e-95ee-882c-2d53" hidden="false" primary="true" targetId="a31acb39-8ce9-d6d7-bcc9-f3144d63db48"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="0351-78e7-0810-0f30" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
+        <constraint id="944e-e9d5-cf56-cf32" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" id="6318-fdee-5faf-d8db" hidden="false" typeId="points" value="0"/>
+        <cost name="Warband Rating" id="57c0-c9d5-dbb9-cb27" hidden="false" typeId="wb-rating" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Gold" id="a8c7-f5fb-2408-65c5" collective="false" hidden="false" import="true" targetId="deca-5737-6234-23a1" type="selectionEntry"/>
+        <entryLink name="Wyrdstone" id="e80c-4f91-9c23-4610" collective="false" hidden="false" import="true" targetId="60f8-e6e7-c2ea-0dad" type="selectionEntry"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Equipment" id="d685-a1f2-6fc9-0e47" hidden="false">
+          <entryLinks>
+            <entryLink name="Armour" id="7b01-bce1-6140-47e7" collapsible="true" hidden="false" import="true" sortIndex="1" targetId="b0f2-8089-428a-2b34" type="selectionEntryGroup"/>
+            <entryLink name="Hand to Hand Weapons" id="25d6-4bf1-cd3b-bab9" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="073c-d5ce-dcc0-b820" type="selectionEntryGroup"/>
+            <entryLink name="Missile Weapons" id="a959-1da4-0c4c-d7bc" collapsible="true" hidden="false" import="true" sortIndex="3" targetId="1937-df4f-3c68-e0be" type="selectionEntryGroup"/>
+            <entryLink name="Miscellaneous Equipment" id="5202-95a3-8465-3e60" collapsible="true" hidden="false" import="true" sortIndex="4" targetId="a2cf-6f28-f7c2-275d" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Leader 20xp" id="7d6c-83ff-5e6e-7d6f" collective="false" hidden="false" import="true" page="0" sortIndex="1" type="model">
+      <comment>magic academic upgrade</comment>
+      <categoryLinks>
+        <categoryLink name="Heroes" id="7c98-fbd8-1a02-588b" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="b3d2-71cf-7845-cefb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="fc78-0371-a488-5e86" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="min" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+        <cost name="Warband Rating" typeId="wb-rating" value="5"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Experience" id="14b3-029a-43be-90e1" collective="false" hidden="false" import="true" sortIndex="2" targetId="d769-0d85-e810-df60" type="selectionEntry">
+          <constraints>
+            <constraint id="b140-e8f3-6bfc-e953" field="selections" scope="parent" shared="true" type="min" value="20"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Characteristic Increases" id="b32a-5f0f-dd0e-2b7c" collapsible="true" hidden="false" import="true" sortIndex="6" targetId="7879-46ac-5598-aa00" type="selectionEntryGroup"/>
+        <entryLink name="Advancement (Hero)" id="94b7-7a28-5802-5bc8" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
+          <modifiers>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>24xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>28xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>32xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>36xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>41xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>46xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>51xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>57xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>63xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>69xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>76xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>83xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>90xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>24xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>28xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>32xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>36xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>41xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>46xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>51xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>57xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>63xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>69xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>76xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>83xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>90xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
+                <condition childId="any" field="selections" includeChildSelections="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Leader" id="90f3-b359-219f-9b5e" hidden="false" targetId="8712-d0f2-fe64-07bd" type="rule"/>
+        <infoLink id="3fa9-9b51-be07-b5b3" hidden="false" type="profile">
+          <comment>Max profile link</comment>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile id="3fb9-cd16-5157-37f0" hidden="false" page="0" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model">
+          <characteristics>
+            <characteristic name="M" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92"/>
+            <characteristic name="WS" typeId="d5aca8ba-0204-b324-b976-c2b536e09924"/>
+            <characteristic name="BS" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8"/>
+            <characteristic name="S" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9"/>
+            <characteristic name="T" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a"/>
+            <characteristic name="W" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442"/>
+            <characteristic name="I" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e"/>
+            <characteristic name="A" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe"/>
+            <characteristic name="LD" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89"/>
+          </characteristics>
+          <modifiers>
+            <modifier field="54f4796b-dedb-c296-8b1a-ff7f8043293a" type="increment" value="1">
+              <repeats>
+                <repeat childId="6fe1-7bba-3ca0-06b7" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="3172c8dc-ebe4-0c40-72ab-8fd0076b9442" type="increment" value="1">
+              <repeats>
+                <repeat childId="7918-b440-5d63-bd5e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="5b4d181b-23ae-5ed7-9262-c1d2f79246a8" type="increment" value="1">
+              <repeats>
+                <repeat childId="5a83-274a-bba8-f498" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="d5aca8ba-0204-b324-b976-c2b536e09924" type="increment" value="1">
+              <repeats>
+                <repeat childId="7418-394e-fe13-2a96" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9" type="increment" value="1">
+              <repeats>
+                <repeat childId="9368-3616-516f-5178" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="bf393c37-9d10-fc85-c147-62b1c01a89fe" type="increment" value="1">
+              <repeats>
+                <repeat childId="37c4-dcb1-8949-d4eb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="a6fd52b0-be0a-655e-6314-87b392c9c90e" type="increment" value="1">
+              <repeats>
+                <repeat childId="da26-8381-781a-6149" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="e234eaea-a02a-2fb7-3e1f-605392aabb89" type="increment" value="1">
+              <repeats>
+                <repeat childId="27d8-c790-a4c1-b9cc" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="2a0bcc4c-8266-418f-13d6-a6b44def5e92" type="increment" value="1">
+              <repeats>
+                <repeat childId="c4db-7b50-a4f9-cd5f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9" type="decrement" value="1">
+              <repeats>
+                <repeat childId="8e57-5d0b-5279-b4ab" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="d5aca8ba-0204-b324-b976-c2b536e09924" type="decrement" value="1">
+              <repeats>
+                <repeat childId="ae44-58f4-4440-5777" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="5b4d181b-23ae-5ed7-9262-c1d2f79246a8" type="decrement" value="1">
+              <repeats>
+                <repeat childId="0e79-80b9-77e3-fcc9" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="2a0bcc4c-8266-418f-13d6-a6b44def5e92" type="decrement" value="1">
+              <repeats>
+                <repeat childId="7dee-74f8-7707-ce64" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="3172c8dc-ebe4-0c40-72ab-8fd0076b9442" type="decrement" value="1">
+              <repeats>
+                <repeat childId="9209-0067-18d2-b78c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="bf393c37-9d10-fc85-c147-62b1c01a89fe" type="decrement" value="1">
+              <repeats>
+                <repeat childId="9faf-d3bf-a2ba-411e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="a6fd52b0-be0a-655e-6314-87b392c9c90e" type="decrement" value="1">
+              <repeats>
+                <repeat childId="7531-eebe-fabf-7cf5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="e234eaea-a02a-2fb7-3e1f-605392aabb89" type="decrement" value="1">
+              <repeats>
+                <repeat childId="a519-13dc-1b04-e39e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="54f4796b-dedb-c296-8b1a-ff7f8043293a" type="decrement" value="1">
+              <repeats>
+                <repeat childId="ca62-64c2-488a-f17c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="7d6c-83ff-5e6e-7d6f" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+          </modifiers>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Skills" id="dce6-2ab8-fc7b-62ad" hidden="false" import="true" sortIndex="5" type="upgrade">
+          <constraints>
+            <constraint id="f97c-617c-01b7-f50e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8753-b3aa-553e-892c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Skills" id="ecf2-76c2-e6e3-2fc5" collapsible="true" hidden="false">
+              <entryLinks>
+                <entryLink name="Special Skills" id="c805-f01b-362c-495b" hidden="false" import="true" sortIndex="6" targetId="322c-0746-2718-b59c" type="selectionEntryGroup"/>
+                <entryLink name="Combat Skills" id="8a06-9731-0216-5ce5" hidden="false" import="true" sortIndex="1" targetId="ee2c-89e3-489b-d0cb" type="selectionEntryGroup"/>
+                <entryLink name="Shooting Skills" id="b710-be17-f0f0-8e3e" hidden="false" import="true" sortIndex="2" targetId="0073-d2d6-15c0-45b1" type="selectionEntryGroup"/>
+                <entryLink name="Speed Skills" id="6da6-8570-f730-5e19" hidden="false" import="true" sortIndex="5" targetId="e134-0fdf-67a2-4684" type="selectionEntryGroup"/>
+                <entryLink name="Strength Skills" id="40ac-f266-b063-de65" hidden="false" import="true" sortIndex="4" targetId="e5ac-cd5b-9057-e096" type="selectionEntryGroup"/>
+                <entryLink name="Academic Skills" id="9e74-df77-e337-2448" hidden="false" import="true" sortIndex="3" targetId="df9d-8724-d362-9d7c" type="selectionEntryGroup"/>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+        <selectionEntry name="Equipment" id="a2e7-79df-8777-a216" hidden="false" import="true" sortIndex="3" type="upgrade">
+          <constraints>
+            <constraint id="f482-5b5f-27c1-5443" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4e0c-f7c3-3487-bb87" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Hero Equipment" id="4397-44d1-0069-6b4f" hidden="false" import="true" sortIndex="1" type="selectionEntryGroup"/>
+            <entryLink name="Extra Equipment" id="1a76-d88a-95a6-d7f6" hidden="false" import="true" sortIndex="2" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Serious Injuries" id="0fff-0e1e-8ef0-cc40" hidden="false" import="true" sortIndex="7" type="upgrade">
+          <constraints>
+            <constraint id="8e25-372b-9478-88f4" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="cedf-592e-b270-51c6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Serious Injuries" id="8560-cc81-4436-89a5" collapsible="true" hidden="false" import="true" targetId="313b-a816-0a89-926c" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Magic" id="ab45-d7be-5c37-6610" hidden="true" import="true" sortIndex="4" type="upgrade">
+          <comment>Hidden, academic upgrade</comment>
+          <constraints>
+            <constraint id="b922-5b9b-17aa-d1c3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="193c-2b66-4fcf-9856" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Lesser Magic" id="aae8-da12-31a8-ac5f" collapsible="true" hidden="false" import="true" targetId="a3f3-c818-b3b5-e29a" type="selectionEntryGroup"/>
+          </entryLinks>
+          <modifiers>
+            <modifier field="193c-2b66-4fcf-9856" type="set" value="1">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="e6b7-7177-f4b0-f407" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                    <condition childId="a93e-d30c-ea44-4cc5" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="hidden" type="set" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="e6b7-7177-f4b0-f407" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                    <condition childId="a93e-d30c-ea44-4cc5" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+        <selectionEntry name="Magic" id="d2e1-6be7-2e83-97c7" hidden="false" import="true" sortIndex="4" type="upgrade">
+          <constraints>
+            <constraint id="3b4b-9b15-3537-a275" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="2cbe-582c-761d-88a8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Magic" id="de97-76fb-fe62-1f96" collapsible="true" hidden="false" import="true" targetId="fb85-1321-0c29-a103" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Hero 0xp" id="38f7-f0ff-d13c-3041" collective="false" hidden="false" import="true" page="0" sortIndex="2" type="model">
+      <comment>magic user</comment>
+      <categoryLinks>
+        <categoryLink name="Heroes" id="a277-52f9-c0a2-57ca" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="d33a-690c-26f5-d713" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="false" type="max" value="2"/>
+      </constraints>
+      <costs>
+        <cost name="Warband Rating" typeId="wb-rating" value="5"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Experience" id="c8c9-fa06-d92a-446e" collective="false" hidden="false" import="true" sortIndex="2" targetId="d769-0d85-e810-df60" type="selectionEntry"/>
+        <entryLink name="Characteristic Increases" id="170c-52f2-8c5a-024c" collapsible="true" hidden="false" import="true" sortIndex="6" targetId="7879-46ac-5598-aa00" type="selectionEntryGroup"/>
+        <entryLink name="Advancement (Hero)" id="34b7-3e8b-4e76-e6c4" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
+          <modifiers>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>2xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>4xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="3"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>6xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="5"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>8xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="7"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>11xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="10"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>14xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>17xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="16"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>20xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="19"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>24xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>28xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>32xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>36xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>41xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>46xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>51xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>57xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>63xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>69xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>76xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>83xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
+              </conditions>
+            </modifier>
+            <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+              <comment>90xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>2xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>4xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="3"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>6xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="5"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>8xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="7"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>11xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="10"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>14xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>17xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="16"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>20xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="19"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>24xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="23"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>28xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="27"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>32xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="31"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>36xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="35"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>41xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="40"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>46xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="45"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>51xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="50"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>57xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="56"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>63xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="62"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>69xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="68"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>76xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="75"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>83xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="82"/>
+              </conditions>
+            </modifier>
+            <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+              <comment>90xp</comment>
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="89"/>
+                <condition childId="any" field="selections" includeChildSelections="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink id="ee08-986f-eecf-2914" hidden="false" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile id="4513-2085-9cc5-158a" hidden="false" page="0" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model">
+          <characteristics>
+            <characteristic name="M" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92"/>
+            <characteristic name="WS" typeId="d5aca8ba-0204-b324-b976-c2b536e09924"/>
+            <characteristic name="BS" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8"/>
+            <characteristic name="S" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9"/>
+            <characteristic name="T" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a"/>
+            <characteristic name="W" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442"/>
+            <characteristic name="I" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e"/>
+            <characteristic name="A" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe"/>
+            <characteristic name="LD" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89"/>
+          </characteristics>
+          <modifiers>
+            <modifier field="54f4796b-dedb-c296-8b1a-ff7f8043293a" type="increment" value="1">
+              <repeats>
+                <repeat childId="6fe1-7bba-3ca0-06b7" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="3172c8dc-ebe4-0c40-72ab-8fd0076b9442" type="increment" value="1">
+              <repeats>
+                <repeat childId="7918-b440-5d63-bd5e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="5b4d181b-23ae-5ed7-9262-c1d2f79246a8" type="increment" value="1">
+              <repeats>
+                <repeat childId="5a83-274a-bba8-f498" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="d5aca8ba-0204-b324-b976-c2b536e09924" type="increment" value="1">
+              <repeats>
+                <repeat childId="7418-394e-fe13-2a96" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9" type="increment" value="1">
+              <repeats>
+                <repeat childId="9368-3616-516f-5178" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="bf393c37-9d10-fc85-c147-62b1c01a89fe" type="increment" value="1">
+              <repeats>
+                <repeat childId="37c4-dcb1-8949-d4eb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="a6fd52b0-be0a-655e-6314-87b392c9c90e" type="increment" value="1">
+              <repeats>
+                <repeat childId="da26-8381-781a-6149" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="e234eaea-a02a-2fb7-3e1f-605392aabb89" type="increment" value="1">
+              <repeats>
+                <repeat childId="27d8-c790-a4c1-b9cc" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="2a0bcc4c-8266-418f-13d6-a6b44def5e92" type="increment" value="1">
+              <repeats>
+                <repeat childId="c4db-7b50-a4f9-cd5f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9" type="decrement" value="1">
+              <repeats>
+                <repeat childId="8e57-5d0b-5279-b4ab" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="d5aca8ba-0204-b324-b976-c2b536e09924" type="decrement" value="1">
+              <repeats>
+                <repeat childId="ae44-58f4-4440-5777" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="5b4d181b-23ae-5ed7-9262-c1d2f79246a8" type="decrement" value="1">
+              <repeats>
+                <repeat childId="0e79-80b9-77e3-fcc9" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="2a0bcc4c-8266-418f-13d6-a6b44def5e92" type="decrement" value="1">
+              <repeats>
+                <repeat childId="7dee-74f8-7707-ce64" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="3172c8dc-ebe4-0c40-72ab-8fd0076b9442" type="decrement" value="1">
+              <repeats>
+                <repeat childId="9209-0067-18d2-b78c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="bf393c37-9d10-fc85-c147-62b1c01a89fe" type="decrement" value="1">
+              <repeats>
+                <repeat childId="9faf-d3bf-a2ba-411e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="a6fd52b0-be0a-655e-6314-87b392c9c90e" type="decrement" value="1">
+              <repeats>
+                <repeat childId="7531-eebe-fabf-7cf5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="e234eaea-a02a-2fb7-3e1f-605392aabb89" type="decrement" value="1">
+              <repeats>
+                <repeat childId="a519-13dc-1b04-e39e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="54f4796b-dedb-c296-8b1a-ff7f8043293a" type="decrement" value="1">
+              <repeats>
+                <repeat childId="ca62-64c2-488a-f17c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="38f7-f0ff-d13c-3041" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+          </modifiers>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Equipment" id="d573-d828-945f-df7e" hidden="false" import="true" sortIndex="3" type="upgrade">
+          <constraints>
+            <constraint id="9ce8-0145-1c3b-d59f" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="23b2-550d-cfa3-f359" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Extra Equipment" id="1df1-7095-675d-98bc" hidden="false" import="true" sortIndex="2" type="selectionEntryGroup"/>
+            <entryLink name="Hero equipment" id="f845-63e5-1812-6b69" hidden="false" import="true" sortIndex="1" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Skills" id="aca0-1863-c67d-b074" hidden="false" import="true" sortIndex="5" type="upgrade">
+          <constraints>
+            <constraint id="ef70-369a-a36e-2370" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3c3d-1673-a477-99d7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Skills" id="3c06-0722-87a4-34a3" collapsible="true" hidden="false">
+              <entryLinks>
+                <entryLink name="Special Skills" id="2c5b-0085-cbb4-a250" hidden="false" import="true" sortIndex="6" targetId="322c-0746-2718-b59c" type="selectionEntryGroup"/>
+                <entryLink name="Combat Skills" id="dc09-2000-ae9a-56a9" hidden="false" import="true" sortIndex="1" targetId="ee2c-89e3-489b-d0cb" type="selectionEntryGroup"/>
+                <entryLink name="Shooting Skills" id="e0bd-8faf-08b6-4b67" hidden="false" import="true" sortIndex="2" targetId="0073-d2d6-15c0-45b1" type="selectionEntryGroup"/>
+                <entryLink name="Academic Skills" id="fd63-5ddb-9c0c-2e20" hidden="false" import="true" sortIndex="3" targetId="df9d-8724-d362-9d7c" type="selectionEntryGroup"/>
+                <entryLink name="Strength Skills" id="11ae-be38-0caa-00b1" hidden="false" import="true" sortIndex="4" targetId="e5ac-cd5b-9057-e096" type="selectionEntryGroup"/>
+                <entryLink name="Speed Skills" id="6099-d5a1-9226-4ae5" hidden="false" import="true" sortIndex="5" targetId="e134-0fdf-67a2-4684" type="selectionEntryGroup"/>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+        <selectionEntry name="Serious Injuries" id="871f-1c38-6310-03d3" hidden="false" import="true" sortIndex="7" type="upgrade">
+          <constraints>
+            <constraint id="9efa-ecea-0759-7297" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="78e1-3175-89fc-7b03" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Serious Injuries" id="9276-cc59-c6ec-809d" collapsible="true" hidden="false" import="true" targetId="313b-a816-0a89-926c" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Magic" id="362b-643e-d110-20f5" hidden="false" import="true" sortIndex="4" type="upgrade">
+          <constraints>
+            <constraint id="8718-73d3-7e7d-7011" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="63eb-1c39-9e39-2a3c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Magic" id="df17-ba61-a06f-f546" collapsible="true" hidden="false" import="true" targetId="fb85-1321-0c29-a103" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Magic" id="a26b-4337-0261-b539" hidden="true" import="true" sortIndex="4" type="upgrade">
+          <comment>Hidden, academic upgrade</comment>
+          <constraints>
+            <constraint id="4ea8-a313-09d4-d83c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="0cab-516b-9f4a-4086" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Lesser Magic" id="7049-d28f-714e-4537" collapsible="true" hidden="false" import="true" targetId="a3f3-c818-b3b5-e29a" type="selectionEntryGroup"/>
+          </entryLinks>
+          <modifiers>
+            <modifier field="0cab-516b-9f4a-4086" type="set" value="1">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="e6b7-7177-f4b0-f407" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                    <condition childId="a93e-d30c-ea44-4cc5" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="hidden" type="set" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="e6b7-7177-f4b0-f407" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                    <condition childId="a93e-d30c-ea44-4cc5" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Large monster" id="cc67-5e32-0f62-d3fa" collective="false" hidden="false" import="true" page="32" publicationId="facb1142--pubN71023" sortIndex="6" type="model">
+      <categoryLinks>
+        <categoryLink name="Henchmen" id="b1ca-494c-1a20-2d43" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="efd8-592a-114f-37a0" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="false" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Warband Rating" typeId="wb-rating" value="20"/>
+      </costs>
+      <profiles>
+        <profile id="7c4c-424f-0e78-db9c" hidden="false" page="0" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model">
+          <characteristics>
+            <characteristic name="M" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92"/>
+            <characteristic name="WS" typeId="d5aca8ba-0204-b324-b976-c2b536e09924"/>
+            <characteristic name="BS" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8"/>
+            <characteristic name="S" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9"/>
+            <characteristic name="T" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a"/>
+            <characteristic name="W" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442"/>
+            <characteristic name="I" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e"/>
+            <characteristic name="A" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe"/>
+            <characteristic name="LD" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Animals" id="90b0-4778-4c2c-a91a" collective="false" hidden="false" import="true" page="0" sortIndex="5" type="unit">
+      <categoryLinks>
+        <categoryLink name="Henchmen" id="f3d1-7143-ddaf-f7a7" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+        <cost name="Warband Rating" typeId="wb-rating" value="5"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Animals" id="3935-3172-e6c5-feed" hidden="false" targetId="daaa-38f1-8c4c-3140" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier affects="self.entries.forces.recursive" field="points" type="multiply" value="1">
+          <repeats>
+            <repeat childId="1a7b-61ae-a3c7-e95f" field="selections" repeats="1" roundUp="false" scope="90b0-4778-4c2c-a91a" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier affects="self.entries.forces.recursive" field="wb-rating" type="multiply" value="1">
+          <repeats>
+            <repeat childId="1a7b-61ae-a3c7-e95f" field="selections" repeats="1" roundUp="false" scope="90b0-4778-4c2c-a91a" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="New Profile" id="f3ba-b860-f0f7-307d" hidden="false" page="0" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model">
+          <characteristics>
+            <characteristic name="M" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92"/>
+            <characteristic name="WS" typeId="d5aca8ba-0204-b324-b976-c2b536e09924"/>
+            <characteristic name="BS" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8"/>
+            <characteristic name="S" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9"/>
+            <characteristic name="T" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a"/>
+            <characteristic name="W" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442"/>
+            <characteristic name="I" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e"/>
+            <characteristic name="A" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe"/>
+            <characteristic name="LD" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry id="1a7b-61ae-a3c7-e95f" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="1ca6-3cfb-be30-9f69" field="selections" scope="parent" shared="false" type="min" value="1"/>
+            <constraint id="6e1b-c4c0-428d-b543" field="selections" includeChildForces="false" includeChildSelections="false" scope="parent" shared="false" type="max" value="5"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Promoted henchman" id="8fb8-ca90-ecf8-c8e4" collective="false" hidden="false" import="true" page="0" sortIndex="3" type="model">
+      <comment>Max roster modifier</comment>
+      <categoryLinks>
+        <categoryLink name="Heroes" id="a733-78dd-9ea8-ac76" hidden="false" primary="true" targetId="a0fce0bc-02e0-a064-7a39-5b97ff8a9c94"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="c0fa-4d36-a67f-eec0" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
+      </constraints>
+      <costs>
+        <cost name="Warband Rating" typeId="wb-rating" value="5"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Experience" id="a200-e21b-b807-67cd" collective="false" hidden="false" import="true" sortIndex="5" targetId="d769-0d85-e810-df60" type="selectionEntry"/>
+        <entryLink name="Characteristic Increases" id="b6e8-a600-bd08-87f9" collapsible="true" hidden="false" import="true" sortIndex="10" targetId="7879-46ac-5598-aa00" type="selectionEntryGroup"/>
+        <entryLink name="Advancement (Henchmen)" id="6854-b05f-444d-e4c1" hidden="false" import="true" sortIndex="4" targetId="583e-a0c5-873-acdc" type="selectionEntry">
+          <modifiers>
+            <modifier field="c5e-408b-3baf-1f9e" type="increment" value="1">
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="false" scope="parent" shared="true" type="greaterThan" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="c5e-408b-3baf-1f9e" type="increment" value="1">
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="4"/>
+              </conditions>
+            </modifier>
+            <modifier field="c5e-408b-3baf-1f9e" type="increment" value="1">
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="8"/>
+              </conditions>
+            </modifier>
+            <modifier field="c5e-408b-3baf-1f9e" type="increment" value="1">
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
+              </conditions>
+            </modifier>
+            <modifier field="c8c2-da7f-edc5-5630" type="increment" value="1">
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="c8c2-da7f-edc5-5630" type="increment" value="1">
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="4"/>
+              </conditions>
+            </modifier>
+            <modifier field="c8c2-da7f-edc5-5630" type="increment" value="1">
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="8"/>
+              </conditions>
+            </modifier>
+            <modifier field="c8c2-da7f-edc5-5630" type="increment" value="1">
+              <conditions>
+                <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
+              </conditions>
+            </modifier>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="534a-6ec6-5d82-da7f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
+        <entryLink name="Promoted" id="fced-fbe0-5705-f952" collective="false" hidden="false" import="true" sortIndex="6" targetId="534a-6ec6-5d82-da7f" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink id="aa87-ece5-1083-c999" hidden="false" type="profile"/>
+        <infoLink name="Promoted" id="b27c-b532-6908-3ba3" hidden="false" targetId="9a07-9413-0591-296c" type="rule"/>
+      </infoLinks>
+      <modifiers>
+        <modifier field="c0fa-4d36-a67f-eec0" type="decrement" value="1">
+          <repeats>
+            <repeat childId="9eb0-ea45-7778-2e44" childName="Henchman" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile id="397f-5a8b-d3e2-03fe" hidden="false" page="0" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model">
+          <characteristics>
+            <characteristic name="M" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92"/>
+            <characteristic name="WS" typeId="d5aca8ba-0204-b324-b976-c2b536e09924"/>
+            <characteristic name="BS" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8"/>
+            <characteristic name="S" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9"/>
+            <characteristic name="T" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a"/>
+            <characteristic name="W" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442"/>
+            <characteristic name="I" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e"/>
+            <characteristic name="A" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe"/>
+            <characteristic name="LD" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89"/>
+          </characteristics>
+          <modifiers>
+            <modifier field="54f4796b-dedb-c296-8b1a-ff7f8043293a" type="increment" value="1">
+              <repeats>
+                <repeat childId="6fe1-7bba-3ca0-06b7" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="3172c8dc-ebe4-0c40-72ab-8fd0076b9442" type="increment" value="1">
+              <repeats>
+                <repeat childId="7918-b440-5d63-bd5e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="5b4d181b-23ae-5ed7-9262-c1d2f79246a8" type="increment" value="1">
+              <repeats>
+                <repeat childId="5a83-274a-bba8-f498" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="d5aca8ba-0204-b324-b976-c2b536e09924" type="increment" value="1">
+              <repeats>
+                <repeat childId="7418-394e-fe13-2a96" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9" type="increment" value="1">
+              <repeats>
+                <repeat childId="9368-3616-516f-5178" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="bf393c37-9d10-fc85-c147-62b1c01a89fe" type="increment" value="1">
+              <repeats>
+                <repeat childId="37c4-dcb1-8949-d4eb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="a6fd52b0-be0a-655e-6314-87b392c9c90e" type="increment" value="1">
+              <repeats>
+                <repeat childId="da26-8381-781a-6149" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="e234eaea-a02a-2fb7-3e1f-605392aabb89" type="increment" value="1">
+              <repeats>
+                <repeat childId="27d8-c790-a4c1-b9cc" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="2a0bcc4c-8266-418f-13d6-a6b44def5e92" type="increment" value="1">
+              <repeats>
+                <repeat childId="c4db-7b50-a4f9-cd5f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9" type="decrement" value="1">
+              <repeats>
+                <repeat childId="8e57-5d0b-5279-b4ab" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="d5aca8ba-0204-b324-b976-c2b536e09924" type="decrement" value="1">
+              <repeats>
+                <repeat childId="ae44-58f4-4440-5777" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="5b4d181b-23ae-5ed7-9262-c1d2f79246a8" type="decrement" value="1">
+              <repeats>
+                <repeat childId="0e79-80b9-77e3-fcc9" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="2a0bcc4c-8266-418f-13d6-a6b44def5e92" type="decrement" value="1">
+              <repeats>
+                <repeat childId="7dee-74f8-7707-ce64" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="3172c8dc-ebe4-0c40-72ab-8fd0076b9442" type="decrement" value="1">
+              <repeats>
+                <repeat childId="9209-0067-18d2-b78c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="bf393c37-9d10-fc85-c147-62b1c01a89fe" type="decrement" value="1">
+              <repeats>
+                <repeat childId="9faf-d3bf-a2ba-411e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="a6fd52b0-be0a-655e-6314-87b392c9c90e" type="decrement" value="1">
+              <repeats>
+                <repeat childId="7531-eebe-fabf-7cf5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="e234eaea-a02a-2fb7-3e1f-605392aabb89" type="decrement" value="1">
+              <repeats>
+                <repeat childId="a519-13dc-1b04-e39e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="54f4796b-dedb-c296-8b1a-ff7f8043293a" type="decrement" value="1">
+              <repeats>
+                <repeat childId="ca62-64c2-488a-f17c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="8fb8-ca90-ecf8-c8e4" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+          </modifiers>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Equipment" id="6f31-711a-07b5-ac63" hidden="false" import="true" sortIndex="7" type="upgrade">
+          <constraints>
+            <constraint id="1f2b-dc71-cab2-0f07" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5ea7-a14f-e918-431a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Henchmen equipment" id="4191-a226-ce0c-7fe0" hidden="false" import="true" sortIndex="1" type="selectionEntryGroup"/>
+            <entryLink name="Extra Equipment" id="70db-b98e-ce51-51f3" hidden="true" import="true" sortIndex="2" type="selectionEntryGroup">
+              <modifiers>
+                <modifier field="hidden" type="set" value="false">
+                  <conditions>
+                    <condition childId="fced-fbe0-5705-f952" field="selections" scope="model" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Advancement Hero" id="d6bd-6e45-2314-c623" hidden="true" import="true" sortIndex="3" type="upgrade">
+          <comment>Level 2 &amp; 5</comment>
+          <constraints>
+            <constraint id="e6c6-98fd-3cf2-81a4" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="6f3e-c3cf-a535-b652" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Advancement (Hero)" id="93fd-4a8d-cc1f-11cb" hidden="false" import="true" sortIndex="3" targetId="c26e-414e-293-2621" type="selectionEntry">
+              <modifiers>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="2">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="3"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="5"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="7"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="10"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="13"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="16"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="19"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="23"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="27"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="31"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="35"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="40"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="45"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="50"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="56"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="62"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="68"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="75"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="82"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="89"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="2">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="3"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="5"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="7"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="10"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="13"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="16"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="19"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="23"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="27"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="31"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="35"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="40"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="45"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="50"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="56"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="62"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="68"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="75"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="82"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="89"/>
+                    <condition childId="any" field="selections" includeChildSelections="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="6854-b05f-444d-e4c1" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="notEqualTo" value="3"/>
+                    <condition childId="15e2-9463-7d3a-03b3" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="lessThan" value="1"/>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="greaterThan" value="1"/>
+                    <condition childId="fced-fbe0-5705-f952" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                    <condition childId="fea4-59b1-4456-410f" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="lessThan" value="1"/>
+                    <condition childId="6854-b05f-444d-e4c1" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="notEqualTo" value="4"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+              <modifiers>
+                <modifier field="hidden" type="set" value="false"/>
+                <modifier field="6f3e-c3cf-a535-b652" type="set" value="1"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </selectionEntry>
+        <selectionEntry name="Advancement Hero" id="15e2-9463-7d3a-03b3" hidden="true" import="true" sortIndex="1" type="upgrade">
+          <comment>Level 14</comment>
+          <constraints>
+            <constraint id="b691-f610-4bb0-e2ab" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="c9c6-64d2-22c9-0050" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Advancement (Hero)" id="0f9c-5ac4-fb11-af69" hidden="false" import="true" sortIndex="1" targetId="c26e-414e-293-2621" type="selectionEntry">
+              <modifiers>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="2">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="4"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="8"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="13"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="16"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="19"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="23"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="27"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="31"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="35"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="40"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="45"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="50"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="56"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="62"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="68"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="75"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="82"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="89"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="2">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="4"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="8"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="13"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="16"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="19"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="23"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="27"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="31"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="35"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="40"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="45"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="50"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="56"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="62"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="68"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="75"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="82"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="89"/>
+                    <condition childId="any" field="selections" includeChildSelections="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="d6bd-6e45-2314-c623" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" sortIndex="1" type="lessThan" value="1"/>
+                    <condition childId="fea4-59b1-4456-410f" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" sortIndex="2" type="lessThan" value="1"/>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" sortIndex="3" type="greaterThan" value="13"/>
+                    <condition childId="fced-fbe0-5705-f952" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" sortIndex="4" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+              <modifiers>
+                <modifier field="hidden" type="set" value="false"/>
+                <modifier field="c9c6-64d2-22c9-0050" type="set" value="1"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </selectionEntry>
+        <selectionEntry name="Advancement Hero" id="fea4-59b1-4456-410f" hidden="true" import="true" sortIndex="2" type="upgrade">
+          <comment>Level 9</comment>
+          <constraints>
+            <constraint id="c841-70e3-4b3e-570e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="725a-01e1-43f3-d383" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Advancement (Hero)" id="02f8-be80-a9ea-7059" hidden="false" import="true" sortIndex="2" targetId="c26e-414e-293-2621" type="selectionEntry">
+              <modifiers>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="2">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="4"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="8"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="10"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="13"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="16"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="19"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="23"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="27"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="31"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="35"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="40"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="45"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="50"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="56"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="62"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="68"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="75"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="82"/>
+                  </conditions>
+                </modifier>
+                <modifier field="f983-fe4b-65c8-b54f" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="89"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="2">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="4"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="8"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="10"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="13"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="16"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="19"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="23"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="27"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="31"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="35"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="40"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="45"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="50"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="56"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="62"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="68"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="75"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="82"/>
+                  </conditions>
+                </modifier>
+                <modifier field="a79c-4fb2-4100-9f13" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="8fb8-ca90-ecf8-c8e4" shared="true" type="greaterThan" value="89"/>
+                    <condition childId="any" field="selections" includeChildSelections="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="d6bd-6e45-2314-c623" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" sortIndex="1" type="lessThan" value="1"/>
+                    <condition childId="15e2-9463-7d3a-03b3" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" sortIndex="2" type="lessThan" value="1"/>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" sortIndex="3" type="greaterThan" value="8"/>
+                    <condition childId="fced-fbe0-5705-f952" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" sortIndex="4" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+              <modifiers>
+                <modifier field="hidden" type="set" value="false"/>
+                <modifier field="725a-01e1-43f3-d383" type="set" value="1"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </selectionEntry>
+        <selectionEntry name="Skills" id="6526-ae06-7af1-1496" hidden="true" import="true" sortIndex="9" type="upgrade">
+          <constraints>
+            <constraint id="57c1-305c-4f9d-8502" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="9beb-2856-c0be-4285" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition childId="fced-fbe0-5705-f952" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="9beb-2856-c0be-4285" type="set" value="1">
+              <conditions>
+                <condition childId="fced-fbe0-5705-f952" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Skills" id="12a7-1ece-58c0-c669" collapsible="true" hidden="false">
+              <constraints>
+                <constraint id="4b15-a126-a8da-0a9c" field="selections" scope="parent" shared="true" type="min" value="0"/>
+                <constraint id="ffe6-7d89-50d3-e0be" field="selections" scope="parent" shared="true" type="max" value="2"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Academic Skills" id="5bdf-ba85-d2ab-a808" collapsible="true" hidden="false" import="true" sortIndex="3" type="upgrade">
+                  <constraints>
+                    <constraint id="49b3-e248-fb71-221b" field="selections" scope="parent" shared="false" type="max" value="1"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink name="Academic Skills" id="c728-ccb3-26b4-21b7" collapsible="true" hidden="false" import="true" targetId="df9d-8724-d362-9d7c" type="selectionEntryGroup"/>
+                  </entryLinks>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditionGroups>
+                        <conditionGroup type="and">
+                          <conditions>
+                            <condition childId="5bdf-ba85-d2ab-a808" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+                            <condition childId="any" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                </selectionEntry>
+                <selectionEntry name="Combat Skills" id="d701-b3ca-c38b-76b1" collapsible="true" hidden="false" import="true" sortIndex="1" type="upgrade">
+                  <constraints>
+                    <constraint id="afbc-dca9-bb8f-056c" field="selections" scope="parent" shared="false" type="max" value="1"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink name="Combat Skills" id="e980-88e5-eab0-8095" collapsible="true" hidden="false" import="true" targetId="ee2c-89e3-489b-d0cb" type="selectionEntryGroup"/>
+                  </entryLinks>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditionGroups>
+                        <conditionGroup type="and">
+                          <conditions>
+                            <condition childId="d701-b3ca-c38b-76b1" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+                            <condition childId="any" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                </selectionEntry>
+                <selectionEntry name="Shooting Skills" id="daaa-7a3f-cbd5-5113" collapsible="true" hidden="false" import="true" sortIndex="2" type="upgrade">
+                  <constraints>
+                    <constraint id="a8fa-adfd-4a15-e25d" field="selections" scope="parent" shared="false" type="max" value="1"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink name="Shooting Skills" id="4a59-b046-a60d-6726" collapsible="true" hidden="false" import="true" targetId="0073-d2d6-15c0-45b1" type="selectionEntryGroup"/>
+                  </entryLinks>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditionGroups>
+                        <conditionGroup type="and">
+                          <conditions>
+                            <condition childId="daaa-7a3f-cbd5-5113" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+                            <condition childId="any" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                </selectionEntry>
+                <selectionEntry name="Speed Skills" id="e231-debc-5465-6d95" collapsible="true" hidden="false" import="true" sortIndex="5" type="upgrade">
+                  <constraints>
+                    <constraint id="f83a-b663-205c-827e" field="selections" scope="parent" shared="false" type="max" value="1"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink name="Speed Skills" id="17e5-c6bc-9f38-d916" collapsible="true" hidden="false" import="true" targetId="e134-0fdf-67a2-4684" type="selectionEntryGroup"/>
+                  </entryLinks>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditionGroups>
+                        <conditionGroup type="and">
+                          <conditions>
+                            <condition childId="e231-debc-5465-6d95" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+                            <condition childId="any" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                </selectionEntry>
+                <selectionEntry name="Strength Skills" id="f78e-4fbc-9cf8-2834" collapsible="true" hidden="false" import="true" sortIndex="4" type="upgrade">
+                  <constraints>
+                    <constraint id="5dd9-ceef-d29e-a727" field="selections" scope="parent" shared="false" type="max" value="1"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink name="Strength Skills" id="1a5c-f09e-2622-9994" collapsible="true" hidden="false" import="true" targetId="e5ac-cd5b-9057-e096" type="selectionEntryGroup"/>
+                  </entryLinks>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditionGroups>
+                        <conditionGroup type="and">
+                          <conditions>
+                            <condition childId="f78e-4fbc-9cf8-2834" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+                            <condition childId="any" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                </selectionEntry>
+                <selectionEntry name="Special Skills" id="6304-5ff6-6e84-e7ba" collapsible="true" hidden="false" import="true" sortIndex="6" type="upgrade">
+                  <constraints>
+                    <constraint id="4db0-027f-b367-80bd" field="selections" scope="parent" shared="false" type="max" value="1"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink name="Special Skills" id="57de-a3df-c33b-216d" collapsible="true" hidden="false" import="true" targetId="322c-0746-2718-b59c" type="selectionEntryGroup"/>
+                  </entryLinks>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditionGroups>
+                        <conditionGroup type="and">
+                          <conditions>
+                            <condition childId="6304-5ff6-6e84-e7ba" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+                            <condition childId="any" field="selections" scope="parent" shared="true" type="atLeast" value="2"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+        <selectionEntry name="Serious Injuries" id="4360-0fe0-bfbe-b329" hidden="true" import="true" sortIndex="11" type="upgrade">
+          <constraints>
+            <constraint id="3a38-7a72-7c0f-788a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="9466-3b88-a0fd-2bd8" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Serious Injuries" id="677f-4d21-5b1e-5dfd" collapsible="true" hidden="false" import="true" targetId="313b-a816-0a89-926c" type="selectionEntryGroup"/>
+          </entryLinks>
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition childId="fced-fbe0-5705-f952" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="9466-3b88-a0fd-2bd8" type="set" value="1">
+              <conditions>
+                <condition childId="fced-fbe0-5705-f952" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+        <selectionEntry name="Magic" id="ee03-fa61-0f06-e1c2" hidden="true" import="true" sortIndex="8" type="upgrade">
+          <constraints>
+            <constraint id="e780-bb19-d137-ba26" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="6c1d-6a8b-a9f5-adda" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Lesser Magic" id="618c-925d-12ac-b257" collapsible="true" hidden="false" import="true" targetId="a3f3-c818-b3b5-e29a" type="selectionEntryGroup"/>
+          </entryLinks>
+          <modifiers>
+            <modifier field="6c1d-6a8b-a9f5-adda" type="set" value="1">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="e6b7-7177-f4b0-f407" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                    <condition childId="a93e-d30c-ea44-4cc5" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="hidden" type="set" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="e6b7-7177-f4b0-f407" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                    <condition childId="a93e-d30c-ea44-4cc5" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Henchmen" id="2563-daf6-b83f-63f9" collective="false" hidden="false" import="true" page="0" sortIndex="4" type="unit">
+      <comment>Max roster modifier</comment>
+      <categoryLinks>
+        <categoryLink name="Henchmen" id="2a13-d912-885d-a5bb" hidden="false" primary="true" targetId="f9b08d8e-4922-78d5-78ad-2047bff52dc8"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+        <cost name="Warband Rating" typeId="wb-rating" value="5"/>
+      </costs>
+      <modifiers>
+        <modifier affects="self.entries.forces.recursive" field="points" type="multiply" value="1">
+          <repeats>
+            <repeat childId="9eb0-ea45-7778-2e44" field="selections" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier affects="self.entries.forces.recursive" field="wb-rating" type="multiply" value="1">
+          <repeats>
+            <repeat childId="9eb0-ea45-7778-2e44" field="selections" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Henchman" id="9eb0-ea45-7778-2e44" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="d624-e16e-b41f-dc03" field="selections" scope="parent" shared="false" type="min" value="1"/>
+            <constraint id="5212-c5cf-6443-e5f0" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="false" type="max" value="5"/>
+          </constraints>
+          <modifiers>
+            <modifier field="5212-c5cf-6443-e5f0" type="decrement" value="1">
+              <repeats>
+                <repeat childId="8fb8-ca90-ecf8-c8e4" childName="Promoted hero" field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Selections" id="c869-5f48-8608-5156" hidden="false">
+          <entryLinks>
+            <entryLink name="Advancement (Henchmen)" id="e183-0242-4858-bfd1" hidden="false" import="true" sortIndex="1" targetId="583e-a0c5-873-acdc" type="selectionEntry">
+              <modifiers>
+                <modifier field="c5e-408b-3baf-1f9e" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="false" scope="parent" shared="true" type="greaterThan" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="c5e-408b-3baf-1f9e" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="4"/>
+                  </conditions>
+                </modifier>
+                <modifier field="c5e-408b-3baf-1f9e" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="8"/>
+                  </conditions>
+                </modifier>
+                <modifier field="c5e-408b-3baf-1f9e" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
+                  </conditions>
+                </modifier>
+                <modifier field="c8c2-da7f-edc5-5630" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="1"/>
+                  </conditions>
+                </modifier>
+                <modifier field="c8c2-da7f-edc5-5630" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="4"/>
+                  </conditions>
+                </modifier>
+                <modifier field="c8c2-da7f-edc5-5630" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="8"/>
+                  </conditions>
+                </modifier>
+                <modifier field="c8c2-da7f-edc5-5630" type="increment" value="1">
+                  <conditions>
+                    <condition childId="d769-0d85-e810-df60" field="selections" includeChildSelections="true" scope="parent" shared="true" type="greaterThan" value="13"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink name="Experience" id="3034-bac6-5982-9338" collective="false" hidden="false" import="true" sortIndex="3" targetId="d769-0d85-e810-df60" type="selectionEntry"/>
+            <entryLink name="Characteristic Increases Henchmen" id="6c06-12de-2e9e-76d1" collapsible="true" hidden="false" import="true" sortIndex="7" targetId="7cb0-cff7-89b4-2d2c" type="selectionEntryGroup"/>
+          </entryLinks>
+          <infoLinks>
+            <infoLink id="ca28-3863-d72e-ecf2" hidden="false" type="profile"/>
+          </infoLinks>
+          <profiles>
+            <profile id="aa32-d220-5a80-0f73" hidden="false" page="0" typeId="e1beaa44-e54d-dd6b-d1f2-446b333c9bb9" typeName="Model">
+              <characteristics>
+                <characteristic name="M" typeId="2a0bcc4c-8266-418f-13d6-a6b44def5e92"/>
+                <characteristic name="WS" typeId="d5aca8ba-0204-b324-b976-c2b536e09924"/>
+                <characteristic name="BS" typeId="5b4d181b-23ae-5ed7-9262-c1d2f79246a8"/>
+                <characteristic name="S" typeId="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9"/>
+                <characteristic name="T" typeId="54f4796b-dedb-c296-8b1a-ff7f8043293a"/>
+                <characteristic name="W" typeId="3172c8dc-ebe4-0c40-72ab-8fd0076b9442"/>
+                <characteristic name="I" typeId="a6fd52b0-be0a-655e-6314-87b392c9c90e"/>
+                <characteristic name="A" typeId="bf393c37-9d10-fc85-c147-62b1c01a89fe"/>
+                <characteristic name="LD" typeId="e234eaea-a02a-2fb7-3e1f-605392aabb89"/>
+              </characteristics>
+              <modifiers>
+                <modifier field="54f4796b-dedb-c296-8b1a-ff7f8043293a" type="increment" value="1">
+                  <repeats>
+                    <repeat childId="6fe1-7bba-3ca0-06b7" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="3172c8dc-ebe4-0c40-72ab-8fd0076b9442" type="increment" value="1">
+                  <repeats>
+                    <repeat childId="7918-b440-5d63-bd5e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="5b4d181b-23ae-5ed7-9262-c1d2f79246a8" type="increment" value="1">
+                  <repeats>
+                    <repeat childId="5a83-274a-bba8-f498" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="d5aca8ba-0204-b324-b976-c2b536e09924" type="increment" value="1">
+                  <repeats>
+                    <repeat childId="7418-394e-fe13-2a96" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9" type="increment" value="1">
+                  <repeats>
+                    <repeat childId="9368-3616-516f-5178" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="bf393c37-9d10-fc85-c147-62b1c01a89fe" type="increment" value="1">
+                  <repeats>
+                    <repeat childId="37c4-dcb1-8949-d4eb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="a6fd52b0-be0a-655e-6314-87b392c9c90e" type="increment" value="1">
+                  <repeats>
+                    <repeat childId="da26-8381-781a-6149" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="e234eaea-a02a-2fb7-3e1f-605392aabb89" type="increment" value="1">
+                  <repeats>
+                    <repeat childId="27d8-c790-a4c1-b9cc" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="2a0bcc4c-8266-418f-13d6-a6b44def5e92" type="increment" value="1">
+                  <repeats>
+                    <repeat childId="c4db-7b50-a4f9-cd5f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="7f1f0a4d-68dc-b0df-5703-c4d0d91a93b9" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="8e57-5d0b-5279-b4ab" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="d5aca8ba-0204-b324-b976-c2b536e09924" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="ae44-58f4-4440-5777" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="5b4d181b-23ae-5ed7-9262-c1d2f79246a8" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="0e79-80b9-77e3-fcc9" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="2a0bcc4c-8266-418f-13d6-a6b44def5e92" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="7dee-74f8-7707-ce64" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="3172c8dc-ebe4-0c40-72ab-8fd0076b9442" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="9209-0067-18d2-b78c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="bf393c37-9d10-fc85-c147-62b1c01a89fe" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="9faf-d3bf-a2ba-411e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="a6fd52b0-be0a-655e-6314-87b392c9c90e" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="7531-eebe-fabf-7cf5" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="e234eaea-a02a-2fb7-3e1f-605392aabb89" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="a519-13dc-1b04-e39e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="54f4796b-dedb-c296-8b1a-ff7f8043293a" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="ca62-64c2-488a-f17c" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="2563-daf6-b83f-63f9" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry name="Equipment" id="2fc3-67e2-8f7e-864a" hidden="false" import="true" sortIndex="5" type="upgrade">
+              <constraints>
+                <constraint id="0e4d-2160-922f-1e8b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="9deb-df1a-a8ac-3318" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="Henchmen equipment" id="c677-87f8-5050-8f08" hidden="false" import="true" type="selectionEntryGroup"/>
+              </entryLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry name="Reduced priced item" id="4488-d8e8-aa7c-fb30" hidden="false" import="true" type="upgrade">
+      <comment>price modifier</comment>
+      <costs>
+        <cost name="pts" typeId="points" value="40"/>
+        <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+      </costs>
+      <profiles>
+        <profile id="d53b-6277-e28c-e1ff" hidden="false" page="0" typeId="c4b0233c-e5d1-2b41-3446-45a745fbbbec" typeName="Ranged Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="a275054b-9b3d-9e68-49e9-7fbb6c714412"/>
+            <characteristic name="Str" typeId="0e9e02bf-4d20-7ac3-d67f-67172b142b5c"/>
+            <characteristic name="Special" typeId="fde90816-abbb-f019-75a0-0c24662facf3"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Starting Price" id="b0f1-9cc5-5ac0-9c17" hidden="false">
+          <description>These special prices represent the lower rarity of these items in Naggaroth. When attempting to purchase these items in Mordheim, Dark Elf warbands pay the same prices as other warbands and must roll to find them as normal. No roll is necessary to find these items when first starting a Dark Elf warband.</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Starting Price" id="53c9-c2c0-3e00-f9d4" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="ec5d-a5ef-c961-91e0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <modifiers>
+            <modifier field="points" scope="parent" type="cumulative-multiply" value="0.5"/>
+          </modifiers>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Reduced priced upgrade" id="56b3-f50a-3e6e-5b67" collective="false" hidden="false" import="true" page="0" type="upgrade">
+      <comment>price modifier</comment>
+      <constraints>
+        <constraint id="6117-8c51-cb37-92a2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="150"/>
+        <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+      </costs>
+      <profiles>
+        <profile id="6ccd-c64b-89e6-e1d0" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
+          <characteristics>
+            <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b"/>
+            <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Gromril Armour Starting Price" id="1382-49ef-b08a-753c" hidden="false">
+          <description>The price of a suit of Gromril armour is cheaper for a starting warband to represent the relative ease with which Dwarfs can find such items in their own stronghold. Later purchases of Gromril armour must be done using the normal price chart in the Mordheim rules.</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Starting Price" id="3cae-9518-eb03-c3a1" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="2bec-c3fe-4926-7125" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <modifiers>
+            <modifier field="points" scope="parent" type="cumulative-multiply" value="0.5"/>
+          </modifiers>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Extra Equipment" id="7fd5-7fe6-9fc2-3a87" collapsible="true" hidden="false">
+      <comment>heavy armour warbands</comment>
+      <entryLinks>
+        <entryLink name="Hand to Hand Weapons" id="6254-5fa5-0541-9b8c" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="073c-d5ce-dcc0-b820" type="selectionEntryGroup"/>
+        <entryLink name="Missile Weapons" id="0e62-defb-bc16-186b" collapsible="true" hidden="false" import="true" sortIndex="3" targetId="1937-df4f-3c68-e0be" type="selectionEntryGroup"/>
+        <entryLink name="Miscellaneous Equipment" id="ab6a-2bcb-29f0-feac" collapsible="true" hidden="false" import="true" sortIndex="4" targetId="a2cf-6f28-f7c2-275d" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armour" id="056b-aafd-efc3-1a89" collapsible="true" hidden="false" sortIndex="1">
+          <entryLinks>
+            <entryLink name="Gromril Heavy Armour" id="ce6e-56b9-1b97-854c" hidden="false" import="true" targetId="4c6d-eb92-53a7-a6d3" type="selectionEntry">
+              <constraints>
+                <constraint id="e3c4-d049-8e80-3c66" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Toughened Leathers" id="0f0f-1a28-e359-e761" hidden="false" import="true" targetId="439f-1b4d-1579-14b" type="selectionEntry">
+              <constraints>
+                <constraint id="f12d-a0d6-76d6-7169" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Pavise" id="a5a7-3678-4837-3389" hidden="false" import="true" targetId="1a9b-4900-86cd-bb21" type="selectionEntry">
+              <constraints>
+                <constraint id="79c2-deb5-a350-b18a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Lamellar Heavy Armour" id="4e1f-afc3-e246-8410" hidden="false" import="true" targetId="f806-595a-f9eb-a892" type="selectionEntry">
+              <constraints>
+                <constraint id="7936-4280-4925-83e0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Ithilmar Heavy Armour" id="5dd8-4797-56bb-d56c" hidden="false" import="true" targetId="b0bd-108f-d18d-a2c7" type="selectionEntry">
+              <constraints>
+                <constraint id="78ad-5eda-62be-c07e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Barding" id="a44f-332b-840e-2806" hidden="false" import="true" targetId="98cf-5b49-a433-c337" type="selectionEntry">
+              <constraints>
+                <constraint id="32b1-2f9c-ebec-ed2b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Extra Equipment" id="c92e-16f2-ca92-6b96" collapsible="true" hidden="false">
+      <comment>no heavy armour</comment>
+      <entryLinks>
+        <entryLink name="Hand to Hand Weapons" id="42f1-e1ad-10bd-41e4" collapsible="true" hidden="false" import="true" sortIndex="2" targetId="073c-d5ce-dcc0-b820" type="selectionEntryGroup"/>
+        <entryLink name="Missile Weapons" id="6284-2148-372b-bd4f" collapsible="true" hidden="false" import="true" sortIndex="3" targetId="1937-df4f-3c68-e0be" type="selectionEntryGroup"/>
+        <entryLink name="Miscellaneous Equipment" id="5063-7ce1-8867-3c63" collapsible="true" hidden="false" import="true" sortIndex="4" targetId="a2cf-6f28-f7c2-275d" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armour" id="be3d-1ed9-f60c-97f7" collapsible="true" hidden="false" sortIndex="1">
+          <entryLinks>
+            <entryLink name="Barding" id="8536-5a64-ff23-eccc" hidden="false" import="true" targetId="98cf-5b49-a433-c337" type="selectionEntry">
+              <constraints>
+                <constraint id="e209-daed-f838-3ae5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Toughened Leathers" id="086f-dd46-be6c-3c4a" hidden="false" import="true" targetId="439f-1b4d-1579-14b" type="selectionEntry">
+              <constraints>
+                <constraint id="2513-32de-5edd-db81" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Pavise" id="5ecf-32ea-8b62-3893" hidden="false" import="true" targetId="1a9b-4900-86cd-bb21" type="selectionEntry">
+              <constraints>
+                <constraint id="5aa6-2905-0f74-decd" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Magic" id="fb85-1321-0c29-a103" collective="false" hidden="false" import="true">
+      <selectionEntries>
+        <selectionEntry id="073d-371f-5ac5-b6fd" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile id="606d-baf1-62c2-58a3" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905"/>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263"/>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="073d-371f-5ac5-b6fd" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="073d-371f-5ac5-b6fd" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry id="99b4-1458-ad1a-9c2a" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile id="a07c-f40b-e025-490c" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905"/>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263"/>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="99b4-1458-ad1a-9c2a" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="99b4-1458-ad1a-9c2a" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry id="ccd9-f05d-c5af-b7be" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile id="ec1b-e1fc-6c18-5d84" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905"/>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263"/>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="ccd9-f05d-c5af-b7be" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="ccd9-f05d-c5af-b7be" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry id="25a8-1514-7129-f6eb" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile id="c281-b04d-d739-6a1f" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905"/>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263"/>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="25a8-1514-7129-f6eb" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="25a8-1514-7129-f6eb" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry id="6a4d-da43-5910-c819" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile id="bbb3-a50d-3910-8589" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905"/>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263"/>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="6a4d-da43-5910-c819" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="6a4d-da43-5910-c819" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry id="e1e6-5727-5531-349c" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile id="030c-7e44-13c1-8836" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905"/>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263"/>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="e1e6-5727-5531-349c" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="e1e6-5727-5531-349c" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Special Skills" id="322c-0746-2718-b59c" collapsible="true" collective="false" hidden="false" import="true">
+      <selectionEntries>
+        <selectionEntry name="Template 2" id="8982-0228-aea4-c9b3" collective="false" hidden="false" import="true" page="0" sortIndex="2" type="upgrade">
+          <comment>Hidden, specific characters only</comment>
+          <constraints>
+            <constraint id="8a3e-a6c5-077e-eb77" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition childId="8184-06ce-1bf2-a9a2" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1">
+                  <comment>Set to specific equipemnt ID in egliable model</comment>
+                </condition>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="8972-9b63-0674-0eb2" hidden="false" page="0"/>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="Template 3" id="025b-9252-37e5-9638" collective="false" hidden="false" import="true" page="0" sortIndex="3" type="upgrade">
+          <comment>Set hidden true for some</comment>
+          <constraints>
+            <constraint id="761b-5d2b-723f-e7d9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="700c-ded3-3732-dc1a" field="selections" includeChildForces="true" includeChildSelections="true" scope="model" shared="true" type="atLeast" value="1">
+                  <comment>Set to specific equipemnt ID in model NOT egliable</comment>
+                </condition>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="082b-998c-1c2f-5863" hidden="false" page="0"/>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="Template 4" id="ea61-2573-56f8-736b" collective="false" hidden="false" import="true" page="0" sortIndex="4" type="upgrade">
+          <comment>Max nr in roster</comment>
+          <constraints>
+            <constraint id="5c8a-2c36-4db7-539f" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <rules>
+            <rule id="ca06-34b6-f777-f2df" hidden="false" page="0"/>
+          </rules>
+        </selectionEntry>
+        <selectionEntry name="Template 1" id="3270-079c-5145-5b15" collective="false" hidden="false" import="true" page="0" sortIndex="1" type="upgrade">
+          <constraints>
+            <constraint id="fb78-ae48-692b-5ea5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <rules>
+            <rule id="bae5-4810-371d-d88d" hidden="false" page="0"/>
+          </rules>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Henchmen / Hero Equipment" id="3004-ab73-d10a-9ef3" collapsible="true" hidden="false">
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Hand to Hand Weapons" id="c5a5-5bd5-d4cd-ecd9" collapsible="true" hidden="false">
+          <constraints>
+            <constraint id="4fb4-8c36-f30d-d47d" field="selections" scope="parent" shared="true" type="max" value="3"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Free Dagger" id="5908-e488-b6e4-bc0d" hidden="false" import="true" sortIndex="1" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+            <entryLink name="Free Dagger" id="1bac-dcff-0c6e-49d1" hidden="false" import="true" sortIndex="2" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+            <entryLink name="Free Dagger" id="91b0-04f0-14a7-9391" hidden="false" import="true" sortIndex="3" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+            <entryLink name="Free Dagger" id="430f-5e21-0d40-3250" hidden="false" import="true" sortIndex="4" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+            <entryLink name="Free Dagger" id="c6ed-641b-1b60-1022" hidden="false" import="true" sortIndex="5" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+            <entryLink name="Free Dagger" id="1436-35c3-e000-c48e" hidden="false" import="true" sortIndex="6" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+            <entryLink name="Free Dagger" id="f86d-9a8a-70b8-ba63" hidden="false" import="true" sortIndex="10" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+            <entryLink name="Free Dagger" id="0e80-f281-eee1-9251" hidden="false" import="true" sortIndex="9" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+            <entryLink name="Free Dagger" id="3f4c-57f9-1786-7c6c" hidden="false" import="true" sortIndex="8" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+            <entryLink name="Free Dagger" id="aca7-bf79-4122-7d9c" hidden="false" import="true" sortIndex="7" targetId="0d0b-ed37-d8b0-4cbf" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Missile Weapons" id="0f9a-b7aa-3dd8-620f" collapsible="true" hidden="false">
+          <constraints>
+            <constraint id="fa9a-0563-1577-773c" field="selections" scope="parent" shared="true" type="max" value="2"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Sling" id="8f20-3cd3-e460-c0a6" hidden="false" import="true" sortIndex="1" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+            <entryLink name="Sling" id="d81a-7747-b2bd-322b" hidden="false" import="true" sortIndex="2" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+            <entryLink name="Sling" id="8957-bbe0-ad84-f389" hidden="false" import="true" sortIndex="3" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+            <entryLink name="Sling" id="47a1-453a-ab37-2d8c" hidden="false" import="true" sortIndex="4" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+            <entryLink name="Sling" id="c4de-7a7b-4da0-e7fe" hidden="false" import="true" sortIndex="5" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+            <entryLink name="Sling" id="8cd8-6033-839f-c49d" hidden="false" import="true" sortIndex="8" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+            <entryLink name="Sling" id="7de5-5a05-641a-2174" hidden="false" import="true" sortIndex="7" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+            <entryLink name="Sling" id="2cb6-7065-e1b6-4140" hidden="false" import="true" sortIndex="6" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+            <entryLink name="Sling" id="222a-7384-e353-171e" hidden="false" import="true" sortIndex="9" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+            <entryLink name="Sling" id="574e-8b12-1247-bb15" hidden="false" import="true" sortIndex="10" targetId="87c7-49b5-f1e7-6662" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Armour" id="b8e8-1362-6d0f-37db" collapsible="true" hidden="false">
+          <entryLinks>
+            <entryLink name="Helmet" id="c97a-8e5d-1b93-d818" hidden="false" import="true" sortIndex="3" targetId="d0e5-ca89-5f0d-f5d2" type="selectionEntry">
+              <constraints>
+                <constraint id="7c45-32d9-45a7-11c2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Light Armour" id="2ac9-4487-6557-2ed2" hidden="false" import="true" sortIndex="1" targetId="3d2a-426a-c350-2a03" type="selectionEntry">
+              <constraints>
+                <constraint id="7bad-422b-ef1d-03d7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Shield" id="00b9-b58f-9c66-606c" hidden="false" import="true" sortIndex="2" targetId="74fb-cc90-1361-df26" type="selectionEntry">
+              <constraints>
+                <constraint id="62dd-d75e-1234-b681" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Helmet" id="ef0d-03dc-d378-2f31" hidden="false" import="true" sortIndex="5" targetId="d0e5-ca89-5f0d-f5d2" type="selectionEntry">
+              <constraints>
+                <constraint id="7dc7-c9b2-941b-e92a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Helmet" id="198e-7bb0-3585-7fab" hidden="false" import="true" sortIndex="4" targetId="d0e5-ca89-5f0d-f5d2" type="selectionEntry">
+              <constraints>
+                <constraint id="a606-7f59-699d-b0b8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+</catalogue>

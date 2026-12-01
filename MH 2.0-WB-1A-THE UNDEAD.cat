@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Undead (1a)" id="7056-70d7-afdf-e075" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Undead (1a)" id="7056-70d7-afdf-e075" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="4" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Characters" id="b32b-f5c9-d389-8c0e" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
     <catalogueLink name="common-data" id="aafa-540c-a752-ef1d" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
@@ -2632,9 +2632,6 @@
     <selectionEntryGroup name="Necromancy" id="4861-a398-d2d0-54ca" collective="false" hidden="false" import="true">
       <selectionEntries>
         <selectionEntry name="Re-Animation" id="8287-3f3d-e725-1d5d" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
-          <constraints>
-            <constraint id="8c09-d22e-4829-7dcb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2648,13 +2645,22 @@
 
 One Zombie that went out of action during the last hand-to-hand combat or Shooting phase immediately returns to the battle. Place the model within 6&quot; of the Necromancer. The model cannot be placed straight into hand-to-hand combat with an enemy model.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="8287-3f3d-e725-1d5d" childName="Re-Animation" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="8287-3f3d-e725-1d5d" childName="Re-Animation" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Lifestealer" id="f6ce-3eef-85be-bb7f" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
-          <constraints>
-            <constraint id="4a6f-2591-a21e-f60c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2668,13 +2674,22 @@ One Zombie that went out of action during the last hand-to-hand combat or Shooti
 
 You may choose a single model within 6&quot;. The target suffers a wound (no save allowed) and the Necromancer gains an extra wound for the duration of the battle. This may take the Necromancer’s Wounds above his original maximum value. This spell will not affect the Possessed or any Undead models.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="f6ce-3eef-85be-bb7f" childName="Lifestealer" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="f6ce-3eef-85be-bb7f" childName="Lifestealer" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Death vision" id="6378-fb1b-4452-b534" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
-          <constraints>
-            <constraint id="312f-a612-6070-f4d7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2688,13 +2703,22 @@ You may choose a single model within 6&quot;. The target suffers a wound (no sav
 
 The Necromancer causes fear in his enemies for the duration of the battle.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="6378-fb1b-4452-b534" childName="Death vision" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="6378-fb1b-4452-b534" childName="Death vision" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
         <selectionEntry name="Call of Vanhel" id="8981-f712-e52f-e364" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
-          <constraints>
-            <constraint id="a578-d627-24a5-25b6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2708,6 +2732,18 @@ The Necromancer causes fear in his enemies for the duration of the battle.</char
 
 A single Zombie or Dire Wolf within 6&quot; of the Necromancer may immediately move again up to its maximum Movement distance (ie, 9&quot; in the case of Dire Wolves). If this moves them into base contact with an enemy model, they count as charging.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="8981-f712-e52f-e364" childName="Call of Vanhel" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="8981-f712-e52f-e364" childName="Call of Vanhel" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
@@ -2735,9 +2771,6 @@ The dead Hero retains his characteristics and all his weapons and armour but may
           </profiles>
         </selectionEntry>
         <selectionEntry name="Spell of Doom" id="dece-340e-dea3-59fa" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
-          <constraints>
-            <constraint id="7689-f8bd-acb2-81df" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
@@ -2751,6 +2784,18 @@ The dead Hero retains his characteristics and all his weapons and armour but may
 
 Choose one enemy model within 12&quot;. The model must immediately roll equal to or less than his Strength on a D6 or the dead emerging from the earth will rend him with supernatural power. If he fails, you may roll on the Injury table to see what happens to the unfortunate warrior.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="dece-340e-dea3-59fa" childName="Spell of Doom" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="dece-340e-dea3-59fa" childName="Spell of Doom" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
         </selectionEntry>
@@ -4419,7 +4464,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="Durability" id="3e02-4e6f-2227-929f" hidden="false" targetId="467e-ae65-a946-a1a9" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Barding" id="0480-cc7a-4d21-b258" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Barding" id="0480-cc7a-4d21-b258" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">+1</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Movement Penalty; Durability; Rare 8; Warhorse only</characteristic>
@@ -4441,7 +4486,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="Durability" id="349d-6df5-5763-8fd7" hidden="false" targetId="467e-ae65-a946-a1a9" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Barding" id="5776-be3c-6ca7-bdd1" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Barding" id="5776-be3c-6ca7-bdd1" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">+1</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Movement Penalty; Durability; Rare 11; Bretonnian Warhorse only</characteristic>
@@ -4458,7 +4503,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="Parry" id="3901-0a3e-dd18-6192" hidden="false" targetId="17dc-9c49-08e1-af45" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Buckler" id="e3cb-4431-1a21-4693" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Buckler" id="e3cb-4431-1a21-4693" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b"/>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Parry</characteristic>
@@ -4485,7 +4530,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             </modifier>
           </modifiers>
           <profiles>
-            <profile name="Chaos Armour" id="9ba5-c709-4c1f-b94b" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Chaos Armour" id="9ba5-c709-4c1f-b94b" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">4+</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Cost; Gift of Chaos; Spellcasters Armour; No Movement Penalty; Rare 13; Marauders of Chaos, Norse, Beastmen, Chaos Dwarfs, Possessed and Carnival of Chaos only</characteristic>
@@ -4502,7 +4547,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="Avoid Stun" id="5d93-1a4d-c83c-df81" hidden="false" targetId="8747-e16d-0f7e-5561" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Cooking Pot Helmet" id="35f7-d78e-cbfa-5b2a" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Cooking Pot Helmet" id="35f7-d78e-cbfa-5b2a" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b"/>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Avoid Stun; Mootlanders only</characteristic>
@@ -4519,7 +4564,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="No Movement Penalty" id="ab04-f2eb-3fe5-49f4" hidden="false" targetId="8cd7-6445-1a13-2f54" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Gromril Armour" id="feef-6e1c-7f20-91b4" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Gromril Armour" id="feef-6e1c-7f20-91b4" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">4+</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">No Movement Penalty; Rare 11</characteristic>
@@ -4536,7 +4581,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="Movement Penalty" id="ba88-c78f-3ca9-376f" hidden="false" targetId="338f-5285-d9a5-bb31" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Heavy Armor" id="2f30-b1e5-3ded-5515" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Heavy Armor" id="2f30-b1e5-3ded-5515" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">5+</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Movement Penalty</characteristic>
@@ -4553,7 +4598,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="Avoid Stun" id="0597-7e93-d95e-fee4" hidden="false" targetId="8747-e16d-0f7e-5561" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Helmet" id="06f1-551e-3e92-6c3f" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Helmet" id="06f1-551e-3e92-6c3f" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b"/>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Avoid Stun</characteristic>
@@ -4570,7 +4615,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="No Movement Penalty" id="b522-b78f-422c-0d2e" hidden="false" targetId="8cd7-6445-1a13-2f54" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Ithilmar Armour" id="9804-3711-78d9-9725" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Ithilmar Armour" id="9804-3711-78d9-9725" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">5+</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">No Movement Penalty; Rare 11</characteristic>
@@ -4584,7 +4629,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
           </costs>
           <profiles>
-            <profile name="Kite Shield" id="24ea-dff6-6f9f-0c88" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Kite Shield" id="24ea-dff6-6f9f-0c88" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">5+ on foot, 6+ mounted</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Save; Bretonnian Chapel Guard Knights only</characteristic>
@@ -4606,7 +4651,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="Movement Penalty" id="609e-48d8-8d44-5337" hidden="false" targetId="338f-5285-d9a5-bb31" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Lamellar Armour" id="b9ea-20b7-ae00-a7fc" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Lamellar Armour" id="b9ea-20b7-ae00-a7fc" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">4+</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Movement Penalty; Rare 9</characteristic>
@@ -4623,7 +4668,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="No Movement Penalty" id="681e-283f-0e9a-41b5" hidden="false" targetId="8cd7-6445-1a13-2f54" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Light Armor" id="7489-b2f4-3720-22a9" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Light Armor" id="7489-b2f4-3720-22a9" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">No Movement Penalty</characteristic>
@@ -4641,7 +4686,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="No Movement Penalty" id="c263-b441-b9ec-e27b" hidden="false" targetId="8cd7-6445-1a13-2f54" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Mechanical Suit" id="76e5-08ac-ab38-5388" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Mechanical Suit" id="76e5-08ac-ab38-5388" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">4+</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Cost; Gift of Chaos; Spellcasters Armour; No Movement Penalty; Suited and Booted; Rare 14; Chaos Dwarfs only</characteristic>
@@ -4669,7 +4714,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="Combined Save" id="8f9b-ceaf-9979-2072" hidden="false" targetId="7d6d-ef0f-cc92-861e" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Pavise" id="5250-9607-e53a-b54f" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Pavise" id="5250-9607-e53a-b54f" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Cover; Pavise; Combined Save; Rare 8</characteristic>
@@ -4694,7 +4739,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <infoLink name="Combined Save" id="3579-3c28-1a47-ff56" hidden="false" targetId="7d6d-ef0f-cc92-861e" type="rule"/>
           </infoLinks>
           <profiles>
-            <profile name="Shield" id="5966-0a4c-c2aa-3138" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Shield" id="5966-0a4c-c2aa-3138" hidden="false" page="0" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">+1</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Combined Save</characteristic>
@@ -4708,7 +4753,7 @@ Only Matriarchs and Sister Superiors may carry two Sigmarite warhammers.</descri
             <cost name="Warband Rating" typeId="wb-rating" value="0"/>
           </costs>
           <profiles>
-            <profile name="Toughened Leathers" id="e9fc-4dd6-feaa-69b0" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armor">
+            <profile name="Toughened Leathers" id="e9fc-4dd6-feaa-69b0" hidden="false" typeId="94239014-ea28-23eb-4142-f492dc4caf17" typeName="Armour">
               <characteristics>
                 <characteristic name="Armor Save" typeId="26f1ea4e-6017-a8fa-db2b-5c2a83aea46b">6+</characteristic>
                 <characteristic name="Special" typeId="ff797ec4-8d7e-cab1-656e-896ae3ed005f">Toughened Leathers</characteristic>

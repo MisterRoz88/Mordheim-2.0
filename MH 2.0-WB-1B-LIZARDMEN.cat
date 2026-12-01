@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Lizardmen (1b)" id="1415-54f2-fd48-810c" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Lizardmen (1b)" id="1415-54f2-fd48-810c" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="1" library="false" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Characters" id="facc-3d09-001b-c8f7" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
     <catalogueLink name="common-data" id="fd3e-7a17-6ba9-785e" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
@@ -352,7 +352,7 @@
             <constraint id="1752-4685-8210-2a15" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Lizardmen Magic" id="3a3e-995a-c162-2aab" collapsible="true" hidden="false" import="true" targetId="4693-a85d-24b0-bedc" type="selectionEntryGroup"/>
+            <entryLink name="Lizardman Magic" id="3a3e-995a-c162-2aab" collapsible="true" hidden="false" import="true" targetId="475c-d511-7492-6723" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
       </selectionEntries>
@@ -4680,7 +4680,7 @@
               </modifiers>
               <rules>
                 <rule name="Poisoned Weapons" id="947f-12db-a0ff-3f48" hidden="false">
-                  <description>Skinks are experts at extracting and refining poisons from poisonous frogs, spiders and snakes. Skink Heroes may buy Dark Venom at a cost of 20 pts and Black Lotus at a cost of 10 pts, both of these items are treated as a common item however the poison may only be used on missile weapons. </description>
+                  <description>Skinks are experts at extracting and refining poisons from poisonous frogs, spiders and snakes. Skink Heroes may buy Dark Venom at a cost of 20 pts and Black Lotus at a cost of 10 pts, both of these items are treated as a common item however the poison may only be used on missile weapons.</description>
                 </rule>
               </rules>
             </entryLink>
@@ -4697,130 +4697,13 @@
               </modifiers>
               <rules>
                 <rule name="Poisoned Weapons" id="5a1c-0608-d039-cce4" hidden="false">
-                  <description>Skinks are experts at extracting and refining poisons from poisonous frogs, spiders and snakes. Skink Heroes may buy Dark Venom at a cost of 20 pts and Black Lotus at a cost of 10 pts, both of these items are treated as a common item however the poison may only be used on missile weapons. </description>
+                  <description>Skinks are experts at extracting and refining poisons from poisonous frogs, spiders and snakes. Skink Heroes may buy Dark Venom at a cost of 20 pts and Black Lotus at a cost of 10 pts, both of these items are treated as a common item however the poison may only be used on missile weapons.</description>
                 </rule>
               </rules>
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntryGroup>
-    <selectionEntryGroup name="Lizardmen Magic" id="4693-a85d-24b0-bedc" collective="false" hidden="false" import="true">
-      <rules>
-        <rule name="Armour" id="2cdd-e4f3-fa22-d0b0" hidden="false">
-          <description>Lizardmen Spells work like the Prayers of Sigmar and may be used even if the Skink Priest is wearing armour</description>
-        </rule>
-      </rules>
-      <selectionEntries>
-        <selectionEntry name="Sotec’s Blessing" id="9990-244e-c0a1-fae3" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
-          <constraints>
-            <constraint id="effa-6d99-0402-a7c8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Sotec’s Blessing" id="7944-2e52-d816-c3b4" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">This spell may be cast on a single model within 6&quot; of the Skink Priest or on himself. Roll a D6 to determine the blessing. The effects remain in play until the Priest or the model is Stunned or taken Out of Action. Only a single model may be affected by the blessing at any given time.
-
-
-D6 Effect
-1-2 +1 BS or +1 to hit in close combat.
-3-4 Toughness +1.
-5-6 Movement and Initiative +1.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Chotec’s Wrath" id="e89d-ddff-1313-47e5" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
-          <constraints>
-            <constraint id="9f69-9645-f354-ad95" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Chotec’s Wrath" id="81c6-6084-a00d-9d08" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">A lightning bolt shoots from the sky above and strikes the closest enemy model within 10&quot; of the Skink Priest, causing a single Strength 5 hit. However add +1 to the Strength and +1 to the roll on the injury table if the model is wearing armour like light armour, heavy armour, Ithilmar armour or Gromril armour.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Huanchi’s Stealth" id="6ee7-0915-da34-994b" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
-          <constraints>
-            <constraint id="3cb7-96b3-bcfb-61cc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Huanchi’s Stealth" id="56a5-dac5-2927-ce70" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The spell affects all Skinks within 6&quot; of the Skink Priest, including himself, and allows any model that is in cover to immediately to go into hiding. A model may go into hiding even if they ran in the movement phase or has already shot with a missile weapon.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Tinci’s Rage" id="4844-6628-6e57-58db" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
-          <constraints>
-            <constraint id="85d1-ea58-dec7-609e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Tinci’s Rage" id="cdf7-eacc-01ad-3399" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">A single Lizardman within 6&quot; of the Skink Priest or himself, is overtaken by rage and follows the rules for Frenzy, in addition he gains +1 Strength. This spell remains in play until the Skink Priest or the model is Stunned or is taken Out of Action. At the beginning of the turn the Skink priest must pass a Leadership roll in order to keep the spell going. Only a single model may be affected by the blessing at any given time, but the Skink Priest can choose to release the spell at the beginning of his turn if he wish to attempt to recast it on another model later in the shooting phase.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Itzl’s Speed" id="e5d7-1c12-1ea1-53b4" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
-          <constraints>
-            <constraint id="e585-a2f8-e8c8-369f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Itzl’s Speed" id="cd00-3fa2-e069-c419" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">A single Lizardman model within 6&quot; of the Skink Priest or himself, may make an additional sprint of movement and move up to 4&quot;. This counts, as running and a model may not move if he has already fired with a missile weapon. He may not charge with this extra move.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="The Old Ones’ Protection" id="19a8-9cfa-12a6-f493" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
-          <constraints>
-            <constraint id="45a6-f963-c939-96f5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="The Old Ones’ Protection" id="a2ba-01d3-b0bc-8c1f" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">6</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Skink Priest and any Lizardmen within 4&quot; of him gain a save of 4+ against the effects of spells or prayers. This spell remains in play until the Skink Priest is taken Out of Action.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-      </selectionEntries>
     </selectionEntryGroup>
     <selectionEntryGroup name="Special Skills (Lizardmen)" id="9bef-b1bb-b489-9914" collapsible="true" collective="false" hidden="false" import="true">
       <selectionEntries>
@@ -5013,6 +4896,172 @@ The Hero may change one of his failed dice rolls into a successful one; this mar
 The Hero may make his bite attack with +1 Strength. (Saurus Only)</description>
             </rule>
           </rules>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Lizardman Magic" id="475c-d511-7492-6723" collective="false" hidden="false" import="true">
+      <selectionEntries>
+        <selectionEntry name="Chotec’s Wrath" id="548b-f3aa-220d-246f" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Chotec’s Wrath" id="f2ae-5462-960e-4666" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">A lightning bolt shoots from the sky above and strikes the closest enemy model within 10&quot; of the Skink Priest, causing a single Strength 5 hit. However add +1 to the Strength and +1 to the roll on the injury table if the model is wearing armour like light armour, heavy armour, Ithilmar armour or Gromril armour.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="548b-f3aa-220d-246f" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="548b-f3aa-220d-246f" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Sotec’s Blessing" id="5979-52f9-e1c0-d36b" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Sotec’s Blessing" id="f271-73a9-3894-7ef6" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">This spell may be cast on a single model within 6&quot; of the Skink Priest or on himself. Roll a D6 to determine the blessing. The effects remain in play until the Priest or the model is Stunned or taken Out of Action. Only a single model may be affected by the blessing at any given time.
+
+
+D6 Effect
+1-2 +1 BS or +1 to hit in close combat.
+3-4 Toughness +1.
+5-6 Movement and Initiative +1.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="5979-52f9-e1c0-d36b" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="5979-52f9-e1c0-d36b" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Huanchi’s Stealth" id="32eb-e89a-6bfc-2bb4" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Huanchi’s Stealth" id="95b7-8805-2e34-606f" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The spell affects all Skinks within 6&quot; of the Skink Priest, including himself, and allows any model that is in cover to immediately to go into hiding. A model may go into hiding even if they ran in the movement phase or has already shot with a missile weapon.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="32eb-e89a-6bfc-2bb4" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="32eb-e89a-6bfc-2bb4" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="The Old Ones’ Protection" id="0460-c34c-2716-37b7" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="The Old Ones’ Protection" id="6d99-34e3-d708-0194" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">6</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Skink Priest and any Lizardmen within 4&quot; of him gain a save of 4+ against the effects of spells or prayers. This spell remains in play until the Skink Priest is taken Out of Action.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="0460-c34c-2716-37b7" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="0460-c34c-2716-37b7" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Tinci’s Rage" id="552a-552e-a8ae-2075" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Tinci’s Rage" id="1787-38f3-699d-5964" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">A single Lizardman within 6&quot; of the Skink Priest or himself, is overtaken by rage and follows the rules for Frenzy, in addition he gains +1 Strength. This spell remains in play until the Skink Priest or the model is Stunned or is taken Out of Action. At the beginning of the turn the Skink priest must pass a Leadership roll in order to keep the spell going. Only a single model may be affected by the blessing at any given time, but the Skink Priest can choose to release the spell at the beginning of his turn if he wish to attempt to recast it on another model later in the shooting phase.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="552a-552e-a8ae-2075" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="552a-552e-a8ae-2075" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Itzl’s Speed" id="3b67-ffe4-b8e4-255a" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Itzl’s Speed" id="4e39-40a8-eafa-24af" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">A single Lizardman model within 6&quot; of the Skink Priest or himself, may make an additional sprint of movement and move up to 4&quot;. This counts, as running and a model may not move if he has already fired with a missile weapon. He may not charge with this extra move.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="3b67-ffe4-b8e4-255a" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="3b67-ffe4-b8e4-255a" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>

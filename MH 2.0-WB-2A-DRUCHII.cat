@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Druchii (2a)" id="a442-12dd-e513-48bc" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Druchii (2a)" id="a442-12dd-e513-48bc" battleScribeVersion="2.03" gameSystemId="cae4-a78d-4147-e859" gameSystemRevision="15" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="common-data" id="0fb2-077b-d4da-09ec" targetId="3bb6-7cc0-7ec1-8071" type="catalogue"/>
     <catalogueLink name="Characters" id="9b2e-5eb8-edfe-7ffb" importRootEntries="true" targetId="e3e2-edb8-0d1f-91e5" type="catalogue"/>
@@ -684,7 +684,7 @@
             <constraint id="3765-2ab8-e18d-7c5e" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Dark Magic" id="addc-657b-a7ed-26e2" collapsible="true" hidden="false" import="true" targetId="9f41-836a-61a9-0f77" type="selectionEntryGroup"/>
+            <entryLink name="Dark Magic" id="addc-657b-a7ed-26e2" collapsible="true" hidden="false" import="true" targetId="4834-6e7a-9c0e-77bc" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
         <selectionEntry name="Serious Injuries" id="b7ec-e597-0ba7-f61b" hidden="false" import="true" sortIndex="7" type="upgrade">
@@ -5703,112 +5703,6 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Dark Magic" id="9f41-836a-61a9-0f77" collective="false" hidden="false" import="true">
-      <selectionEntries>
-        <selectionEntry name="Word of Pain" id="244f-c2b1-dc80-c629" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
-          <constraints>
-            <constraint id="b18e-508b-e5c9-3d6c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Word of Pain" id="8de0-1787-58cb-006c" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Sorceress calls down the wrath of Khaine upon her enemy, causing his resolve to disappear. The spell may be cast at an enemy model within 12&quot;. The victim must re-roll all successful hand to hand or missile attacks and all to wound rolls. If the victim wishes to charge, he must pass a successful Leadership test first. Lasts until the beginning of the next Dark Elf turn.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Doombolt" id="a79b-8909-39e8-91cb" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
-          <constraints>
-            <constraint id="c42c-a93d-a587-06d9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Doombolt" id="d988-fc8c-feaa-fc3f" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">Whispering an ancient incantation, the Sorceress conjures a bolt of pure dark energy and unleashes it from her outstretched hand. The Doombolt may be targeted at any enemy model in line of sight. The bolt has an 18&quot; range and causes a Strength 5 hit. If the target model is wounded, then the next closest model within 6&quot; is also hit on a 4+, at -1 Strength from the previous hit. The bolt will leap a maximum of four times or until there are no more targets within range. A model may only be hit once by a single casting of the spell. Take armour saves as normal.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Soul Stealer" id="1704-c82f-0daf-3d71" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
-          <constraints>
-            <constraint id="f9f6-c294-d0f7-a494" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Soul Stealer" id="e9ad-05c0-32f3-e5df" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">9</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">At the Sorceress&apos;s touch, the essence of life is drained from her enemy and absorbed into her body, giving her renewed strength and vigour. Once successfully cast, the Sorceress has to succeed in at least one to-hit roll in close combat phase against a model in base contact. If the attack is successful and her opponent is struck, he suffers a wound with no armour save possible. The Sorceress feeds on this life-force and adds one wound to her current total. Note: the Sorceress can never have more than one extra wound on her profile from the use of this spell (she may cast it as many times as she wishes to regain lost wounds) and the extra wound is lost once the battle is over.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Eye of the Warp" id="966a-7a48-5043-8c29" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
-          <constraints>
-            <constraint id="a21e-c847-dd5a-755d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Deathspasm" id="c4b0-f134-a099-e595" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">9</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Sorceress channels Dark Magic into her enemy, causing him to writhe in excruciating pain. Deathspasm has a range of 6&quot; and must be cast on the closest enemy model. The affected model must roll on the injury chart. If successfully cast, the casting Sorceress is immediately knocked down. This cannot be prevented by using the Jump Up skill.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Witch Flight" id="3c94-b0f6-0c0b-f70c" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
-          <constraints>
-            <constraint id="49ca-da4b-5c92-e178" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Witch Flight" id="afc1-c158-c434-8110" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Sorceress bends the winds of magic to her will and flies through the air. The Sorceress may immediately move anywhere within 12&quot;, and may count as charging. If she engages a fleeing enemy in the close combat phase, she will score 1 automatic hit and then the opponent will flee again.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Black Blade of Khaine" id="2e01-2c18-6367-3c23" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
-          <constraints>
-            <constraint id="f608-851c-bb81-a3e0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <costs>
-            <cost name="pts" typeId="points" value="0"/>
-            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
-          </costs>
-          <profiles>
-            <profile name="Deathspasm" id="57fa-7668-3785-c73d" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
-              <characteristics>
-                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
-                <characteristic name="Effect" typeId="0592-3510-8508-7263">Summoning Dark Magic, the Sorceress engulfs a weapon in twisted black flames. The Sorceress may choose the hand-to-hand combat weapon of a member of her warband within 6&quot; to be engulfed in flames. A weapon with these flames acts as a normal weapon of its type, but adds a +2 bonus to the user&apos;s Strength. Hits inflicted from the weapon ignore armour saves. Lasts until the Sorceress&apos; shooting phase.</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-      </selectionEntries>
-    </selectionEntryGroup>
     <selectionEntryGroup name="Corsair Equipment" id="d8f6-ac4e-f94d-de7a" collapsible="true" hidden="false">
       <selectionEntryGroups>
         <selectionEntryGroup name="Hand to Hand Weapons" id="0091-8db5-ba30-90d1" collapsible="true" hidden="false">
@@ -6629,6 +6523,182 @@
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Dark Magic" id="4834-6e7a-9c0e-77bc" collective="false" hidden="false" import="true">
+      <selectionEntries>
+        <selectionEntry name="Doombolt" id="36b2-9ed9-4a03-3b8f" collective="false" hidden="false" import="true" sortIndex="1" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Doombolt" id="9af0-89f8-947a-d9fa" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">9</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">Whispering an ancient incantation the Sorceress conjures a bolt of pure dark energy and unleashes it from her outstretched hand.
+
+
+The bolt of doom may be targeted at any enemy model in line of sight. The Doombolt has an 18&quot; range and causes a Strength 5 hit. If the target model is wounded, then the next closest model within 6&quot; is also hit on a 4+, at -1 Strength than the previous hit. The bolt will keep leaping until there are no more targets within range or until its Strength drops to a one. Each model can only be hit by a bolt once per turn. Take armour saves as normal.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="36b2-9ed9-4a03-3b8f" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="36b2-9ed9-4a03-3b8f" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Word of Pain" id="e78a-32d0-76a9-4874" collective="false" hidden="false" import="true" sortIndex="2" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Word of Pain" id="5ae1-4326-b5d0-be6f" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Sorceress calls the curse of the Witch King down on his enemy reducing their willingness to fight.
+
+
+The spell may be cast at an enemy model within 12&quot;. The victim must re-roll all successful hand to hand or missile attacks and all to wound rolls. If the victim wishes to charge, he must pass a successful Leadership test first. Lasts until the beginning of the next Dark Elf turn.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="e78a-32d0-76a9-4874" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="e78a-32d0-76a9-4874" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Soul Stealer" id="c26a-4dd7-1117-5217" collective="false" hidden="false" import="true" sortIndex="3" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Soul Stealer" id="97c4-6977-5d86-da69" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">9</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">At the Sorceress’s touch, the essence of life is drained from her enemy and absorbed into her body giving him renewed strength and vigour.
+
+
+Once successfully cast, the Sorceress has to make a to hit roll against a model in base contact. If the attack is successful and her opponent is struck, he suffers a wound with no armour save possible. The Sorceress feeds on this life-force and adds one wound to her profile. Note: the Sorceress can never have more then one extra wound from the use of this spell and the extra wound is lost at the end of the battle.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="c26a-4dd7-1117-5217" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="c26a-4dd7-1117-5217" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Black Blade of Khaine" id="3985-b1c5-9f69-88dc" collective="false" hidden="false" import="true" sortIndex="4" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Black Blade of Khaine" id="1bc6-1632-fec9-f195" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">8</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">Summoning Dark Magic the Sorceress engulfs a weapon in twisted black flames.
+
+The Sorceress may choose the hand-to-hand combat weapon of a member of her warband within 6&quot; to be engulfed in flames. A weapon with these flames acts as a normal weapon of its type, but also adds a +2 bonus to the users Strength. Hits inflicted from the weapon ignore armour saves. Lasts until the Sorceress’ next shooting phase.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="3985-b1c5-9f69-88dc" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="3985-b1c5-9f69-88dc" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Deathspasm" id="189e-a1f7-6ee9-59c4" collective="false" hidden="false" import="true" sortIndex="5" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Deathspasm" id="9a0a-bec4-8d3e-75c8" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">10</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Sorceress channels Dark Magic into her enemy, causing him to writhe in excruciating pain.
+
+The Deathspasm has a range of 6&quot; and must be cast on the closest enemy model. The affected model must roll on the injury chart. If successfully cast, the casting Sorceress is immediately knocked down.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="189e-a1f7-6ee9-59c4" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="189e-a1f7-6ee9-59c4" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Witch Flight" id="f8df-cdaa-e72a-062e" collective="false" hidden="false" import="true" sortIndex="6" type="upgrade">
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+            <cost name="Warband Rating" typeId="wb-rating" value="0"/>
+          </costs>
+          <profiles>
+            <profile name="Witch Flight" id="e282-7a46-6751-1529" hidden="false" typeId="d891-ee2b-b7dc-f545" typeName="Magic">
+              <characteristics>
+                <characteristic name="Difficulty" typeId="dd91-3f4d-8b72-7905">7</characteristic>
+                <characteristic name="Effect" typeId="0592-3510-8508-7263">The Sorceress bends the winds of magic to her will and flies through the air.
+
+
+The Sorceress may immediately move anywhere within 12&quot;, and may count as charging. If she engages a fleeing enemy in the close combat phase she will score 1 automatic hit and then the opponent will flee again.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier field="dd91-3f4d-8b72-7905" type="decrement" value="1">
+                  <repeats>
+                    <repeat childId="f8df-cdaa-e72a-062e" childName="073d-371f-5ac5-b6fd" field="selections" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
+                  </repeats>
+                </modifier>
+                <modifier field="dd91-3f4d-8b72-7905" type="increment" value="1">
+                  <conditions>
+                    <condition childId="f8df-cdaa-e72a-062e" childName="073d-371f-5ac5-b6fd" field="selections" scope="parent" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>
